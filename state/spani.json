@@ -9,7 +9,7 @@
     "from": "2026-11-23",
     "to": "2026-11-29"
   },
-  "fetchedAt": "2026-11-27T18:45:45.724Z",
+  "fetchedAt": "2026-11-28T17:26:24.108Z",
   "sourceUrl": "https://www.spanionline.com.br/ofertas",
   "offers": [
     {
@@ -914,7 +914,7 @@
         "Hortifruti"
       ],
       "storeCategory": "119",
-      "price": 5.99,
+      "price": 4.99,
       "previousPrice": 9.49,
       "icon": "🍎",
       "tone": "#edf4e9",
@@ -4069,30 +4069,6 @@
       "sourceUrl": "https://www.spanionline.com.br/ofertas"
     },
     {
-      "id": "spani-899-2026-11-23",
-      "store": "Spani Atacadista",
-      "storeLogo": "logos/spani.png",
-      "branch": "São João da Boa Vista · Jardim das Flores",
-      "name": "Vassoura Varre Muito Condor V-9",
-      "detail": "UN",
-      "category": "Mercearia",
-      "department": "Mercearia",
-      "productType": "Mercearia",
-      "productTypes": [
-        "Mercearia"
-      ],
-      "storeCategory": "25",
-      "price": 27.49,
-      "previousPrice": 29.79,
-      "icon": "🏷️",
-      "tone": "#edf4e9",
-      "note": "Mais por menos · mín. 3 un. · Preço online oficial; pode variar na loja física",
-      "validFrom": "2026-11-23",
-      "validTo": "2026-11-29",
-      "source": "Ofertas online oficiais · retirada na loja",
-      "sourceUrl": "https://www.spanionline.com.br/ofertas"
-    },
-    {
       "id": "spani-900-2026-11-23",
       "store": "Spani Atacadista",
       "storeLogo": "logos/spani.png",
@@ -6061,30 +6037,6 @@
       "sourceUrl": "https://www.spanionline.com.br/ofertas"
     },
     {
-      "id": "spani-1499-2026-11-23",
-      "store": "Spani Atacadista",
-      "storeLogo": "logos/spani.png",
-      "branch": "São João da Boa Vista · Jardim das Flores",
-      "name": "Macarrão Renata 500g Lasanha",
-      "detail": "UN",
-      "category": "Congelados",
-      "department": "Congelados",
-      "productType": "Congelados",
-      "productTypes": [
-        "Congelados"
-      ],
-      "storeCategory": "171",
-      "price": 6.29,
-      "previousPrice": 6.79,
-      "icon": "🍝",
-      "tone": "#edf4e9",
-      "note": "Mais por menos · mín. 6 un. · Preço online oficial; pode variar na loja física",
-      "validFrom": "2026-11-23",
-      "validTo": "2026-11-29",
-      "source": "Ofertas online oficiais · retirada na loja",
-      "sourceUrl": "https://www.spanionline.com.br/ofertas"
-    },
-    {
       "id": "spani-1501-2026-11-23",
       "store": "Spani Atacadista",
       "storeLogo": "logos/spani.png",
@@ -6244,54 +6196,6 @@
       "storeCategory": "178",
       "price": 5.59,
       "previousPrice": 6.09,
-      "icon": "🍝",
-      "tone": "#edf4e9",
-      "note": "Mais por menos · mín. 6 un. · Preço online oficial; pode variar na loja física",
-      "validFrom": "2026-11-23",
-      "validTo": "2026-11-29",
-      "source": "Ofertas online oficiais · retirada na loja",
-      "sourceUrl": "https://www.spanionline.com.br/ofertas"
-    },
-    {
-      "id": "spani-1518-2026-11-23",
-      "store": "Spani Atacadista",
-      "storeLogo": "logos/spani.png",
-      "branch": "São João da Boa Vista · Jardim das Flores",
-      "name": "Macarrão Renata Integral Fusili 500g",
-      "detail": "UN",
-      "category": "Mercearia",
-      "department": "Mercearia",
-      "productType": "Mercearia",
-      "productTypes": [
-        "Mercearia"
-      ],
-      "storeCategory": "178",
-      "price": 5.59,
-      "previousPrice": 6.09,
-      "icon": "🍝",
-      "tone": "#edf4e9",
-      "note": "Mais por menos · mín. 6 un. · Preço online oficial; pode variar na loja física",
-      "validFrom": "2026-11-23",
-      "validTo": "2026-11-29",
-      "source": "Ofertas online oficiais · retirada na loja",
-      "sourceUrl": "https://www.spanionline.com.br/ofertas"
-    },
-    {
-      "id": "spani-1521-2026-11-23",
-      "store": "Spani Atacadista",
-      "storeLogo": "logos/spani.png",
-      "branch": "São João da Boa Vista · Jardim das Flores",
-      "name": "Macarrão Renata Ninho 2 500g",
-      "detail": "UN",
-      "category": "Mercearia",
-      "department": "Mercearia",
-      "productType": "Mercearia",
-      "productTypes": [
-        "Mercearia"
-      ],
-      "storeCategory": "172",
-      "price": 4.99,
-      "previousPrice": 5.39,
       "icon": "🍝",
       "tone": "#edf4e9",
       "note": "Mais por menos · mín. 6 un. · Preço online oficial; pode variar na loja física",
@@ -6842,11 +6746,11 @@
         "Mercearia"
       ],
       "storeCategory": "143",
-      "price": 5.99,
+      "price": 6.69,
       "previousPrice": 7.29,
       "icon": "🌾",
       "tone": "#edf4e9",
-      "note": "Oferta · Preço online oficial; pode variar na loja física",
+      "note": "Mais por menos · mín. 5 un. · Preço online oficial; pode variar na loja física",
       "validFrom": "2026-11-23",
       "validTo": "2026-11-29",
       "source": "Ofertas online oficiais · retirada na loja",
@@ -8306,11 +8210,11 @@
         "Mercearia"
       ],
       "storeCategory": "141",
-      "price": 4.59,
+      "price": 5.89,
       "previousPrice": 6.49,
       "icon": "🏷️",
       "tone": "#edf4e9",
-      "note": "Oferta · Preço online oficial; pode variar na loja física",
+      "note": "Mais por menos · mín. 6 un. · Preço online oficial; pode variar na loja física",
       "validFrom": "2026-11-23",
       "validTo": "2026-11-29",
       "source": "Ofertas online oficiais · retirada na loja",
@@ -9410,11 +9314,11 @@
         "Mercearia"
       ],
       "storeCategory": "233",
-      "price": 4.79,
+      "price": 5.99,
       "previousPrice": 6.49,
       "icon": "🥛",
       "tone": "#edf4e9",
-      "note": "Oferta · Preço online oficial; pode variar na loja física",
+      "note": "Mais por menos · mín. 6 un. · Preço online oficial; pode variar na loja física",
       "validFrom": "2026-11-23",
       "validTo": "2026-11-29",
       "source": "Ofertas online oficiais · retirada na loja",
@@ -10562,11 +10466,11 @@
         "Mercearia"
       ],
       "storeCategory": "148",
-      "price": 11.9,
+      "price": 13.9,
       "previousPrice": 14.9,
       "icon": "🏷️",
       "tone": "#edf4e9",
-      "note": "Oferta · Preço online oficial; pode variar na loja física",
+      "note": "Mais por menos · mín. 4 un. · Preço online oficial; pode variar na loja física",
       "validFrom": "2026-11-23",
       "validTo": "2026-11-29",
       "source": "Ofertas online oficiais · retirada na loja",
@@ -13765,6 +13669,30 @@
       "sourceUrl": "https://www.spanionline.com.br/ofertas"
     },
     {
+      "id": "spani-3018-2026-11-23",
+      "store": "Spani Atacadista",
+      "storeLogo": "logos/spani.png",
+      "branch": "São João da Boa Vista · Jardim das Flores",
+      "name": "Guardanapo Scott 24x22cm Com 50",
+      "detail": "UN",
+      "category": "Casa e limpeza",
+      "department": "Casa e limpeza",
+      "productType": "Papel higiênico",
+      "productTypes": [
+        "Papel higiênico"
+      ],
+      "storeCategory": "28",
+      "price": 2.99,
+      "previousPrice": 3.29,
+      "icon": "🧻",
+      "tone": "#edf4e9",
+      "note": "Mais por menos · mín. 12 un. · Preço online oficial; pode variar na loja física",
+      "validFrom": "2026-11-23",
+      "validTo": "2026-11-29",
+      "source": "Ofertas online oficiais · retirada na loja",
+      "sourceUrl": "https://www.spanionline.com.br/ofertas"
+    },
+    {
       "id": "spani-3019-2026-11-23",
       "store": "Spani Atacadista",
       "storeLogo": "logos/spani.png",
@@ -15795,11 +15723,11 @@
         "Mercearia"
       ],
       "storeCategory": "86",
-      "price": 3.99,
+      "price": 5.19,
       "previousPrice": 5.99,
       "icon": "🏷️",
       "tone": "#edf4e9",
-      "note": "Oferta · Preço online oficial; pode variar na loja física",
+      "note": "Mais por menos · mín. 6 un. · Preço online oficial; pode variar na loja física",
       "validFrom": "2026-11-23",
       "validTo": "2026-11-29",
       "source": "Ofertas online oficiais · retirada na loja",
@@ -16422,30 +16350,6 @@
       "price": 5.99,
       "previousPrice": 6.59,
       "icon": "🍚",
-      "tone": "#edf4e9",
-      "note": "Mais por menos · mín. 6 un. · Preço online oficial; pode variar na loja física",
-      "validFrom": "2026-11-23",
-      "validTo": "2026-11-29",
-      "source": "Ofertas online oficiais · retirada na loja",
-      "sourceUrl": "https://www.spanionline.com.br/ofertas"
-    },
-    {
-      "id": "spani-3448-2026-11-23",
-      "store": "Spani Atacadista",
-      "storeLogo": "logos/spani.png",
-      "branch": "São João da Boa Vista · Jardim das Flores",
-      "name": "Vinagre Toscano 750ml Maçã",
-      "detail": "UN",
-      "category": "Mercearia",
-      "department": "Mercearia",
-      "productType": "Mercearia",
-      "productTypes": [
-        "Mercearia"
-      ],
-      "storeCategory": "176",
-      "price": 5.99,
-      "previousPrice": 6.59,
-      "icon": "🍎",
       "tone": "#edf4e9",
       "note": "Mais por menos · mín. 6 un. · Preço online oficial; pode variar na loja física",
       "validFrom": "2026-11-23",
@@ -19598,30 +19502,6 @@
       "sourceUrl": "https://www.spanionline.com.br/ofertas"
     },
     {
-      "id": "spani-4458-2026-11-23",
-      "store": "Spani Atacadista",
-      "storeLogo": "logos/spani.png",
-      "branch": "São João da Boa Vista · Jardim das Flores",
-      "name": "Chocolate Kinder Ovo Fadas C/2 Unidades",
-      "detail": "UN",
-      "category": "Mercearia",
-      "department": "Mercearia",
-      "productType": "Doces e snacks",
-      "productTypes": [
-        "Doces e snacks"
-      ],
-      "storeCategory": "59",
-      "price": 19.29,
-      "previousPrice": 20.29,
-      "icon": "🍫",
-      "tone": "#edf4e9",
-      "note": "Mais por menos · mín. 6 un. · Preço online oficial; pode variar na loja física",
-      "validFrom": "2026-11-23",
-      "validTo": "2026-11-29",
-      "source": "Ofertas online oficiais · retirada na loja",
-      "sourceUrl": "https://www.spanionline.com.br/ofertas"
-    },
-    {
       "id": "spani-4475-2026-11-23",
       "store": "Spani Atacadista",
       "storeLogo": "logos/spani.png",
@@ -19688,30 +19568,6 @@
       "icon": "🍫",
       "tone": "#edf4e9",
       "note": "Mais por menos · mín. 6 un. · Preço online oficial; pode variar na loja física",
-      "validFrom": "2026-11-23",
-      "validTo": "2026-11-29",
-      "source": "Ofertas online oficiais · retirada na loja",
-      "sourceUrl": "https://www.spanionline.com.br/ofertas"
-    },
-    {
-      "id": "spani-4578-2026-11-23",
-      "store": "Spani Atacadista",
-      "storeLogo": "logos/spani.png",
-      "branch": "São João da Boa Vista · Jardim das Flores",
-      "name": "Creme De Avelã Nutella 140g",
-      "detail": "UN",
-      "category": "Mercearia",
-      "department": "Mercearia",
-      "productType": "Doces e snacks",
-      "productTypes": [
-        "Doces e snacks"
-      ],
-      "storeCategory": "148",
-      "price": 13.99,
-      "previousPrice": 14.99,
-      "icon": "🍫",
-      "tone": "#edf4e9",
-      "note": "Mais por menos · mín. 10 un. · Preço online oficial; pode variar na loja física",
       "validFrom": "2026-11-23",
       "validTo": "2026-11-29",
       "source": "Ofertas online oficiais · retirada na loja",
@@ -22929,30 +22785,6 @@
       "storeCategory": "104",
       "price": 7.59,
       "previousPrice": 8.2,
-      "icon": "🥤",
-      "tone": "#edf4e9",
-      "note": "Mais por menos · mín. 3 un. · Preço online oficial; pode variar na loja física",
-      "validFrom": "2026-11-23",
-      "validTo": "2026-11-29",
-      "source": "Ofertas online oficiais · retirada na loja",
-      "sourceUrl": "https://www.spanionline.com.br/ofertas"
-    },
-    {
-      "id": "spani-5804-2026-11-23",
-      "store": "Spani Atacadista",
-      "storeLogo": "logos/spani.png",
-      "branch": "São João da Boa Vista · Jardim das Flores",
-      "name": "Requeijão Copo Polenghi Cheedar 200g",
-      "detail": "UN",
-      "category": "Frios e laticínios",
-      "department": "Frios e laticínios",
-      "productType": "Queijos e requeijão",
-      "productTypes": [
-        "Queijos e requeijão"
-      ],
-      "storeCategory": "104",
-      "price": 8.99,
-      "previousPrice": 9.71,
       "icon": "🥤",
       "tone": "#edf4e9",
       "note": "Mais por menos · mín. 3 un. · Preço online oficial; pode variar na loja física",
@@ -33354,30 +33186,6 @@
       "sourceUrl": "https://www.spanionline.com.br/ofertas"
     },
     {
-      "id": "spani-8106-2026-11-23",
-      "store": "Spani Atacadista",
-      "storeLogo": "logos/spani.png",
-      "branch": "São João da Boa Vista · Jardim das Flores",
-      "name": "Lava Roupas Liquido Ariel 1.8l Toque De Downy Cores Radiantes",
-      "detail": "UN",
-      "category": "Casa e limpeza",
-      "department": "Casa e limpeza",
-      "productType": "Lavanderia e limpeza",
-      "productTypes": [
-        "Lavanderia e limpeza"
-      ],
-      "storeCategory": "245",
-      "price": 28.9,
-      "previousPrice": 29.9,
-      "icon": "🧺",
-      "tone": "#edf4e9",
-      "note": "Mais por menos · mín. 3 un. · Preço online oficial; pode variar na loja física",
-      "validFrom": "2026-11-23",
-      "validTo": "2026-11-29",
-      "source": "Ofertas online oficiais · retirada na loja",
-      "sourceUrl": "https://www.spanionline.com.br/ofertas"
-    },
-    {
       "id": "spani-8110-2026-11-23",
       "store": "Spani Atacadista",
       "storeLogo": "logos/spani.png",
@@ -35005,30 +34813,6 @@
       "icon": "🍌",
       "tone": "#edf4e9",
       "note": "Mais por menos · mín. 6 un. · Preço online oficial; pode variar na loja física",
-      "validFrom": "2026-11-23",
-      "validTo": "2026-11-29",
-      "source": "Ofertas online oficiais · retirada na loja",
-      "sourceUrl": "https://www.spanionline.com.br/ofertas"
-    },
-    {
-      "id": "spani-8803-2026-11-23",
-      "store": "Spani Atacadista",
-      "storeLogo": "logos/spani.png",
-      "branch": "São João da Boa Vista · Jardim das Flores",
-      "name": "Creme De Queijo Quatá 180g Tradicional",
-      "detail": "UN",
-      "category": "Mercearia",
-      "department": "Mercearia",
-      "productType": "Mercearia",
-      "productTypes": [
-        "Mercearia"
-      ],
-      "storeCategory": "104",
-      "price": 9.99,
-      "previousPrice": 10.49,
-      "icon": "🧀",
-      "tone": "#edf4e9",
-      "note": "Oferta · Preço online oficial; pode variar na loja física",
       "validFrom": "2026-11-23",
       "validTo": "2026-11-29",
       "source": "Ofertas online oficiais · retirada na loja",
@@ -37555,30 +37339,6 @@
       "sourceUrl": "https://www.spanionline.com.br/ofertas"
     },
     {
-      "id": "spani-9676-2026-11-23",
-      "store": "Spani Atacadista",
-      "storeLogo": "logos/spani.png",
-      "branch": "São João da Boa Vista · Jardim das Flores",
-      "name": "Pack Creme Dental Sensodyne Branqueador 90g Extra Fresh Leve 3 Pague 2",
-      "detail": "UN",
-      "category": "Higiene e cuidados",
-      "department": "Higiene e cuidados",
-      "productType": "Higiene pessoal",
-      "productTypes": [
-        "Higiene pessoal"
-      ],
-      "storeCategory": "221",
-      "price": 24.49,
-      "previousPrice": 29.8,
-      "icon": "🪥",
-      "tone": "#edf4e9",
-      "note": "Oferta · Preço online oficial; pode variar na loja física",
-      "validFrom": "2026-11-23",
-      "validTo": "2026-11-29",
-      "source": "Ofertas online oficiais · retirada na loja",
-      "sourceUrl": "https://www.spanionline.com.br/ofertas"
-    },
-    {
       "id": "spani-9709-2026-11-23",
       "store": "Spani Atacadista",
       "storeLogo": "logos/spani.png",
@@ -37618,30 +37378,6 @@
       "storeCategory": "184",
       "price": 32.9,
       "previousPrice": 35.9,
-      "icon": "🧴",
-      "tone": "#edf4e9",
-      "note": "Mais por menos · mín. 3 un. · Preço online oficial; pode variar na loja física",
-      "validFrom": "2026-11-23",
-      "validTo": "2026-11-29",
-      "source": "Ofertas online oficiais · retirada na loja",
-      "sourceUrl": "https://www.spanionline.com.br/ofertas"
-    },
-    {
-      "id": "spani-9737-2026-11-23",
-      "store": "Spani Atacadista",
-      "storeLogo": "logos/spani.png",
-      "branch": "São João da Boa Vista · Jardim das Flores",
-      "name": "Sabonete La Flore Erva Doce 150g",
-      "detail": "UN",
-      "category": "Higiene e cuidados",
-      "department": "Higiene e cuidados",
-      "productType": "Higiene pessoal",
-      "productTypes": [
-        "Higiene pessoal"
-      ],
-      "storeCategory": "185",
-      "price": 4.49,
-      "previousPrice": 4.99,
       "icon": "🧴",
       "tone": "#edf4e9",
       "note": "Mais por menos · mín. 3 un. · Preço online oficial; pode variar na loja física",
@@ -38947,30 +38683,6 @@
       "sourceUrl": "https://www.spanionline.com.br/ofertas"
     },
     {
-      "id": "spani-10218-2026-11-23",
-      "store": "Spani Atacadista",
-      "storeLogo": "logos/spani.png",
-      "branch": "São João da Boa Vista · Jardim das Flores",
-      "name": "Chocolate Nestle Galak 80g",
-      "detail": "UN",
-      "category": "Mercearia",
-      "department": "Mercearia",
-      "productType": "Doces e snacks",
-      "productTypes": [
-        "Doces e snacks"
-      ],
-      "storeCategory": "59",
-      "price": 8.39,
-      "previousPrice": 8.89,
-      "icon": "🍫",
-      "tone": "#edf4e9",
-      "note": "Mais por menos · mín. 6 un. · Preço online oficial; pode variar na loja física",
-      "validFrom": "2026-11-23",
-      "validTo": "2026-11-29",
-      "source": "Ofertas online oficiais · retirada na loja",
-      "sourceUrl": "https://www.spanionline.com.br/ofertas"
-    },
-    {
       "id": "spani-10219-2026-11-23",
       "store": "Spani Atacadista",
       "storeLogo": "logos/spani.png",
@@ -39179,6 +38891,30 @@
       "price": 10.88,
       "previousPrice": 15.99,
       "icon": "🍞",
+      "tone": "#edf4e9",
+      "note": "Oferta · Preço online oficial; pode variar na loja física",
+      "validFrom": "2026-11-23",
+      "validTo": "2026-11-29",
+      "source": "Ofertas online oficiais · retirada na loja",
+      "sourceUrl": "https://www.spanionline.com.br/ofertas"
+    },
+    {
+      "id": "spani-10376-2026-11-23",
+      "store": "Spani Atacadista",
+      "storeLogo": "logos/spani.png",
+      "branch": "São João da Boa Vista · Jardim das Flores",
+      "name": "Copo Termico Darn 88ml C20",
+      "detail": "UN",
+      "category": "Mercearia",
+      "department": "Mercearia",
+      "productType": "Mercearia",
+      "productTypes": [
+        "Mercearia"
+      ],
+      "storeCategory": "32",
+      "price": 1.99,
+      "previousPrice": 4.49,
+      "icon": "🥤",
       "tone": "#edf4e9",
       "note": "Oferta · Preço online oficial; pode variar na loja física",
       "validFrom": "2026-11-23",
@@ -43100,30 +42836,6 @@
       "sourceUrl": "https://www.spanionline.com.br/ofertas"
     },
     {
-      "id": "spani-11620-2026-11-23",
-      "store": "Spani Atacadista",
-      "storeLogo": "logos/spani.png",
-      "branch": "São João da Boa Vista · Jardim das Flores",
-      "name": "Bebida Láctea Mocoquinha 200ml Tradicional",
-      "detail": "UN",
-      "category": "Frios e laticínios",
-      "department": "Frios e laticínios",
-      "productType": "Leites",
-      "productTypes": [
-        "Leites"
-      ],
-      "storeCategory": "105",
-      "price": 1.19,
-      "previousPrice": 1.39,
-      "icon": "🥛",
-      "tone": "#edf4e9",
-      "note": "Mais por menos · mín. 6 un. · Preço online oficial; pode variar na loja física",
-      "validFrom": "2026-11-23",
-      "validTo": "2026-11-29",
-      "source": "Ofertas online oficiais · retirada na loja",
-      "sourceUrl": "https://www.spanionline.com.br/ofertas"
-    },
-    {
       "id": "spani-11688-2026-11-23",
       "store": "Spani Atacadista",
       "storeLogo": "logos/spani.png",
@@ -43377,7 +43089,7 @@
         "Calçados"
       ],
       "storeCategory": "131",
-      "price": 34.9,
+      "price": 29.9,
       "previousPrice": 44.9,
       "icon": "👟",
       "tone": "#edf4e9",
@@ -44756,30 +44468,6 @@
       "sourceUrl": "https://www.spanionline.com.br/ofertas"
     },
     {
-      "id": "spani-12056-2026-11-23",
-      "store": "Spani Atacadista",
-      "storeLogo": "logos/spani.png",
-      "branch": "São João da Boa Vista · Jardim das Flores",
-      "name": "Suco Aurora 1,5l Uva Tinto",
-      "detail": "UN",
-      "category": "Bebidas",
-      "department": "Bebidas",
-      "productType": "Sucos e bebidas",
-      "productTypes": [
-        "Sucos e bebidas"
-      ],
-      "storeCategory": "35",
-      "price": 17.9,
-      "previousPrice": 18.9,
-      "icon": "🧃",
-      "tone": "#edf4e9",
-      "note": "Mais por menos · mín. 3 un. · Preço online oficial; pode variar na loja física",
-      "validFrom": "2026-11-23",
-      "validTo": "2026-11-29",
-      "source": "Ofertas online oficiais · retirada na loja",
-      "sourceUrl": "https://www.spanionline.com.br/ofertas"
-    },
-    {
       "id": "spani-12059-2026-11-23",
       "store": "Spani Atacadista",
       "storeLogo": "logos/spani.png",
@@ -45561,7 +45249,7 @@
         "Mercearia"
       ],
       "storeCategory": "131",
-      "price": 34.9,
+      "price": 29.9,
       "previousPrice": 35.9,
       "icon": "👟",
       "tone": "#edf4e9",
@@ -45585,7 +45273,7 @@
         "Mercearia"
       ],
       "storeCategory": "131",
-      "price": 34.9,
+      "price": 29.9,
       "previousPrice": 35.9,
       "icon": "👟",
       "tone": "#edf4e9",
@@ -45609,7 +45297,7 @@
         "Mercearia"
       ],
       "storeCategory": "131",
-      "price": 34.9,
+      "price": 29.9,
       "previousPrice": 35.9,
       "icon": "👟",
       "tone": "#edf4e9",
@@ -46052,30 +45740,6 @@
       "sourceUrl": "https://www.spanionline.com.br/ofertas"
     },
     {
-      "id": "spani-12269-2026-11-23",
-      "store": "Spani Atacadista",
-      "storeLogo": "logos/spani.png",
-      "branch": "São João da Boa Vista · Jardim das Flores",
-      "name": "Creme Dental Tandy 50g C/3",
-      "detail": "UN",
-      "category": "Higiene e cuidados",
-      "department": "Higiene e cuidados",
-      "productType": "Higiene pessoal",
-      "productTypes": [
-        "Higiene pessoal"
-      ],
-      "storeCategory": "221",
-      "price": 13.79,
-      "previousPrice": 14.89,
-      "icon": "🪥",
-      "tone": "#edf4e9",
-      "note": "Mais por menos · mín. 3 un. · Preço online oficial; pode variar na loja física",
-      "validFrom": "2026-11-23",
-      "validTo": "2026-11-29",
-      "source": "Ofertas online oficiais · retirada na loja",
-      "sourceUrl": "https://www.spanionline.com.br/ofertas"
-    },
-    {
       "id": "spani-12277-2026-11-23",
       "store": "Spani Atacadista",
       "storeLogo": "logos/spani.png",
@@ -46142,30 +45806,6 @@
       "icon": "🧴",
       "tone": "#edf4e9",
       "note": "Mais por menos · mín. 3 un. · Preço online oficial; pode variar na loja física",
-      "validFrom": "2026-11-23",
-      "validTo": "2026-11-29",
-      "source": "Ofertas online oficiais · retirada na loja",
-      "sourceUrl": "https://www.spanionline.com.br/ofertas"
-    },
-    {
-      "id": "spani-12278-2026-11-23",
-      "store": "Spani Atacadista",
-      "storeLogo": "logos/spani.png",
-      "branch": "São João da Boa Vista · Jardim das Flores",
-      "name": "Condicionador Palmolive Naturals 350ml Frizz Resist",
-      "detail": "UN",
-      "category": "Higiene e cuidados",
-      "department": "Higiene e cuidados",
-      "productType": "Higiene pessoal",
-      "productTypes": [
-        "Higiene pessoal"
-      ],
-      "storeCategory": "184",
-      "price": 8.9,
-      "previousPrice": 13.49,
-      "icon": "🧴",
-      "tone": "#edf4e9",
-      "note": "Oferta · Preço online oficial; pode variar na loja física",
       "validFrom": "2026-11-23",
       "validTo": "2026-11-29",
       "source": "Ofertas online oficiais · retirada na loja",
@@ -48644,30 +48284,6 @@
       "sourceUrl": "https://www.spanionline.com.br/ofertas"
     },
     {
-      "id": "spani-12776-2026-11-23",
-      "store": "Spani Atacadista",
-      "storeLogo": "logos/spani.png",
-      "branch": "São João da Boa Vista · Jardim das Flores",
-      "name": "Caixa De Pizza Imprimere N35 C/25",
-      "detail": "UN",
-      "category": "Congelados",
-      "department": "Congelados",
-      "productType": "Congelados",
-      "productTypes": [
-        "Congelados"
-      ],
-      "storeCategory": "25",
-      "price": 47.9,
-      "previousPrice": 52.9,
-      "icon": "🍕",
-      "tone": "#edf4e9",
-      "note": "Oferta · Preço online oficial; pode variar na loja física",
-      "validFrom": "2026-11-23",
-      "validTo": "2026-11-29",
-      "source": "Ofertas online oficiais · retirada na loja",
-      "sourceUrl": "https://www.spanionline.com.br/ofertas"
-    },
-    {
       "id": "spani-12779-2026-11-23",
       "store": "Spani Atacadista",
       "storeLogo": "logos/spani.png",
@@ -50937,7 +50553,7 @@
         "Calçados"
       ],
       "storeCategory": "131",
-      "price": 19.9,
+      "price": 17.9,
       "previousPrice": 28.9,
       "icon": "👟",
       "tone": "#edf4e9",
@@ -50961,7 +50577,7 @@
         "Calçados"
       ],
       "storeCategory": "131",
-      "price": 19.9,
+      "price": 17.9,
       "previousPrice": 28.9,
       "icon": "👟",
       "tone": "#edf4e9",
@@ -50985,7 +50601,7 @@
         "Calçados"
       ],
       "storeCategory": "131",
-      "price": 19.9,
+      "price": 17.9,
       "previousPrice": 28.9,
       "icon": "👟",
       "tone": "#edf4e9",
@@ -51273,7 +50889,7 @@
         "Calçados"
       ],
       "storeCategory": "131",
-      "price": 19.9,
+      "price": 17.9,
       "previousPrice": 23.9,
       "icon": "👟",
       "tone": "#edf4e9",
@@ -51297,7 +50913,7 @@
         "Café"
       ],
       "storeCategory": "131",
-      "price": 19.9,
+      "price": 17.9,
       "previousPrice": 25.9,
       "icon": "☕",
       "tone": "#edf4e9",
@@ -51321,7 +50937,7 @@
         "Café"
       ],
       "storeCategory": "131",
-      "price": 19.9,
+      "price": 17.9,
       "previousPrice": 25.9,
       "icon": "☕",
       "tone": "#edf4e9",
@@ -51441,7 +51057,7 @@
         "Calçados"
       ],
       "storeCategory": "131",
-      "price": 29.9,
+      "price": 22.9,
       "previousPrice": 33.9,
       "icon": "👟",
       "tone": "#edf4e9",
@@ -51465,7 +51081,7 @@
         "Calçados"
       ],
       "storeCategory": "131",
-      "price": 34.9,
+      "price": 29.9,
       "previousPrice": 38.9,
       "icon": "👟",
       "tone": "#edf4e9",
@@ -51489,7 +51105,7 @@
         "Calçados"
       ],
       "storeCategory": "131",
-      "price": 34.9,
+      "price": 29.9,
       "previousPrice": 38.9,
       "icon": "👟",
       "tone": "#edf4e9",
@@ -51513,7 +51129,7 @@
         "Calçados"
       ],
       "storeCategory": "131",
-      "price": 34.9,
+      "price": 29.9,
       "previousPrice": 39.9,
       "icon": "👟",
       "tone": "#edf4e9",
@@ -51537,7 +51153,7 @@
         "Calçados"
       ],
       "storeCategory": "131",
-      "price": 34.9,
+      "price": 29.9,
       "previousPrice": 39.9,
       "icon": "👟",
       "tone": "#edf4e9",
@@ -51561,7 +51177,7 @@
         "Calçados"
       ],
       "storeCategory": "131",
-      "price": 34.9,
+      "price": 29.9,
       "previousPrice": 39.9,
       "icon": "👟",
       "tone": "#edf4e9",
@@ -53348,30 +52964,6 @@
       "sourceUrl": "https://www.spanionline.com.br/ofertas"
     },
     {
-      "id": "spani-13550-2026-11-23",
-      "store": "Spani Atacadista",
-      "storeLogo": "logos/spani.png",
-      "branch": "São João da Boa Vista · Jardim das Flores",
-      "name": "Torrada Marilan Lev Magic Toast 110g Multicereais",
-      "detail": "UN",
-      "category": "Mercearia",
-      "department": "Mercearia",
-      "productType": "Mercearia",
-      "productTypes": [
-        "Mercearia"
-      ],
-      "storeCategory": "61",
-      "price": 5.49,
-      "previousPrice": 5.99,
-      "icon": "🍞",
-      "tone": "#edf4e9",
-      "note": "Mais por menos · mín. 6 un. · Preço online oficial; pode variar na loja física",
-      "validFrom": "2026-11-23",
-      "validTo": "2026-11-29",
-      "source": "Ofertas online oficiais · retirada na loja",
-      "sourceUrl": "https://www.spanionline.com.br/ofertas"
-    },
-    {
       "id": "spani-13551-2026-11-23",
       "store": "Spani Atacadista",
       "storeLogo": "logos/spani.png",
@@ -54302,30 +53894,6 @@
       "icon": "🏷️",
       "tone": "#edf4e9",
       "note": "Mais por menos · mín. 4 un. · Preço online oficial; pode variar na loja física",
-      "validFrom": "2026-11-23",
-      "validTo": "2026-11-29",
-      "source": "Ofertas online oficiais · retirada na loja",
-      "sourceUrl": "https://www.spanionline.com.br/ofertas"
-    },
-    {
-      "id": "spani-13816-2026-11-23",
-      "store": "Spani Atacadista",
-      "storeLogo": "logos/spani.png",
-      "branch": "São João da Boa Vista · Jardim das Flores",
-      "name": "Desodorante Aerossol Monange 200ml Anti Invisível",
-      "detail": "UN",
-      "category": "Higiene e cuidados",
-      "department": "Higiene e cuidados",
-      "productType": "Higiene pessoal",
-      "productTypes": [
-        "Higiene pessoal"
-      ],
-      "storeCategory": "188",
-      "price": 10.9,
-      "previousPrice": 11.9,
-      "icon": "🧴",
-      "tone": "#edf4e9",
-      "note": "Mais por menos · mín. 3 un. · Preço online oficial; pode variar na loja física",
       "validFrom": "2026-11-23",
       "validTo": "2026-11-29",
       "source": "Ofertas online oficiais · retirada na loja",

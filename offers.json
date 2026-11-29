@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T23:27:28.315Z",
+  "updatedAt": "2026-11-29T17:29:59.399Z",
   "stores": [
     {
       "name": "Sempre Vale",
@@ -31167,30 +31167,6 @@
       "sourceUrl": "https://www.spanionline.com.br/ofertas"
     },
     {
-      "id": "spani-1740-2026-11-23",
-      "store": "Spani Atacadista",
-      "storeLogo": "logos/spani.png",
-      "branch": "São João da Boa Vista · Jardim das Flores",
-      "name": "Filé de Sardinha Gomes da Costa em Óleo",
-      "detail": "125g",
-      "category": "Açougue e peixaria",
-      "department": "Açougue e peixaria",
-      "productType": "Peixes",
-      "productTypes": [
-        "Peixes"
-      ],
-      "storeCategory": "167",
-      "price": 10.19,
-      "previousPrice": 11.29,
-      "icon": "🐟",
-      "tone": "#edf4e9",
-      "note": "Mais por menos · mín. 3 un. · Preço online oficial; pode variar na loja física",
-      "validFrom": "2026-11-23",
-      "validTo": "2026-11-29",
-      "source": "Ofertas online oficiais · retirada na loja",
-      "sourceUrl": "https://www.spanionline.com.br/ofertas"
-    },
-    {
       "id": "spani-1741-2026-11-23",
       "store": "Spani Atacadista",
       "storeLogo": "logos/spani.png",
@@ -41866,30 +41842,6 @@
       "icon": "🧃",
       "tone": "#edf4e9",
       "note": "Mais por menos · mín. 6 un. · Preço online oficial; pode variar na loja física",
-      "validFrom": "2026-11-23",
-      "validTo": "2026-11-29",
-      "source": "Ofertas online oficiais · retirada na loja",
-      "sourceUrl": "https://www.spanionline.com.br/ofertas"
-    },
-    {
-      "id": "spani-3923-2026-11-23",
-      "store": "Spani Atacadista",
-      "storeLogo": "logos/spani.png",
-      "branch": "São João da Boa Vista · Jardim das Flores",
-      "name": "Amendoim Dori Japonês",
-      "detail": "500g",
-      "category": "Mercearia",
-      "department": "Mercearia",
-      "productType": "Mercearia",
-      "productTypes": [
-        "Mercearia"
-      ],
-      "storeCategory": "57",
-      "price": 8.9,
-      "previousPrice": 13.49,
-      "icon": "🥜",
-      "tone": "#edf4e9",
-      "note": "Oferta · Preço online oficial; pode variar na loja física",
       "validFrom": "2026-11-23",
       "validTo": "2026-11-29",
       "source": "Ofertas online oficiais · retirada na loja",
@@ -73894,30 +73846,6 @@
       "sourceUrl": "https://www.spanionline.com.br/ofertas"
     },
     {
-      "id": "spani-13119-2026-11-23",
-      "store": "Spani Atacadista",
-      "storeLogo": "logos/spani.png",
-      "branch": "São João da Boa Vista · Jardim das Flores",
-      "name": "Farinha de Milho Flocão Kisabor",
-      "detail": "500g",
-      "category": "Mercearia",
-      "department": "Mercearia",
-      "productType": "Mercearia",
-      "productTypes": [
-        "Mercearia"
-      ],
-      "storeCategory": "88",
-      "price": 2.29,
-      "previousPrice": 2.59,
-      "icon": "🌾",
-      "tone": "#edf4e9",
-      "note": "Mais por menos · mín. 6 un. · Preço online oficial; pode variar na loja física",
-      "validFrom": "2026-11-23",
-      "validTo": "2026-11-29",
-      "source": "Ofertas online oficiais · retirada na loja",
-      "sourceUrl": "https://www.spanionline.com.br/ofertas"
-    },
-    {
       "id": "spani-13121-2026-11-23",
       "store": "Spani Atacadista",
       "storeLogo": "logos/spani.png",
@@ -85714,30 +85642,6 @@
       "productType": "Doces e snacks",
       "productTypes": [
         "Doces e snacks"
-      ],
-      "storeCategory": "140",
-      "price": 11.99,
-      "previousPrice": 19.9,
-      "icon": "☕",
-      "tone": "#edf4e9",
-      "note": "Oferta · Preço online oficial; pode variar na loja física",
-      "validFrom": "2026-11-23",
-      "validTo": "2026-11-29",
-      "source": "Ofertas online oficiais · retirada na loja",
-      "sourceUrl": "https://www.spanionline.com.br/ofertas"
-    },
-    {
-      "id": "spani-15372-2026-11-23",
-      "store": "Spani Atacadista",
-      "storeLogo": "logos/spani.png",
-      "branch": "São João da Boa Vista · Jardim das Flores",
-      "name": "Capsula de Café Lor C/10 Brasil",
-      "detail": "52g",
-      "category": "Mercearia",
-      "department": "Mercearia",
-      "productType": "Café",
-      "productTypes": [
-        "Café"
       ],
       "storeCategory": "140",
       "price": 11.99,

@@ -72,6 +72,55 @@ test("resolveSpassoCampaignWeekdays prefers explicit campaign weekdays", () => {
   assert.deepEqual(days, [3, 5]);
 });
 
+test("wide encarte date range does not force weekday label on general offers", () => {
+  const campaign = {
+    from: "2026-11-17",
+    to: "2026-11-21",
+    offers: [{ cat: "Bebidas", name: "Pepsi" }],
+  };
+  assert.equal(resolveSpassoCampaignWeekdays(campaign, []), null);
+  const validity = spassoCampaignOfferValidity(campaign, [], new Date("2026-11-26T15:00:00Z"));
+  assert.equal(validity.validWeekdays, null);
+  assert.equal(validity.from, "2026-11-23");
+  assert.equal(validity.to, "2026-11-28");
+});
+
+test("hortifruti keeps terça–quarta spot under a wide campaign range", () => {
+  const campaign = {
+    from: "2026-11-17",
+    to: "2026-11-21",
+    offers: [{ cat: "Hortifruti", name: "Banana" }],
+  };
+  assert.deepEqual(resolveSpassoCampaignWeekdays(campaign, []), [2, 3]);
+});
+
+test("wide mixed encarte does not inherit a minority açougue spot", () => {
+  const campaign = {
+    from: "2026-11-17",
+    to: "2026-11-21",
+    offers: [
+      { cat: "Bebidas", name: "Pepsi" },
+      { cat: "Mercearia", name: "Arroz" },
+      { cat: "Limpeza", name: "Detergente" },
+      { cat: "Carnes", name: "Patinho" },
+    ],
+  };
+  assert.equal(resolveSpassoCampaignWeekdays(campaign, []), null);
+});
+
+test("spot weekdays stay when that category is the majority", () => {
+  const campaign = {
+    from: "2026-11-17",
+    to: "2026-11-21",
+    offers: [
+      { cat: "Hortifruti", name: "Banana" },
+      { cat: "Hortifruti", name: "Tomate" },
+      { cat: "Geral", name: "Ovos" },
+    ],
+  };
+  assert.deepEqual(resolveSpassoCampaignWeekdays(campaign, []), [2, 3]);
+});
+
 test("isSpassoSectionBannerName drops weekday headers", () => {
   assert.equal(isSpassoSectionBannerName("Terça e Quarta do Hortifruti"), true);
   assert.equal(isSpassoSectionBannerName("Banana Prata"), false);

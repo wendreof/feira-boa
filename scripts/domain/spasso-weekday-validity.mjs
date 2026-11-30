@@ -146,9 +146,6 @@ export function resolveSpassoCampaignWeekdays(campaign, flyerImageUrls) {
   const textDays = parseWeekdaysFromPortugueseText(campaign.label ?? "");
   if (textDays?.length) return textDays;
 
-  const rangeDays = weekdaysBetweenCalendarDates(campaign.from, campaign.to);
-  if (rangeDays?.length && rangeDays.length >= 4) return rangeDays;
-
   const filenameDays = flyerImageUrls
     .map((url) => inferSpassoWeekdaysFromFlyerUrl(url))
     .filter(Boolean);
@@ -167,9 +164,11 @@ export function resolveSpassoCampaignWeekdays(campaign, flyerImageUrls) {
       bestCatDays = key.split(",").map(Number);
     }
   }
-  if (bestCatDays?.length) return bestCatDays;
+  const offerCount = campaign.offers?.length ?? 0;
+  if (bestCatDays?.length && bestCount * 2 > offerCount) return bestCatDays;
 
-  if (rangeDays?.length) return rangeDays;
+  const rangeDays = weekdaysBetweenCalendarDates(campaign.from, campaign.to);
+  if (rangeDays?.length && rangeDays.length <= 3) return rangeDays;
 
   if (filenameDays.length === 1) return filenameDays[0];
 

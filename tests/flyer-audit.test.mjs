@@ -80,6 +80,53 @@ describe("flyer-audit", () => {
     assert.deepEqual(result.extra.map((offer) => offer.name), ["ALGODÃO BOLA"]);
   });
 
+  it("compareVisionOfferSets matches Forte Mix sabonete promo and mini salgado abbreviations", () => {
+    const expected = [
+      { name: "Sabonete", brand: "Lux", detail: "85g pack 6 un", category: "Higiene", price: 1.98 },
+      { name: "Mini Salgado Congelado", brand: "Felitá", detail: "300g", price: 6.99 },
+    ];
+    const actual = [
+      { name: "SABONETE 6UN LV+PG", brand: "Lux", detail: "85g", category: "Limpeza", price: 1.98 },
+      { name: "MINI SALGADO CONG", brand: "Felitá Chef", detail: "300g", price: 6.99 },
+    ];
+    const result = compareVisionOfferSets(expected, actual);
+    assert.equal(result.priceMismatches.length, 0);
+    assert.equal(result.missing.length, 0);
+    assert.equal(result.criticalCount, 0);
+  });
+
+  it("compareVisionOfferSets still rejects unrelated products and pack sizes", () => {
+    const pairs = [
+      [
+        { name: "Leite em pó", brand: "Ninho", detail: "400g", price: 9.99 },
+        { name: "LEITE CONDENSADO", brand: "NINHO", detail: "395G", price: 9.99 },
+      ],
+      [
+        { name: "Refrigerante", brand: "Coca-Cola", detail: "2L", price: 8.99 },
+        { name: "REFRIGERANTE COCA-COLA 1L", brand: "COCA-COLA", detail: "1L", price: 8.99 },
+      ],
+      [
+        { name: "Mini Salgado Congelado", brand: "Felitá", detail: "300g", price: 6.99 },
+        { name: "MINI PIZZA CONGELADA", brand: "FELITÁ", detail: "300g", price: 6.99 },
+      ],
+      [
+        { name: "Sabonete", brand: "Lux", detail: "85g", price: 1.98 },
+        { name: "SHAMPOO LV+PG", brand: "LUX", detail: "85G", price: 1.98 },
+      ],
+    ];
+    for (const [expected, actual] of pairs) {
+      const result = compareVisionOfferSets([expected], [actual]);
+      assert.equal(result.missing.length, 1, expected.name);
+      assert.equal(result.criticalCount, 1, expected.name);
+    }
+  });
+
+  it("compareVisionOfferSets still matches CONG to a feminine frozen name", () => {
+    const expected = [{ name: "Pizza Congelada", brand: "Sadia", detail: "460g", price: 12.9 }];
+    const actual = [{ name: "PIZZA CONG", brand: "SADIA", detail: "460G", price: 12.9 }];
+    assert.equal(compareVisionOfferSets(expected, actual).criticalCount, 0);
+  });
+
   it("compareVisionOfferSets does not treat filler words as the same product", () => {
     const pairs = [
       [

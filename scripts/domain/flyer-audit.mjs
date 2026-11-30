@@ -64,11 +64,15 @@ function comparableVisionName(offer) {
   name = name
     .replace(/\bcabothia\b/g, "cabotia")
     .replace(/\bgomina\b/g, "goma")
-    .replace(/\bcong\b/g, "congelada")
+    // CONG on a flyer is either "congelado" or "congelada".
+    .replace(/\bcong\b/g, "congelado congelada")
     .replace(/\bflex\b/g, "flexiveis")
     .replace(/\bachocolatado em po( felita)?$/, "achocolatado chef$1")
     .replace(/\btorrado e moido\b/g, " ")
     .replace(/\b\d+\s*(kg|ml|und|unid|un|g|l)\b/g, " ")
+    // "LV+PG" is a leve-e-pague stamp, not a product word.
+    .replace(/\blv\b/g, " ")
+    .replace(/\bpg\b/g, " ")
     .replace(/\bcom\b/g, " ")
     .replace(/\bcaro[cç]o\b/g, " ")
     .replace(/\btrad\b/g, " ")

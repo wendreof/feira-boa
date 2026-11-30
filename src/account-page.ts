@@ -15,6 +15,7 @@ import { bindPreferenceControls, bindThemeControls, saveThemePreference } from "
 import { accountState } from "./account-ui/state";
 import { setActionsDisabled, setStatus } from "./account-ui/ui";
 import { writeCachedDisplayName } from "../scripts/domain/display-name-cache.mjs";
+import { confirmDestructive } from "./shared/destructive-confirm";
 import { displayNameInput, email, favoriteProductTypes, favoriteStores, signOutButton, deleteAccountButton } from "./account-ui/dom";
 
 function bindAccountActions(): void {
@@ -31,7 +32,7 @@ function bindAccountActions(): void {
   });
 
   deleteAccountButton.addEventListener("click", async () => {
-    if (!window.confirm("Excluir sua conta e os dados sincronizados? Esta ação não pode ser desfeita.")) return;
+    if (!await confirmDestructive("Excluir sua conta e os dados sincronizados? Esta ação não pode ser desfeita.", "Excluir conta")) return;
     setActionsDisabled(true);
     setStatus("Excluindo conta…");
     try {

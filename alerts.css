@@ -154,11 +154,18 @@
   transition: border-color 0.15s, box-shadow 0.15s;
 }
 
-.alert-form select:focus,
-.alert-form .price-input input:focus {
-  outline: none;
+.alert-form select:focus-visible,
+.alert-form .price-input input:focus-visible {
+  outline: 3px solid #155b3b;
+  outline-offset: 2px;
   border-color: #70a383;
-  box-shadow: 0 0 0 3px #155b3b1f;
+}
+
+@media (forced-colors: active) {
+  .alert-form select:focus-visible,
+  .alert-form .price-input input:focus-visible {
+    outline: 3px solid CanvasText;
+  }
 }
 
 .alert-form .price-input {

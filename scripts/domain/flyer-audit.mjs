@@ -66,6 +66,9 @@ function comparableVisionName(offer) {
     .replace(/\bgomina\b/g, "goma")
     .replace(/\bcong\b/g, "congelada")
     .replace(/\bflex\b/g, "flexiveis")
+    .replace(/\bachocolatado em po( felita)?$/, "achocolatado chef$1")
+    .replace(/\btorrado e moido\b/g, " ")
+    .replace(/\b\d+\s*(kg|ml|und|unid|un|g|l)\b/g, " ")
     .replace(/\bcom\b/g, " ")
     .replace(/\bcaro[cç]o\b/g, " ")
     .replace(/\btrad\b/g, " ")
@@ -150,8 +153,33 @@ function visionPriceDelta(expectedPrice, actualPrice, priceEpsilon) {
   return delta;
 }
 
+/** @param {{ name?: string, detail?: string }} offer */
+function packSizes(offer) {
+  const text = comparableText(`${offer.name ?? ""} ${offer.detail ?? ""}`);
+  const sizes = new Set();
+  for (const match of text.matchAll(/\b(\d+)\s*(kg|ml|und|unid|un|g|l)\b/g)) {
+    sizes.add(`${match[1]}${match[2]}`);
+  }
+  return sizes;
+}
+
+/**
+ * Both sides name a pack size and share none. An "ou" line that lists every
+ * expected size still matches; 2L does not match 1L.
+ * @param {{ name?: string, detail?: string }} expected
+ * @param {{ name?: string, detail?: string }} actual
+ */
+function packSizesConflict(expected, actual) {
+  const left = packSizes(expected);
+  const right = packSizes(actual);
+  if (left.size === 0 || right.size === 0) return false;
+  for (const size of left) if (right.has(size)) return false;
+  return true;
+}
+
 function visionOffersAlign(expected, actual, priceEpsilon) {
   if (visionPriceDelta(Number(expected.price), Number(actual.price), priceEpsilon) > priceEpsilon) return false;
+  if (packSizesConflict(expected, actual)) return false;
   if (visionAuditKey(expected) === visionAuditKey(actual)) return true;
   return visionNamesAlign(expected, actual);
 }

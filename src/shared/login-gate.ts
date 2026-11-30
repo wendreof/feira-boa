@@ -1,6 +1,7 @@
 // Convite de login para paginas publicas quando nao ha sessao.
 // Ativa-se apenas em <body data-login-gate>; a pagina inicial usa login-prompt.ts.
 import { supabase } from "../supabase-client";
+import { bindDialogLightDismiss } from "./bind-dialog-light-dismiss";
 
 const DIALOG_HTML = `
 <div class="login-prompt-card">
@@ -23,6 +24,7 @@ function loginUrl(): URL {
 function mountDialog(): HTMLDialogElement {
   const dialog = document.createElement("dialog");
   dialog.className = "login-prompt";
+  dialog.setAttribute("closedby", "any");
   dialog.setAttribute("aria-labelledby", "login-gate-title");
   dialog.setAttribute("aria-describedby", "login-gate-description");
   dialog.innerHTML = DIALOG_HTML;
@@ -40,9 +42,7 @@ async function showGateWhenSignedOut(): Promise<void> {
   dialog.querySelector<HTMLButtonElement>("#login-gate-continue")?.addEventListener("click", () => {
     window.location.assign(loginUrl());
   });
-  dialog.addEventListener("click", (event) => {
-    if (event.target === dialog) dialog.close();
-  });
+  bindDialogLightDismiss(dialog);
   if (typeof dialog.showModal === "function") dialog.showModal();
 }
 

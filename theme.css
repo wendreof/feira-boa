@@ -1,3 +1,7 @@
+:root {
+  color-scheme: light;
+}
+
 :root[data-theme="dark"] {
   color-scheme: dark;
   --ink: #e8eee9;
@@ -311,6 +315,12 @@
   background: linear-gradient(165deg, #27332b 0%, #1f2a24 100%);
   border-color: #456b4d;
   box-shadow: 0 8px 22px #00000055;
+}
+
+:root[data-theme="dark"] .store-filters--chips .store-filter-chip:focus-visible,
+:root[data-theme="dark"] .alert-form select:focus-visible,
+:root[data-theme="dark"] .alert-form .price-input input:focus-visible {
+  outline-color: #d7f5e0;
 }
 
 :root[data-theme="dark"] .store-filters--chips .store-filter-chip.active {

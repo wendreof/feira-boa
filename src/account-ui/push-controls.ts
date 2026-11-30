@@ -7,6 +7,7 @@ import {
   subscribeToPush,
   unsubscribeFromPush,
 } from "../push";
+import { confirmDestructive } from "../shared/destructive-confirm";
 import { accountState } from "./state";
 import { setPushFeedback } from "./ui";
 import {
@@ -88,7 +89,7 @@ async function activatePush(button: HTMLButtonElement): Promise<void> {
     setPushFeedback("Este navegador não oferece suporte a notificações push.");
     return;
   }
-  const approved = window.confirm("A Feira Boa poderá enviar alertas de preço que você criou, com produto, loja, preço e validade da oferta. Deseja ativar notificações neste dispositivo?");
+  const approved = await confirmDestructive("A Feira Boa poderá enviar alertas de preço que você criou, com produto, loja, preço e validade da oferta. Deseja ativar notificações neste dispositivo?", "Ativar");
   if (!approved) return;
 
   button.disabled = true;

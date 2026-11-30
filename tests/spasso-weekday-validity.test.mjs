@@ -121,6 +121,11 @@ test("spot weekdays stay when that category is the majority", () => {
   assert.deepEqual(resolveSpassoCampaignWeekdays(campaign, []), [2, 3]);
 });
 
+test("short calendar window supplies weekdays when the campaign has no offers", () => {
+  const campaign = { from: "2026-11-23", to: "2026-11-24" };
+  assert.deepEqual(resolveSpassoCampaignWeekdays(campaign, []), [1, 2]);
+});
+
 test("isSpassoSectionBannerName drops weekday headers", () => {
   assert.equal(isSpassoSectionBannerName("Terça e Quarta do Hortifruti"), true);
   assert.equal(isSpassoSectionBannerName("Banana Prata"), false);

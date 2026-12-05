@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T17:50:39.094Z",
+  "updatedAt": "2026-12-05T23:55:26.350Z",
   "stores": [
     {
       "name": "Sempre Vale",
@@ -49691,30 +49691,6 @@
       "sourceUrl": "https://www.spanionline.com.br/ofertas"
     },
     {
-      "id": "spani-8341-2026-11-30",
-      "store": "Spani Atacadista",
-      "storeLogo": "logos/spani.png",
-      "branch": "São João da Boa Vista · Jardim das Flores",
-      "name": "Pate de Atum Coqueiro Tradicional",
-      "detail": "170g",
-      "category": "Açougue e peixaria",
-      "department": "Açougue e peixaria",
-      "productType": "Peixes",
-      "productTypes": [
-        "Peixes"
-      ],
-      "storeCategory": "115",
-      "price": 7.99,
-      "previousPrice": 8.79,
-      "icon": "🐟",
-      "tone": "#edf4e9",
-      "note": "Mais por menos · mín. 3 un. · Preço online oficial; pode variar na loja física",
-      "validFrom": "2026-11-30",
-      "validTo": "2026-12-06",
-      "source": "Ofertas online oficiais · retirada na loja",
-      "sourceUrl": "https://www.spanionline.com.br/ofertas"
-    },
-    {
       "id": "spani-8342-2026-11-30",
       "store": "Spani Atacadista",
       "storeLogo": "logos/spani.png",
@@ -64621,54 +64597,6 @@
       "sourceUrl": "https://www.spanionline.com.br/ofertas"
     },
     {
-      "id": "spani-12864-2026-11-30",
-      "store": "Spani Atacadista",
-      "storeLogo": "logos/spani.png",
-      "branch": "São João da Boa Vista · Jardim das Flores",
-      "name": "Abobrinha Italiana",
-      "detail": "kg",
-      "category": "Hortifruti",
-      "department": "Hortifruti",
-      "productType": "Hortifruti",
-      "productTypes": [
-        "Hortifruti"
-      ],
-      "storeCategory": "117",
-      "price": 1.45,
-      "previousPrice": 4.45,
-      "icon": "🥒",
-      "tone": "#edf4e9",
-      "note": "Oferta · Preço online oficial; pode variar na loja física",
-      "validFrom": "2026-11-30",
-      "validTo": "2026-12-06",
-      "source": "Ofertas online oficiais · retirada na loja",
-      "sourceUrl": "https://www.spanionline.com.br/ofertas"
-    },
-    {
-      "id": "spani-12869-2026-11-30",
-      "store": "Spani Atacadista",
-      "storeLogo": "logos/spani.png",
-      "branch": "São João da Boa Vista · Jardim das Flores",
-      "name": "Banana Prata",
-      "detail": "kg",
-      "category": "Hortifruti",
-      "department": "Hortifruti",
-      "productType": "Hortifruti",
-      "productTypes": [
-        "Hortifruti"
-      ],
-      "storeCategory": "119",
-      "price": 3.91,
-      "previousPrice": 6.79,
-      "icon": "🍌",
-      "tone": "#edf4e9",
-      "note": "Oferta · Preço online oficial; pode variar na loja física",
-      "validFrom": "2026-11-30",
-      "validTo": "2026-12-06",
-      "source": "Ofertas online oficiais · retirada na loja",
-      "sourceUrl": "https://www.spanionline.com.br/ofertas"
-    },
-    {
       "id": "spani-12876-2026-11-30",
       "store": "Spani Atacadista",
       "storeLogo": "logos/spani.png",
@@ -65389,30 +65317,6 @@
       "sourceUrl": "https://www.spanionline.com.br/ofertas"
     },
     {
-      "id": "spani-12995-2026-11-30",
-      "store": "Spani Atacadista",
-      "storeLogo": "logos/spani.png",
-      "branch": "São João da Boa Vista · Jardim das Flores",
-      "name": "Absorvente Always Noites Tranquilas Suave Xg 26 unidades",
-      "detail": "un",
-      "category": "Higiene e cuidados",
-      "department": "Higiene e cuidados",
-      "productType": "Higiene pessoal",
-      "productTypes": [
-        "Higiene pessoal"
-      ],
-      "storeCategory": "194",
-      "price": 25.9,
-      "previousPrice": 28.9,
-      "icon": "🧻",
-      "tone": "#edf4e9",
-      "note": "Mais por menos · mín. 3 un. · Preço online oficial; pode variar na loja física",
-      "validFrom": "2026-11-30",
-      "validTo": "2026-12-06",
-      "source": "Ofertas online oficiais · retirada na loja",
-      "sourceUrl": "https://www.spanionline.com.br/ofertas"
-    },
-    {
       "id": "spani-12996-2026-11-30",
       "store": "Spani Atacadista",
       "storeLogo": "logos/spani.png",
@@ -66125,30 +66029,6 @@
       "price": 3.89,
       "previousPrice": 4.29,
       "icon": "🧅",
-      "tone": "#edf4e9",
-      "note": "Mais por menos · mín. 6 un. · Preço online oficial; pode variar na loja física",
-      "validFrom": "2026-11-30",
-      "validTo": "2026-12-06",
-      "source": "Ofertas online oficiais · retirada na loja",
-      "sourceUrl": "https://www.spanionline.com.br/ofertas"
-    },
-    {
-      "id": "spani-13118-2026-11-30",
-      "store": "Spani Atacadista",
-      "storeLogo": "logos/spani.png",
-      "branch": "São João da Boa Vista · Jardim das Flores",
-      "name": "Fubá Mimoso Kisabor",
-      "detail": "1kg",
-      "category": "Mercearia",
-      "department": "Mercearia",
-      "productType": "Mercearia",
-      "productTypes": [
-        "Mercearia"
-      ],
-      "storeCategory": "87",
-      "price": 4.99,
-      "previousPrice": 5.49,
-      "icon": "🏷️",
       "tone": "#edf4e9",
       "note": "Mais por menos · mín. 6 un. · Preço online oficial; pode variar na loja física",
       "validFrom": "2026-11-30",
@@ -76431,12 +76311,12 @@
       "sourceUrl": "https://www.spanionline.com.br/ofertas"
     },
     {
-      "id": "spani-15283-2026-11-30",
+      "id": "spani-15279-2026-11-30",
       "store": "Spani Atacadista",
       "storeLogo": "logos/spani.png",
       "branch": "São João da Boa Vista · Jardim das Flores",
       "name": "Batata Palha Elma Chips Tradicional",
-      "detail": "190g",
+      "detail": "360g",
       "category": "Mercearia",
       "department": "Mercearia",
       "productType": "Doces e snacks",
@@ -76444,8 +76324,8 @@
         "Doces e snacks"
       ],
       "storeCategory": "54",
-      "price": 14.9,
-      "previousPrice": 16.39,
+      "price": 22.9,
+      "previousPrice": 24.9,
       "icon": "🥨",
       "tone": "#edf4e9",
       "note": "Mais por menos · mín. 2 un. · Preço online oficial; pode variar na loja física",

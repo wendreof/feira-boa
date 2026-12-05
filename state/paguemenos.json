@@ -9,7 +9,7 @@
     "from": "2026-11-30",
     "to": "2026-12-06"
   },
-  "fetchedAt": "2026-12-04T17:45:53.824Z",
+  "fetchedAt": "2026-12-05T00:42:04.134Z",
   "sourceUrl": "https://www.superpaguemenos.com.br/ofertas?productclusterids=161&fuzzy=0&operator=and&facets=productclusterids%2Cfuzzy%2Coperator&sort=score_desc&page=0",
   "offers": [
     {
@@ -301,6 +301,30 @@
       "sourceUrl": "https://www.superpaguemenos.com.br/ofertas?productclusterids=161&fuzzy=0&operator=and&facets=productclusterids%2Cfuzzy%2Coperator&sort=score_desc&page=0"
     },
     {
+      "id": "paguemenos-hidratante-labial-nivea-cereja-shine-nivea-4-8g-2026-11-30",
+      "store": "Pague Menos",
+      "storeLogo": "logos/paguemenos.png",
+      "branch": "Loja 33 · Jardim Santo André",
+      "name": "Hidratante Labial Nivea Cereja Shine",
+      "detail": "4,8g",
+      "category": "Higiene e cuidados",
+      "department": "Higiene e cuidados",
+      "productType": "Higiene pessoal",
+      "productTypes": [
+        "Higiene pessoal"
+      ],
+      "storeCategory": "Perfumaria/Facial/Protetor Labial",
+      "price": 27.99,
+      "previousPrice": null,
+      "icon": "🧴",
+      "tone": "#edf4e9",
+      "note": "Preço online oficial; pode variar na loja física",
+      "validFrom": "2026-11-30",
+      "validTo": "2026-12-06",
+      "source": "Ofertas online oficiais · Loja 33",
+      "sourceUrl": "https://www.superpaguemenos.com.br/ofertas?productclusterids=161&fuzzy=0&operator=and&facets=productclusterids%2Cfuzzy%2Coperator&sort=score_desc&page=0"
+    },
+    {
       "id": "paguemenos-hidratante-labial-nivea-amora-shine-nivea-4-8g-2026-11-30",
       "store": "Pague Menos",
       "storeLogo": "logos/paguemenos.png",
@@ -339,7 +363,7 @@
       ],
       "storeCategory": "Perfumaria/Corpo/Loção Hidratante",
       "price": 12.99,
-      "previousPrice": 20.99,
+      "previousPrice": 21.99,
       "icon": "🧴",
       "tone": "#edf4e9",
       "note": "Preço online oficial; pode variar na loja física",
@@ -389,6 +413,30 @@
       "price": 27.99,
       "previousPrice": null,
       "icon": "🏷️",
+      "tone": "#edf4e9",
+      "note": "Preço online oficial; pode variar na loja física",
+      "validFrom": "2026-11-30",
+      "validTo": "2026-12-06",
+      "source": "Ofertas online oficiais · Loja 33",
+      "sourceUrl": "https://www.superpaguemenos.com.br/ofertas?productclusterids=161&fuzzy=0&operator=and&facets=productclusterids%2Cfuzzy%2Coperator&sort=score_desc&page=0"
+    },
+    {
+      "id": "paguemenos-hidratante-labial-nivea-original-care-nivea-4-8g-2026-11-30",
+      "store": "Pague Menos",
+      "storeLogo": "logos/paguemenos.png",
+      "branch": "Loja 33 · Jardim Santo André",
+      "name": "Hidratante Labial Nivea Original Care",
+      "detail": "4,8g",
+      "category": "Higiene e cuidados",
+      "department": "Higiene e cuidados",
+      "productType": "Higiene pessoal",
+      "productTypes": [
+        "Higiene pessoal"
+      ],
+      "storeCategory": "Perfumaria/Facial/Protetor Labial",
+      "price": 27.99,
+      "previousPrice": null,
+      "icon": "🧴",
       "tone": "#edf4e9",
       "note": "Preço online oficial; pode variar na loja física",
       "validFrom": "2026-11-30",
@@ -781,6 +829,30 @@
       "sourceUrl": "https://www.superpaguemenos.com.br/ofertas?productclusterids=161&fuzzy=0&operator=and&facets=productclusterids%2Cfuzzy%2Coperator&sort=score_desc&page=0"
     },
     {
+      "id": "paguemenos-locao-hidratante-nivea-firmador-q10-vitamina-c-pele-seca-nivea-200ml-2026-11-30",
+      "store": "Pague Menos",
+      "storeLogo": "logos/paguemenos.png",
+      "branch": "Loja 33 · Jardim Santo André",
+      "name": "Loção Hidratante Nivea Firmador Q10 + Vitamina C Pele Seca",
+      "detail": "200ml",
+      "category": "Higiene e cuidados",
+      "department": "Higiene e cuidados",
+      "productType": "Higiene pessoal",
+      "productTypes": [
+        "Higiene pessoal"
+      ],
+      "storeCategory": "Perfumaria/Corpo/Loção Hidratante",
+      "price": 38.99,
+      "previousPrice": null,
+      "icon": "🧴",
+      "tone": "#edf4e9",
+      "note": "Preço online oficial; pode variar na loja física",
+      "validFrom": "2026-11-30",
+      "validTo": "2026-12-06",
+      "source": "Ofertas online oficiais · Loja 33",
+      "sourceUrl": "https://www.superpaguemenos.com.br/ofertas?productclusterids=161&fuzzy=0&operator=and&facets=productclusterids%2Cfuzzy%2Coperator&sort=score_desc&page=0"
+    },
+    {
       "id": "paguemenos-creme-hidratante-nivea-soft-nivea-97g-2026-11-30",
       "store": "Pague Menos",
       "storeLogo": "logos/paguemenos.png",
@@ -901,6 +973,30 @@
       "sourceUrl": "https://www.superpaguemenos.com.br/ofertas?productclusterids=161&fuzzy=0&operator=and&facets=productclusterids%2Cfuzzy%2Coperator&sort=score_desc&page=0"
     },
     {
+      "id": "paguemenos-creme-facial-nivea-antissinais-q10-energy-noite-nivea-50g-2026-11-30",
+      "store": "Pague Menos",
+      "storeLogo": "logos/paguemenos.png",
+      "branch": "Loja 33 · Jardim Santo André",
+      "name": "Creme Facial Nivea Antissinais Q10 Energy Noite",
+      "detail": "50g",
+      "category": "Higiene e cuidados",
+      "department": "Higiene e cuidados",
+      "productType": "Higiene pessoal",
+      "productTypes": [
+        "Higiene pessoal"
+      ],
+      "storeCategory": "Perfumaria/Facial/Creme Facial",
+      "price": 59.9,
+      "previousPrice": null,
+      "icon": "🏷️",
+      "tone": "#edf4e9",
+      "note": "Preço online oficial; pode variar na loja física",
+      "validFrom": "2026-11-30",
+      "validTo": "2026-12-06",
+      "source": "Ofertas online oficiais · Loja 33",
+      "sourceUrl": "https://www.superpaguemenos.com.br/ofertas?productclusterids=161&fuzzy=0&operator=and&facets=productclusterids%2Cfuzzy%2Coperator&sort=score_desc&page=0"
+    },
+    {
       "id": "paguemenos-creme-facial-nivea-antissinais-q10-energy-dia-fps-15-nivea-50g-2026-11-30",
       "store": "Pague Menos",
       "storeLogo": "logos/paguemenos.png",
@@ -917,6 +1013,30 @@
       "price": 59.9,
       "previousPrice": null,
       "icon": "🏷️",
+      "tone": "#edf4e9",
+      "note": "Preço online oficial; pode variar na loja física",
+      "validFrom": "2026-11-30",
+      "validTo": "2026-12-06",
+      "source": "Ofertas online oficiais · Loja 33",
+      "sourceUrl": "https://www.superpaguemenos.com.br/ofertas?productclusterids=161&fuzzy=0&operator=and&facets=productclusterids%2Cfuzzy%2Coperator&sort=score_desc&page=0"
+    },
+    {
+      "id": "paguemenos-queijo-parmesao-galbani-fracionado-galbani-180g-2026-11-30",
+      "store": "Pague Menos",
+      "storeLogo": "logos/paguemenos.png",
+      "branch": "Loja 33 · Jardim Santo André",
+      "name": "Queijo Parmesão Galbani Fracionado",
+      "detail": "180g",
+      "category": "Frios e laticínios",
+      "department": "Frios e laticínios",
+      "productType": "Queijos e requeijão",
+      "productTypes": [
+        "Queijos e requeijão"
+      ],
+      "storeCategory": "Frios e Laticínios/Queijo/Queijo Parmesão",
+      "price": 30.99,
+      "previousPrice": null,
+      "icon": "🧀",
       "tone": "#edf4e9",
       "note": "Preço online oficial; pode variar na loja física",
       "validFrom": "2026-11-30",
@@ -1517,30 +1637,6 @@
       "price": 8.99,
       "previousPrice": null,
       "icon": "🥣",
-      "tone": "#edf4e9",
-      "note": "Preço online oficial; pode variar na loja física",
-      "validFrom": "2026-11-30",
-      "validTo": "2026-12-06",
-      "source": "Ofertas online oficiais · Loja 33",
-      "sourceUrl": "https://www.superpaguemenos.com.br/ofertas?productclusterids=161&fuzzy=0&operator=and&facets=productclusterids%2Cfuzzy%2Coperator&sort=score_desc&page=0"
-    },
-    {
-      "id": "paguemenos-creme-facial-nivea-antissinais-q10-energy-noite-nivea-50g-2026-11-30",
-      "store": "Pague Menos",
-      "storeLogo": "logos/paguemenos.png",
-      "branch": "Loja 33 · Jardim Santo André",
-      "name": "Creme Facial Nivea Antissinais Q10 Energy Noite",
-      "detail": "50g",
-      "category": "Higiene e cuidados",
-      "department": "Higiene e cuidados",
-      "productType": "Higiene pessoal",
-      "productTypes": [
-        "Higiene pessoal"
-      ],
-      "storeCategory": "Perfumaria/Facial/Creme Facial",
-      "price": 59.9,
-      "previousPrice": null,
-      "icon": "🏷️",
       "tone": "#edf4e9",
       "note": "Preço online oficial; pode variar na loja física",
       "validFrom": "2026-11-30",

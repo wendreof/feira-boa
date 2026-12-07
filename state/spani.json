@@ -9,7 +9,7 @@
     "from": "2026-11-30",
     "to": "2026-12-06"
   },
-  "fetchedAt": "2026-12-05T23:55:26.317Z",
+  "fetchedAt": "2026-12-07T00:00:19.578Z",
   "sourceUrl": "https://www.spanionline.com.br/ofertas",
   "offers": [
     {
@@ -11845,30 +11845,6 @@
       "sourceUrl": "https://www.spanionline.com.br/ofertas"
     },
     {
-      "id": "spani-2586-2026-11-30",
-      "store": "Spani Atacadista",
-      "storeLogo": "logos/spani.png",
-      "branch": "São João da Boa Vista · Jardim das Flores",
-      "name": "Cápsula De Café 3 Corações C/10 Ameno",
-      "detail": "UN",
-      "category": "Mercearia",
-      "department": "Mercearia",
-      "productType": "Café",
-      "productTypes": [
-        "Café"
-      ],
-      "storeCategory": "140",
-      "price": 19.9,
-      "previousPrice": 21.89,
-      "icon": "☕",
-      "tone": "#edf4e9",
-      "note": "Mais por menos · mín. 3 un. · Preço online oficial; pode variar na loja física",
-      "validFrom": "2026-11-30",
-      "validTo": "2026-12-06",
-      "source": "Ofertas online oficiais · retirada na loja",
-      "sourceUrl": "https://www.spanionline.com.br/ofertas"
-    },
-    {
       "id": "spani-2587-2026-11-30",
       "store": "Spani Atacadista",
       "storeLogo": "logos/spani.png",
@@ -11946,30 +11922,6 @@
       "storeLogo": "logos/spani.png",
       "branch": "São João da Boa Vista · Jardim das Flores",
       "name": "Cápsula De Café 3 Corações C/10 Supremo",
-      "detail": "UN",
-      "category": "Mercearia",
-      "department": "Mercearia",
-      "productType": "Café",
-      "productTypes": [
-        "Café"
-      ],
-      "storeCategory": "140",
-      "price": 19.9,
-      "previousPrice": 21.89,
-      "icon": "☕",
-      "tone": "#edf4e9",
-      "note": "Mais por menos · mín. 3 un. · Preço online oficial; pode variar na loja física",
-      "validFrom": "2026-11-30",
-      "validTo": "2026-12-06",
-      "source": "Ofertas online oficiais · retirada na loja",
-      "sourceUrl": "https://www.spanionline.com.br/ofertas"
-    },
-    {
-      "id": "spani-2594-2026-11-30",
-      "store": "Spani Atacadista",
-      "storeLogo": "logos/spani.png",
-      "branch": "São João da Boa Vista · Jardim das Flores",
-      "name": "Cápsula De Café 3 Corações C/10 Vibrante",
       "detail": "UN",
       "category": "Mercearia",
       "department": "Mercearia",
@@ -20501,30 +20453,6 @@
       "storeCategory": "54",
       "price": 15.9,
       "previousPrice": 17.9,
-      "icon": "🥨",
-      "tone": "#edf4e9",
-      "note": "Mais por menos · mín. 2 un. · Preço online oficial; pode variar na loja física",
-      "validFrom": "2026-11-30",
-      "validTo": "2026-12-06",
-      "source": "Ofertas online oficiais · retirada na loja",
-      "sourceUrl": "https://www.spanionline.com.br/ofertas"
-    },
-    {
-      "id": "spani-4874-2026-11-30",
-      "store": "Spani Atacadista",
-      "storeLogo": "logos/spani.png",
-      "branch": "São João da Boa Vista · Jardim das Flores",
-      "name": "Salgadinho Ruffles 167g Cebola E Salsa",
-      "detail": "UN",
-      "category": "Mercearia",
-      "department": "Mercearia",
-      "productType": "Doces e snacks",
-      "productTypes": [
-        "Doces e snacks"
-      ],
-      "storeCategory": "54",
-      "price": 15.9,
-      "previousPrice": 16.9,
       "icon": "🥨",
       "tone": "#edf4e9",
       "note": "Mais por menos · mín. 2 un. · Preço online oficial; pode variar na loja física",
@@ -55772,30 +55700,6 @@
       "sourceUrl": "https://www.spanionline.com.br/ofertas"
     },
     {
-      "id": "spani-14330-2026-11-30",
-      "store": "Spani Atacadista",
-      "storeLogo": "logos/spani.png",
-      "branch": "São João da Boa Vista · Jardim das Flores",
-      "name": "Suco Natural One Limonada 1,7l Refrigerado",
-      "detail": "UN",
-      "category": "Bebidas",
-      "department": "Bebidas",
-      "productType": "Sucos e bebidas",
-      "productTypes": [
-        "Sucos e bebidas"
-      ],
-      "storeCategory": "35",
-      "price": 20.9,
-      "previousPrice": 21.9,
-      "icon": "🧃",
-      "tone": "#edf4e9",
-      "note": "Mais por menos · mín. 3 un. · Preço online oficial; pode variar na loja física",
-      "validFrom": "2026-11-30",
-      "validTo": "2026-12-06",
-      "source": "Ofertas online oficiais · retirada na loja",
-      "sourceUrl": "https://www.spanionline.com.br/ofertas"
-    },
-    {
       "id": "spani-14334-2026-11-30",
       "store": "Spani Atacadista",
       "storeLogo": "logos/spani.png",
@@ -60526,30 +60430,6 @@
       "sourceUrl": "https://www.spanionline.com.br/ofertas"
     },
     {
-      "id": "spani-15233-2026-11-30",
-      "store": "Spani Atacadista",
-      "storeLogo": "logos/spani.png",
-      "branch": "São João da Boa Vista · Jardim das Flores",
-      "name": "Ovos Iana Branco Extra Bandeja C/20",
-      "detail": "UN",
-      "category": "Mercearia",
-      "department": "Mercearia",
-      "productType": "Ovos",
-      "productTypes": [
-        "Ovos"
-      ],
-      "storeCategory": "120",
-      "price": 10.99,
-      "previousPrice": 12.99,
-      "icon": "🥚",
-      "tone": "#edf4e9",
-      "note": "Oferta · Preço online oficial; pode variar na loja física",
-      "validFrom": "2026-11-30",
-      "validTo": "2026-12-06",
-      "source": "Ofertas online oficiais · retirada na loja",
-      "sourceUrl": "https://www.spanionline.com.br/ofertas"
-    },
-    {
       "id": "spani-15236-2026-11-30",
       "store": "Spani Atacadista",
       "storeLogo": "logos/spani.png",
@@ -60880,30 +60760,6 @@
       "icon": "🪥",
       "tone": "#edf4e9",
       "note": "Mais por menos · mín. 3 un. · Preço online oficial; pode variar na loja física",
-      "validFrom": "2026-11-30",
-      "validTo": "2026-12-06",
-      "source": "Ofertas online oficiais · retirada na loja",
-      "sourceUrl": "https://www.spanionline.com.br/ofertas"
-    },
-    {
-      "id": "spani-15290-2026-11-30",
-      "store": "Spani Atacadista",
-      "storeLogo": "logos/spani.png",
-      "branch": "São João da Boa Vista · Jardim das Flores",
-      "name": "Cheiro Verde Agro Paquy",
-      "detail": "UN",
-      "category": "Mercearia",
-      "department": "Mercearia",
-      "productType": "Mercearia",
-      "productTypes": [
-        "Mercearia"
-      ],
-      "storeCategory": "118",
-      "price": 1.89,
-      "previousPrice": 3.69,
-      "icon": "🏷️",
-      "tone": "#edf4e9",
-      "note": "Oferta · Preço online oficial; pode variar na loja física",
       "validFrom": "2026-11-30",
       "validTo": "2026-12-06",
       "source": "Ofertas online oficiais · retirada na loja",
@@ -64384,6 +64240,30 @@
       "icon": "🧺",
       "tone": "#edf4e9",
       "note": "Mais por menos · mín. 3 un. · Preço online oficial; pode variar na loja física",
+      "validFrom": "2026-11-30",
+      "validTo": "2026-12-06",
+      "source": "Ofertas online oficiais · retirada na loja",
+      "sourceUrl": "https://www.spanionline.com.br/ofertas"
+    },
+    {
+      "id": "spani-15837-2026-11-30",
+      "store": "Spani Atacadista",
+      "storeLogo": "logos/spani.png",
+      "branch": "São João da Boa Vista · Jardim das Flores",
+      "name": "Refrigerante Lata Fanta Laranja Zero 350ml",
+      "detail": "UN",
+      "category": "Bebidas",
+      "department": "Bebidas",
+      "productType": "Refrigerantes",
+      "productTypes": [
+        "Refrigerantes"
+      ],
+      "storeCategory": "34",
+      "price": 2.99,
+      "previousPrice": 3.29,
+      "icon": "🥤",
+      "tone": "#edf4e9",
+      "note": "Mais por menos · mín. 6 un. · Preço online oficial; pode variar na loja física",
       "validFrom": "2026-11-30",
       "validTo": "2026-12-06",
       "source": "Ofertas online oficiais · retirada na loja",

@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T00:00:19.610Z",
+  "updatedAt": "2026-12-07T22:35:05.545Z",
   "current": [
     {
       "role": "current",
       "storeId": "bigbom",
       "storeName": "Big Bom",
       "branch": "Vila Zanetti · São João",
-      "fetchedAt": "2026-12-06T23:58:21.685Z",
+      "fetchedAt": "2026-12-07T22:32:40.162Z",
       "supersededAt": null,
-      "offerCount": 64,
+      "offerCount": 24,
       "status": "ok",
-      "validFrom": "2026-12-04",
-      "validTo": "2026-12-06",
+      "validFrom": "2026-12-07",
+      "validTo": "2026-12-10",
       "sourceUrl": "https://bigbom.com.br/wp-content/uploads/2026/12/Big-Ofertas.pdf"
     },
     {
@@ -20,7 +20,7 @@
       "storeId": "corso",
       "storeName": "Corso",
       "branch": "Rua Eduardo Lopes Castilho, 495 · São João",
-      "fetchedAt": "2026-12-06T23:58:26.412Z",
+      "fetchedAt": "2026-12-07T22:32:45.850Z",
       "supersededAt": null,
       "offerCount": 122,
       "status": "ok",
@@ -33,7 +33,7 @@
       "storeId": "fortemix",
       "storeName": "Forte Mix",
       "branch": "Rede Forte · SJBV e região",
-      "fetchedAt": "2026-12-07T00:00:19.610Z",
+      "fetchedAt": "2026-12-07T22:35:05.545Z",
       "supersededAt": null,
       "offerCount": 61,
       "status": "ok",
@@ -72,12 +72,12 @@
       "storeId": "spani",
       "storeName": "Spani Atacadista",
       "branch": "São João da Boa Vista · Jardim das Flores",
-      "fetchedAt": "2026-12-07T00:00:19.578Z",
+      "fetchedAt": "2026-12-07T22:35:05.487Z",
       "supersededAt": null,
-      "offerCount": 2685,
+      "offerCount": 2652,
       "status": "ok",
-      "validFrom": "2026-11-30",
-      "validTo": "2026-12-06",
+      "validFrom": "2026-12-07",
+      "validTo": "2026-12-13",
       "sourceUrl": "https://www.spanionline.com.br/ofertas"
     },
     {
@@ -85,11 +85,11 @@
       "storeId": "spasso",
       "storeName": "Spasso Sabores",
       "branch": "Av. Dr. Durval Nicolau, 1572 · São João",
-      "fetchedAt": "2026-12-06T23:58:30.179Z",
+      "fetchedAt": "2026-12-07T22:32:52.740Z",
       "supersededAt": null,
       "offerCount": 238,
       "status": "ok",
-      "validFrom": "2026-11-30",
+      "validFrom": "2026-12-07",
       "validTo": "2026-12-12",
       "sourceUrl": "https://spassosabores.com.br/ofertas-sao-joao/"
     }
@@ -100,13 +100,13 @@
       "storeId": "bigbom",
       "storeName": "Big Bom",
       "branch": "Vila Zanetti · São João",
-      "fetchedAt": "2026-11-29T17:27:38.629Z",
-      "supersededAt": "2026-12-04T17:45:01.640Z",
-      "offerCount": 62,
+      "fetchedAt": "2026-12-06T23:58:21.685Z",
+      "supersededAt": "2026-12-07T22:32:40.162Z",
+      "offerCount": 64,
       "status": "ok",
-      "validFrom": "2026-11-28",
-      "validTo": "2026-11-29",
-      "sourceUrl": "https://bigbom.com.br/wp-content/uploads/2026/11/Big-Ofertas.pdf"
+      "validFrom": "2026-12-04",
+      "validTo": "2026-12-06",
+      "sourceUrl": "https://bigbom.com.br/wp-content/uploads/2026/12/Big-Ofertas.pdf"
     },
     {
       "role": "previous",
@@ -165,12 +165,12 @@
       "storeId": "spani",
       "storeName": "Spani Atacadista",
       "branch": "São João da Boa Vista · Jardim das Flores",
-      "fetchedAt": "2026-11-29T17:29:59.372Z",
-      "supersededAt": "2026-12-04T17:51:20.685Z",
-      "offerCount": 2676,
+      "fetchedAt": "2026-12-07T00:00:19.578Z",
+      "supersededAt": "2026-12-07T22:35:05.488Z",
+      "offerCount": 2685,
       "status": "ok",
-      "validFrom": "2026-11-23",
-      "validTo": "2026-11-29",
+      "validFrom": "2026-11-30",
+      "validTo": "2026-12-06",
       "sourceUrl": "https://www.spanionline.com.br/ofertas"
     },
     {
@@ -178,12 +178,12 @@
       "storeId": "spasso",
       "storeName": "Spasso Sabores",
       "branch": "Av. Dr. Durval Nicolau, 1572 · São João",
-      "fetchedAt": "2026-12-05T00:42:06.703Z",
-      "supersededAt": "2026-12-05T17:47:17.593Z",
+      "fetchedAt": "2026-12-06T23:58:30.179Z",
+      "supersededAt": "2026-12-07T22:32:52.741Z",
       "offerCount": 238,
       "status": "ok",
       "validFrom": "2026-11-30",
-      "validTo": "2026-12-05",
+      "validTo": "2026-12-12",
       "sourceUrl": "https://spassosabores.com.br/ofertas-sao-joao/"
     }
   ]

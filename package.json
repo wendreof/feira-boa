@@ -31,7 +31,7 @@
     "test:logos": "node scripts/test-store-logos-playwright.mjs",
     "test:expiry-ui": "node scripts/test-offer-expiry-playwright.mjs",
     "test:archive-ui": "node scripts/test-offer-archive-playwright.mjs",
-    "test:ui": "node scripts/test-offer-expiry-playwright.mjs && node scripts/test-offer-archive-playwright.mjs && node scripts/test-store-logos-playwright.mjs && node scripts/test-terms-playwright.mjs && node scripts/test-catalog-push-invite-playwright.mjs && node scripts/test-mobile-categories-playwright.mjs && node scripts/test-login-oauth-playwright.mjs && node scripts/test-sidebar-profile-playwright.mjs && node scripts/test-christmas-theme-playwright.mjs",
+    "test:ui": "node scripts/test-offer-expiry-playwright.mjs && node scripts/test-offer-archive-playwright.mjs && node scripts/test-store-logos-playwright.mjs && node scripts/test-terms-playwright.mjs && node scripts/test-catalog-push-invite-playwright.mjs && node scripts/test-mobile-categories-playwright.mjs && node scripts/test-login-oauth-playwright.mjs && node scripts/test-sidebar-profile-playwright.mjs && node scripts/test-christmas-theme-playwright.mjs && node scripts/test-spasso-weekdays-playwright.mjs && node scripts/test-web-guidance-playwright.mjs",
     "telegram:setup": "node scripts/set-telegram-bot.mjs",
     "pr:create": "node scripts/create-pr.mjs"
   },
@@ -41,14 +41,14 @@
     "he": "^2.0.0",
     "jsonrepair": "^3.15.0",
     "pdf-parse": "^2.4.5",
-    "playwright": "^1.65.1",
-    "sharp": "^0.35.5",
-    "supabase": "^3.1.0",
+    "playwright": "^1.65.2",
+    "sharp": "^0.35.6",
+    "supabase": "^3.5.0",
     "tesseract.js": "^7.0.0",
     "typescript": "^7.0.2",
     "web-push": "^3.6.7"
   },
   "dependencies": {
-    "@supabase/supabase-js": "^2.119.0"
+    "@supabase/supabase-js": "^2.120.0"
   }
 }

@@ -4,6 +4,7 @@
  */
 import { readFileSync } from "node:fs";
 import { chromium } from "playwright";
+import { isActive, todayInSaoPaulo } from "../src/view/format.ts";
 import {
   SITE_URL,
   dismissLoginGate,
@@ -16,9 +17,13 @@ const BASE = SITE_URL;
 
 function loadArchiveFixture() {
   const feed = JSON.parse(readFileSync(`${repoRootPath()}/offers.json`, "utf8"));
-  const campaign = (feed.archivedCampaigns ?? []).find((entry) => Array.isArray(entry.offers) && entry.offers.length > 0);
+  const today = todayInSaoPaulo();
+  const activeStores = new Set(feed.offers.filter((offer) => isActive(offer, today)).map((offer) => offer.store));
+  const campaigns = (feed.archivedCampaigns ?? []).filter((entry) => Array.isArray(entry.offers) && entry.offers.length > 0);
+  const campaign = campaigns.find((entry) => entry.store?.name === "Forte Mix" && activeStores.has(entry.store.name))
+    ?? campaigns.find((entry) => activeStores.has(entry.store?.name));
   if (!campaign) {
-    throw new Error("offers.json has no archivedCampaigns with offers — seed state/previous/ and rebuild the feed.");
+    throw new Error("offers.json has no archived campaign for a store with active offers today.");
   }
   return {
     storeName: campaign.store.name,

@@ -5,6 +5,7 @@ import { errorMessage } from "../errors";
 import { removePushSubscription, savePushSubscription } from "../account";
 import { supabase } from "../supabase-client";
 import { TELEGRAM_BOT_USERNAME } from "../telegram-config";
+import { confirmDestructive } from "../shared/destructive-confirm";
 import { showToast } from "../shared/toast";
 import { getPushSubscription, isPushConfigured, subscribeToPush, unsubscribeFromPush } from "../push";
 
@@ -131,8 +132,9 @@ const browserPush: ChannelImpl = {
     return { linked: Boolean(data), deliveryBlocked: false };
   },
   async connect(userId) {
-    const approved = window.confirm(
+    const approved = await confirmDestructive(
       "A Feira Boa enviará alertas de preço que você criou, com produto, loja, preço e validade. Ativar neste navegador?",
+      "Ativar",
     );
     if (!approved) return;
     const prior = await getPushSubscription();
@@ -305,7 +307,7 @@ async function runAction(action: string, channel: ChannelImpl, onChange: () => v
         setFeedback(status.linked ? `${channel.name} conectado. Você receberá os avisos por lá.` : `Ainda não recebemos a confirmação no ${channel.name}. Toque em Iniciar no bot e tente de novo.`);
       }
     } else if (action === "disconnect") {
-      if (!window.confirm(`Desconectar o ${channel.name}? Você deixará de receber os avisos por ele.`)) return;
+      if (!await confirmDestructive(`Desconectar o ${channel.name}? Você deixará de receber os avisos por ele.`, "Desconectar")) return;
       await channel.disconnect(userId);
       stopPendingPoll();
       statuses.set(channel.id, { linked: false, pending: false, deliveryBlocked: false });

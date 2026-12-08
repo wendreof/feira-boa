@@ -1,3 +1,4 @@
+import { bindDialogLightDismiss } from "../shared/bind-dialog-light-dismiss";
 import { reactionLoginDialog, reactionLoginCancel, reactionLoginContinue, reactionLoginTitle, reactionLoginDescription } from "./dom";
 import { type LoginIntent } from "./state";
 
@@ -55,9 +56,7 @@ export function bindLoginDialog(): void {
     reactionLoginDialog.close();
     window.location.assign(loginUrl);
   });
-  reactionLoginDialog.addEventListener("click", (event: MouseEvent) => {
-    if (event.target === reactionLoginDialog) reactionLoginDialog.close();
-  });
+  bindDialogLightDismiss(reactionLoginDialog);
   reactionLoginDialog.addEventListener("close", () => {
     const cancel = pendingLoginCancel;
     pendingLoginCancel = null;

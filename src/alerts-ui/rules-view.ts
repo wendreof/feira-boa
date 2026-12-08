@@ -7,6 +7,7 @@ import {
   type AlertRule,
 } from "../alerts";
 import { makeOption } from "../account-ui/options";
+import { confirmDestructive } from "../shared/destructive-confirm";
 import { showToast } from "../shared/toast";
 import { anyChannelLinked } from "./channels";
 import {
@@ -216,7 +217,7 @@ async function runRuleAction(button: HTMLButtonElement): Promise<void> {
 
   if (action === "delete") {
     const { title, scope } = describeRule(rule);
-    if (!window.confirm(`Excluir o alerta de ${title} (${scope})? Esta ação não pode ser desfeita.`)) return;
+    if (!await confirmDestructive(`Excluir o alerta de ${title} (${scope})? Esta ação não pode ser desfeita.`, "Excluir alerta")) return;
     button.disabled = true;
     try {
       await deleteAlertRule(alertsState.userId, rule.id);

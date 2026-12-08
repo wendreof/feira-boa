@@ -44,6 +44,12 @@ jobs:
           path: gemini-audit-report.json
           if-no-files-found: ignore
 
+      - name: Resolve failure issue
+        if: steps.audit.outcome == 'success'
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node scripts/github-issue.mjs --resolve "[ops] Gemini daily offer audit failed"
+
       - name: Open or update failure issue
         if: steps.audit.outcome == 'failure'
         env:

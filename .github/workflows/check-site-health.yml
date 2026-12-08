@@ -40,8 +40,15 @@ jobs:
         run: echo "SITE_URL Actions variable is not set; health check skipped."
 
       - name: Check site and public data files
+        id: health
         if: env.SITE_URL != ''
         run: node scripts/check-site-health.mjs
+
+      - name: Resolve failure issue
+        if: steps.health.outcome == 'success'
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node scripts/github-issue.mjs --resolve "[ops] Site health check failed"
 
       - name: Open or update failure issue
         if: failure() && env.SITE_URL != ''

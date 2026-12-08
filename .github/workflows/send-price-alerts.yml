@@ -43,12 +43,19 @@ jobs:
         run: npm ci && npm run build
 
       - name: Match offers and send opted-in alerts
+        id: alerts
         env:
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
           VAPID_SUBJECT: ${{ vars.VAPID_SUBJECT }}
         run: node scripts/send-price-alerts.mjs
+
+      - name: Resolve failure issue
+        if: steps.alerts.outcome == 'success'
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node scripts/github-issue.mjs --resolve "[ops] Price alert job failed"
 
       - name: Open or update failure issue
         if: failure()

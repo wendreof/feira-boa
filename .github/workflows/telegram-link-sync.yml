@@ -39,10 +39,17 @@ jobs:
         run: npm ci
 
       - name: Confirm Telegram link requests
+        id: links
         env:
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
         run: node scripts/telegram-links.mjs
+
+      - name: Resolve failure issue
+        if: steps.links.outcome == 'success'
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node scripts/github-issue.mjs --resolve "[ops] Telegram link sync failed"
 
       - name: Open or update failure issue
         if: failure()

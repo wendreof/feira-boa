@@ -9,11 +9,10 @@
     "status": 200,
     "content_type": "application/pdf",
     "final_url": "https://bigbom.com.br/wp-content/uploads/2026/12/Big-Ofertas.pdf",
-    "checked_at": "2026-12-08T21:13:43.768Z",
-    "last_success_at": "2026-12-08T21:13:43.768Z",
+    "checked_at": "2026-12-09T00:29:07.436Z",
+    "last_success_at": "2026-12-09T00:29:07.436Z",
     "last_error": null,
-    "needs_review": false,
-    "review_note": "Liberada pela verificação automática de plausibilidade."
+    "needs_review": false
   },
   "https://corso.com.br/jornalfrente.php": {
     "url": "https://corso.com.br/jornalfrente.php",
@@ -25,8 +24,8 @@
     "status": 200,
     "content_type": "text/html; charset=UTF-8",
     "final_url": "https://corso.com.br/jornalfrente.php",
-    "checked_at": "2026-12-08T21:13:45.236Z",
-    "last_success_at": "2026-12-08T21:13:45.236Z",
+    "checked_at": "2026-12-09T00:29:08.966Z",
+    "last_success_at": "2026-12-09T00:29:08.966Z",
     "last_error": null,
     "needs_review": false
   },
@@ -36,12 +35,12 @@
     "branch": "Rede Forte · SJBV e região",
     "store_id": "forte-mix",
     "store_key": "forte-mix-rede-forte-sjbv-e-regiao",
-    "sha256": "4006c140b062606c225933aca8aadca76084267067b13aabb6ddbd14d22ee14b",
+    "sha256": "af9dc660f305dc10a0a4c37a867255d02898d754ba64089fec789f0ce0585ee4",
     "status": 200,
     "content_type": "text/html; charset=UTF-8",
     "final_url": "https://smfortemix.com.br/",
-    "checked_at": "2026-12-08T21:13:46.124Z",
-    "last_success_at": "2026-12-08T21:13:46.124Z",
+    "checked_at": "2026-12-09T00:29:09.849Z",
+    "last_success_at": "2026-12-09T00:29:09.849Z",
     "last_error": null,
     "needs_review": true
   },
@@ -56,11 +55,10 @@
     "status": 200,
     "content_type": "application/json",
     "final_url": "https://www.superpaguemenos.com.br/ofertas?productclusterids=161&fuzzy=0&operator=and&facets=productclusterids%2Cfuzzy%2Coperator&sort=score_desc&page=0",
-    "checked_at": "2026-12-08T21:13:47.112Z",
-    "last_success_at": "2026-12-08T21:13:47.112Z",
+    "checked_at": "2026-12-09T00:29:10.904Z",
+    "last_success_at": "2026-12-09T00:29:10.904Z",
     "last_error": null,
-    "needs_review": false,
-    "review_note": "Liberada pela verificação automática de plausibilidade."
+    "needs_review": false
   },
   "https://www.semprevale.com.br/downloads/ofertas/black_baixa(3).pdf": {
     "url": "https://www.semprevale.com.br/downloads/ofertas/black_baixa(3).pdf",
@@ -72,7 +70,7 @@
     "status": 200,
     "content_type": "application/pdf",
     "final_url": "https://www.semprevale.com.br/downloads/ofertas/f0d68491-e374-4955-a346-9fc9ff49c896-campanha-587-crop-baixa(3).pdf",
-    "checked_at": "2026-12-08T21:13:47.397Z",
+    "checked_at": "2026-12-09T00:29:12.102Z",
     "last_success_at": "2026-11-04T13:07:19.091Z",
     "last_error": "Error",
     "needs_review": false
@@ -88,8 +86,8 @@
     "status": 200,
     "content_type": "application/json",
     "final_url": "https://www.spanionline.com.br/ofertas",
-    "checked_at": "2026-12-08T21:13:52.214Z",
-    "last_success_at": "2026-12-08T21:13:52.214Z",
+    "checked_at": "2026-12-09T00:29:16.662Z",
+    "last_success_at": "2026-12-09T00:29:16.662Z",
     "last_error": null,
     "needs_review": true
   },
@@ -99,12 +97,12 @@
     "branch": "Av. Dr. Durval Nicolau, 1572 · São João",
     "store_id": "spasso-sabores",
     "store_key": "spasso-sabores-av-dr-durval-nicolau-1572-sao-joao",
-    "sha256": "2eb84b1a6d6c3746a80fab7212cf63d8fec32610bcac86335cd7eb96a3f17bb8",
+    "sha256": "2838ff8e4e8e15a3ee2a05bff664b3c938762c4f1e6a4f2ac18b92f89c320ee3",
     "status": 200,
     "content_type": "text/html; charset=UTF-8",
     "final_url": "https://spassosabores.com.br/ofertas-sao-joao/",
-    "checked_at": "2026-12-08T21:13:54.355Z",
-    "last_success_at": "2026-12-08T21:13:54.355Z",
+    "checked_at": "2026-12-09T00:30:29.350Z",
+    "last_success_at": "2026-12-09T00:30:29.350Z",
     "last_error": null,
     "needs_review": false,
     "review_note": "Liberada pela verificação automática de plausibilidade."

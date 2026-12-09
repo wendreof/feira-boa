@@ -133,6 +133,12 @@ jobs:
             echo "changed=false" >> "$GITHUB_OUTPUT"
           fi
 
+      - name: Resolve failure issue
+        if: steps.monitor.outcome == 'success'
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node scripts/github-issue.mjs --resolve "[ops] Source monitor failed"
+
       - name: Open or update failure issue
         if: steps.monitor.outcome == 'failure'
         env:

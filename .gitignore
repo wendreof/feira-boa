@@ -33,6 +33,7 @@ tmp/
 # Internal planning markdown (local operator notes; keep README, AGENT, LICENSE, skills)
 *_PLAN.md
 *_plan.md
+/docs/plans/2026-12-08-ai-native-sdlc-alignment.md
 
 # Superpowers plugin local session files (brainstorm companion, SDD scratch)
 .superpowers/

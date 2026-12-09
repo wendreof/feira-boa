@@ -1,5 +1,7 @@
 # AGENT.md
 
+Claude Code and other harnesses that read `CLAUDE.md` get the one-page command and mistake list there. This file stays the architecture and ingest reference. Play mapping: `docs/agents/sdlc-playbook-map.md`.
+
 Cross-session memory for this repo is **ai-memory** (`.ai-memory.toml`, `.cursor/rules/ai-memory-default.mdc`, `.agents/skills/ai-memory-*`).
 
 Process skills are **Superpowers** (Cursor plugin `superpowers`, rule `.cursor/rules/superpowers.mdc`). Load `using-superpowers`, then the matching skill. Do not copy Superpowers into `.agents/skills`.

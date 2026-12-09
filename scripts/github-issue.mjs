@@ -1,6 +1,10 @@
-const title = process.argv[2];
+import { planOpsIssueAction } from "./domain/ops-issue.mjs";
+
+const args = process.argv.slice(2);
+const resolve = args.includes("--resolve");
+const title = args.find((arg) => !arg.startsWith("-"));
 if (!title) {
-  console.error("Usage: node scripts/github-issue.mjs <issue-title>");
+  console.error("Usage: node scripts/github-issue.mjs [--resolve] <issue-title>");
   process.exit(1);
 }
 
@@ -15,18 +19,14 @@ const apiUrl = process.env.GITHUB_API_URL ?? "https://api.github.com";
 const serverUrl = process.env.GITHUB_SERVER_URL ?? "https://github.com";
 const runId = process.env.GITHUB_RUN_ID;
 const workflow = process.env.GITHUB_WORKFLOW ?? "GitHub Actions";
-const commit = process.env.GITHUB_SHA ?? "unknown";
+const commit = (process.env.GITHUB_SHA ?? "unknown").slice(0, 7);
 const runUrl = runId ? `${serverUrl}/${repository}/actions/runs/${runId}` : `${serverUrl}/${repository}/actions`;
-const body = [
-  "An automated Feira Boa check failed.",
-  "",
-  `- Workflow: **${workflow}**`,
-  `- Run: ${runUrl}`,
-  `- Commit: \`${commit.slice(0, 7)}\``,
-  `- Time: ${new Date().toISOString()}`,
-  "",
-  "Review the run log, fix the cause, and close this issue. Repeated failures add a comment instead of creating duplicates.",
-].join("\n");
+const report = {
+  workflow,
+  runUrl,
+  commit,
+  time: new Date().toISOString(),
+};
 
 async function request(path, init = {}) {
   const response = await fetch(`${apiUrl}${path}`, {
@@ -40,21 +40,40 @@ async function request(path, init = {}) {
     },
   });
   if (!response.ok) throw new Error(`GitHub API ${response.status}: ${await response.text()}`);
+  if (response.status === 204) return null;
   return response.json();
 }
 
 const issues = await request(`/repos/${repository}/issues?state=open&per_page=100`);
-const existing = issues.find((issue) => issue.title === title && !issue.pull_request);
-if (existing) {
-  await request(`/repos/${repository}/issues/${existing.number}/comments`, {
+const plan = planOpsIssueAction({
+  mode: resolve ? "resolve" : "fail",
+  title,
+  issues,
+  report,
+});
+
+if (plan.kind === "noop") {
+  console.log(`No open issue to close: ${title}`);
+} else if (plan.kind === "comment") {
+  await request(`/repos/${repository}/issues/${plan.number}/comments`, {
     method: "POST",
-    body: JSON.stringify({ body }),
+    body: JSON.stringify({ body: plan.body }),
   });
-  console.log(`Updated issue #${existing.number}: ${title}`);
-} else {
+  console.log(`Updated issue #${plan.number}: ${title}`);
+} else if (plan.kind === "create") {
   const created = await request(`/repos/${repository}/issues`, {
     method: "POST",
-    body: JSON.stringify({ title, body }),
+    body: JSON.stringify({ title: plan.title, body: plan.body }),
   });
   console.log(`Created issue #${created.number}: ${title}`);
+} else if (plan.kind === "close") {
+  await request(`/repos/${repository}/issues/${plan.number}/comments`, {
+    method: "POST",
+    body: JSON.stringify({ body: plan.comment }),
+  });
+  await request(`/repos/${repository}/issues/${plan.number}`, {
+    method: "PATCH",
+    body: JSON.stringify({ state: "closed", state_reason: "completed" }),
+  });
+  console.log(`Closed issue #${plan.number}: ${title}`);
 }

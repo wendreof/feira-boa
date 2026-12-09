@@ -39,11 +39,18 @@ jobs:
         run: npm ci && npm run build
 
       - name: Send catalog push when the feed changes
+        id: catalog
         env:
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
           VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
           VAPID_SUBJECT: ${{ vars.VAPID_SUBJECT }}
         run: node scripts/send-catalog-push.mjs
+
+      - name: Resolve failure issue
+        if: steps.catalog.outcome == 'success'
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node scripts/github-issue.mjs --resolve "[ops] Catalog push job failed"
 
       - name: Open or update failure issue
         if: failure()

@@ -25,7 +25,7 @@ Feira Boa aggregates official flyers and catalogs from regional chains in a **fa
 | Alerts | Price rules via Telegram and/or push (OneSignal / VAPID) |
 | Monitoring | Scheduled ingest, source review, and origin health checks |
 
-Architecture, taxonomy, and conventions: [`AGENT.md`](AGENT.md).
+Architecture, taxonomy, and conventions: [`AGENT.md`](AGENT.md). Day-one commands and repeated mistakes: [`CLAUDE.md`](CLAUDE.md).
 
 ## Stack
 
@@ -213,11 +213,16 @@ Summary only; full steps remain in `supabase/migrations/` and `AGENT.md`.
 
 1. Fork / branch from `main` or `develop`; on `develop`, run `npm run sync:develop` before starting feature work.
 2. `npm ci` → typecheck → build → `npm run test:coverage` (and `test:ui` if you change UI).
-3. Open a PR against `develop` (or `main` when appropriate); CI must pass. `npm run pr:create` uses the PR template and defaults `--base develop` — pass `--title`, `--base main`, etc. after `--`.
+3. Open a PR against `develop` (or `main` when appropriate); CI must pass. Review the diff against [`REVIEW.md`](REVIEW.md) before merging. `npm run pr:create` uses the PR template and defaults `--base develop` — pass `--title`, `--base main`, etc. after `--`.
 
 **MIT** license — see [`LICENSE`](LICENSE).
 
 ## Useful links
 
 - [AGENT.md](AGENT.md) — guide for agents and maintainers (architecture, deploy, ingest)
+- [CLAUDE.md](CLAUDE.md) — one-page commands, conventions, and checks
+- [REVIEW.md](REVIEW.md) — bugs, security, and compliance passes for a PR
+- [docs/agents/sdlc-playbook-map.md](docs/agents/sdlc-playbook-map.md) — which play lives in which file
+- [docs/intent/README.md](docs/intent/README.md) — intent, spec, and plan linked to a GitHub issue
+- Project skills: [offer ingestion](.agents/skills/offer-ingestion/SKILL.md), [fill and review a PR](.agents/skills/fill-and-review-pr/SKILL.md), and `ai-memory-*` in `.agents/skills/`. Process skills stay in the Superpowers plugin. Spec, triage, and code review stay in the global Matt Pocock skills.
 - Official offer sources: [Sempre Vale](https://www.semprevale.com.br/ofertas.php), [Big Bom](https://bigbom.com.br), [Pague Menos SJDV](https://www.superpaguemenos.com.br/ofertas?productclusterids=161), [Spasso Sabores](https://spassosabores.com.br/ofertas-sao-joao/), [Corso](https://corso.com.br/jornalfrente.php)

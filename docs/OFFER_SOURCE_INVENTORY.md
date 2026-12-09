@@ -4,7 +4,7 @@ Inventory checked on 2026-10-18. Source formats can change; adapters must redisc
 
 | Store | Official entry point | Observed source format | Automation outlook |
 | --- | --- | --- | --- |
-| Sempre Vale | [Offers page](https://www.semprevale.com.br/ofertas.php) | HTML page with a store selector; the page's readable content does not expose offer rows. The site also publishes official PDFs under `/downloads/ofertas/`. | Candidate for an adapter after inspecting the selector's backing data or current PDF links. Scope the store to São João da Boa Vista / Durval Nicolau. |
+| Sempre Vale | [Offers page](https://semprevale.com.br/ofertas) | Next.js page. São João da Boa Vista is a card on `/ofertas` (city filter is client-side). The current Super Feirão card links to a cover image; `arquivo` is empty, so there is no PDF. Other cities may still link a `/uploads/...pdf`. | Adapter reads the São João da Boa Vista "Ver Ofertas" href and stops when it differs from `sempre-campaigns.json`. |
 | Big Bom | [Offers page](https://bigbom.com.br/ofertas/) | WordPress page; its readable content says offers are coming soon. The page snapshot's iframe points to a dated PDF that is no longer fetchable from the indexed result, while indexed PDFs from 2026 are already expired. | Do not start an auto-publishing adapter until the live page exposes a current campaign URL. A dated PDF discovered from a stale page must be rejected, never treated as current. |
 | Pague Menos | [Official offer page](https://www.superpaguemenos.com.br/jornal-de-ofertas/) | The page could not be fetched during this check. Search results also show the retailer's offer content on its MallMais storefront, which is a separate offer platform. | Inspect the official page in a browser and identify its feed/API and store selection before automating. Do not treat search snippets or third-party pages as the source of truth. |
 | Spasso Sabores | [São João page](https://spassosabores.com.br/ofertas-sao-joao/) | WordPress page with offer section headings and image content; no product/price rows were exposed in the readable page. | Likely image flyer/banner. Identify image URLs and dimensions; use local open-source OCR only if text is not embedded or accessible. |
@@ -26,7 +26,7 @@ Inventory checked on 2026-10-18. Source formats can change; adapters must redisc
 
 ## References checked
 
-- [Sempre Vale official offers page](https://www.semprevale.com.br/ofertas.php)
+- [Sempre Vale official offers page](https://semprevale.com.br/ofertas)
 - [Big Bom official offers page](https://bigbom.com.br/ofertas/)
 - [Pague Menos official offer page](https://www.superpaguemenos.com.br/jornal-de-ofertas/)
 - [Spasso Sabores official São João offers page](https://spassosabores.com.br/ofertas-sao-joao/)

@@ -12,54 +12,46 @@ const SEMPREVALE_STORE = {
   branch: "Durval Nicolau",
   source: "Folheto oficial · Durval Nicolau",
 };
-const DURVAL_NICOLAU_ENDPOINT = "https://www.semprevale.com.br/get_unidades_ofertas.php";
+export const SEMPRE_OFFERS_PAGE = "https://semprevale.com.br/ofertas";
+const SAO_JOAO_CITY = "São João da Boa Vista";
 const USER_AGENT = "FeiraBoaOfferIngest/1.0 (official public flyer extraction)";
 
-// Manual transcription of the official flyer (campaign PDF). The flyer's text layer
-// splits each price into separate glyph runs and places names in a visual grid, so
-// automatic extraction mis-pairs names and prices. Offers are read from the flyer and
-// kept in data/sempre-campaigns.json. If the store publishes a new flyer, the discovery
-// check below stops the ingest (the previous snapshot is kept) until the JSON is updated.
+export function discoverSempreValeFlyerUrl(html, city = SAO_JOAO_CITY) {
+  if (!html || !city) return null;
+  const cityIndex = html.indexOf(city);
+  if (cityIndex < 0) return null;
+  const href = html.slice(cityIndex, cityIndex + 1500).match(/href="([^"]+)"/i);
+  if (!href) return null;
+  return new URL(href[1], SEMPRE_OFFERS_PAGE).href.replace(/\/$/, "");
+}
+
+// Manual transcription of the official flyer. Offers stay in data/sempre-campaigns.json.
+// Discovery reads the São João da Boa Vista card on /ofertas. A new flyer URL stops
+// ingest (the previous snapshot is kept) until that JSON is updated.
 const TRANSCRIPTION = JSON.parse(readFileSync(new URL("./data/sempre-campaigns.json", import.meta.url), "utf8"));
 
 export async function extractSempreVale(customUrl = null) {
   let flyerUrl = customUrl?.trim() || null;
-  let targetBairro = "Durval Nicolau";
 
-  if (flyerUrl && !flyerUrl.toLowerCase().includes(".pdf")) {
-    targetBairro = flyerUrl.replace(/^(?:bairro|loja)\s*/i, "").trim();
-    flyerUrl = null;
-  } else if (flyerUrl && !flyerUrl.startsWith("http")) {
-    flyerUrl = new URL(flyerUrl, "https://www.semprevale.com.br/").href;
+  if (flyerUrl && !/^https?:\/\//i.test(flyerUrl)) {
+    if (flyerUrl.toLowerCase().includes(".pdf") || flyerUrl.startsWith("/")) {
+      flyerUrl = new URL(flyerUrl, SEMPRE_OFFERS_PAGE).href;
+    } else {
+      flyerUrl = null;
+    }
   }
 
   if (!flyerUrl) {
     flyerUrl = TRANSCRIPTION.flyerUrl;
-    const prevTls = process.env.NODE_TLS_REJECT_UNAUTHORIZED;
-    let html;
-    try {
-      process.env.NODE_TLS_REJECT_UNAUTHORIZED = "0";
-      const formRes = await fetchWithRetry(DURVAL_NICOLAU_ENDPOINT, {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/x-www-form-urlencoded; charset=UTF-8",
-          "User-Agent": USER_AGENT,
-        },
-        body: `id_cidade=4&bairro=${encodeURIComponent(targetBairro)}`,
-      });
-      if (!formRes.ok) throw new Error(`Could not query Sempre Vale store page (${formRes.status})`);
-      html = await formRes.text();
-    } finally {
-      if (prevTls !== undefined) {
-        process.env.NODE_TLS_REJECT_UNAUTHORIZED = prevTls;
-      } else {
-        delete process.env.NODE_TLS_REJECT_UNAUTHORIZED;
-      }
-    }
-
-    const pdfMatch = html.match(/href=["'](downloads\/ofertas\/[^"']+\.pdf)["']/i);
-    if (!pdfMatch) throw new Error("Could not discover Sempre Vale flyer link in official page.");
-    const currentFlyer = new URL(pdfMatch[1], "https://www.semprevale.com.br/").href;
+    const pageRes = await fetchWithRetry(SEMPRE_OFFERS_PAGE, {
+      headers: {
+        Accept: "text/html",
+        "User-Agent": USER_AGENT,
+      },
+    });
+    if (!pageRes.ok) throw new Error(`Could not query Sempre Vale offers page (${pageRes.status})`);
+    const currentFlyer = discoverSempreValeFlyerUrl(await pageRes.text());
+    if (!currentFlyer) throw new Error("Could not discover Sempre Vale flyer link in official page.");
     if (currentFlyer !== flyerUrl) {
       throw new Error(
         `Sempre Vale published a new flyer (${currentFlyer}). Re-transcribe scripts/adapters/data/sempre-campaigns.json before ingesting.`,

@@ -9,7 +9,7 @@
     "from": "2026-12-07",
     "to": "2026-12-13"
   },
-  "fetchedAt": "2026-12-08T21:11:37.778Z",
+  "fetchedAt": "2026-12-09T23:55:07.635Z",
   "sourceUrl": "https://www.superpaguemenos.com.br/ofertas?productclusterids=161&fuzzy=0&operator=and&facets=productclusterids%2Cfuzzy%2Coperator&sort=score_desc&page=0",
   "offers": [
     {
@@ -1154,8 +1154,8 @@
         "Queijos e requeijão"
       ],
       "storeCategory": "Frios e Laticínios/Queijo/Queijo Ralado",
-      "price": 7.99,
-      "previousPrice": null,
+      "price": 6.99,
+      "previousPrice": 7.99,
       "icon": "🧀",
       "tone": "#edf4e9",
       "note": "Preço online oficial; pode variar na loja física",

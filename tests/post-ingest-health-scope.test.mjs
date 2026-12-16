@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import {
+  freshnessStoreIds,
   normalizeIngestStoreFilter,
   snapshotAgeStoreIds,
   visionCacheStoreIds,
@@ -22,4 +23,10 @@ test("scoped vision cache checks follow dispatched store", () => {
   assert.deepEqual(visionCacheStoreIds(null), ["spasso", "corso"]);
   assert.deepEqual(visionCacheStoreIds("corso"), ["corso"]);
   assert.deepEqual(visionCacheStoreIds("paguemenos"), []);
+});
+
+test("freshness checks stay on the ingested store", () => {
+  assert.deepEqual(freshnessStoreIds("bigbom"), ["bigbom"]);
+  assert.equal(freshnessStoreIds(null).includes("sempre"), true);
+  assert.deepEqual(freshnessStoreIds("not-a-store"), []);
 });

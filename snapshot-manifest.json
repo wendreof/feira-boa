@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T23:57:12.680Z",
+  "updatedAt": "2026-12-12T05:45:30.374Z",
   "current": [
     {
       "role": "current",
       "storeId": "bigbom",
       "storeName": "Big Bom",
       "branch": "Vila Zanetti · São João",
-      "fetchedAt": "2026-12-09T23:55:02.406Z",
+      "fetchedAt": "2026-12-12T05:45:30.374Z",
       "supersededAt": null,
-      "offerCount": 24,
+      "offerCount": 66,
       "status": "ok",
-      "validFrom": "2026-12-07",
-      "validTo": "2026-12-10",
+      "validFrom": "2026-12-11",
+      "validTo": "2026-12-13",
       "sourceUrl": "https://bigbom.com.br/wp-content/uploads/2026/12/Big-Ofertas.pdf"
     },
     {
@@ -85,12 +85,12 @@
       "storeId": "spasso",
       "storeName": "Spasso Sabores",
       "branch": "Av. Dr. Durval Nicolau, 1572 · São João",
-      "fetchedAt": "2026-12-09T23:55:11.295Z",
+      "fetchedAt": "2026-12-12T05:42:20.166Z",
       "supersededAt": null,
       "offerCount": 173,
       "status": "ok",
       "validFrom": "2026-12-07",
-      "validTo": "2026-12-12",
+      "validTo": "2026-12-19",
       "sourceUrl": "https://spassosabores.com.br/ofertas-sao-joao/"
     }
   ],
@@ -100,13 +100,13 @@
       "storeId": "bigbom",
       "storeName": "Big Bom",
       "branch": "Vila Zanetti · São João",
-      "fetchedAt": "2026-12-06T23:58:21.685Z",
-      "supersededAt": "2026-12-07T22:32:40.162Z",
-      "offerCount": 64,
+      "fetchedAt": "2026-12-12T05:31:51.201Z",
+      "supersededAt": "2026-12-12T05:37:57.296Z",
+      "offerCount": 22,
       "status": "ok",
-      "validFrom": "2026-12-04",
-      "validTo": "2026-12-06",
-      "sourceUrl": "https://bigbom.com.br/wp-content/uploads/2026/12/Big-Ofertas.pdf"
+      "validFrom": "2026-12-10",
+      "validTo": "2026-12-13",
+      "sourceUrl": "https://bigbom.com.br/wp-content/uploads/2026/12/Ofertas-Saudaveis.pdf"
     },
     {
       "role": "previous",
@@ -178,11 +178,11 @@
       "storeId": "spasso",
       "storeName": "Spasso Sabores",
       "branch": "Av. Dr. Durval Nicolau, 1572 · São João",
-      "fetchedAt": "2026-12-06T23:58:30.179Z",
-      "supersededAt": "2026-12-07T22:32:52.741Z",
-      "offerCount": 238,
+      "fetchedAt": "2026-12-09T23:55:11.295Z",
+      "supersededAt": "2026-12-12T05:42:20.166Z",
+      "offerCount": 173,
       "status": "ok",
-      "validFrom": "2026-11-30",
+      "validFrom": "2026-12-07",
       "validTo": "2026-12-12",
       "sourceUrl": "https://spassosabores.com.br/ofertas-sao-joao/"
     }

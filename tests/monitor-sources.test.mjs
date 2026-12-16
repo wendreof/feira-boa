@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { monitorSource } from "../scripts/monitor-sources.mjs";
+import { monitorExitCode, monitorSource } from "../scripts/monitor-sources.mjs";
 import { getWeekValidity, probePagueMenosCatalog } from "../scripts/adapters/paguemenos.mjs";
 
 const PAGUE_MENOS_SOURCE = {
@@ -110,4 +110,10 @@ test("content-hash sources still flag page changes and clear on identical conten
 
   const [changedEntry] = await monitorSource(FLYER_SOURCE, reviewed, fetchFor(otherBody));
   assert.equal(changedEntry.needs_review, true);
+});
+
+test("one dead flyer fails the monitor without requiring every source to fail", () => {
+  assert.equal(monitorExitCode(1, 4), 1);
+  assert.equal(monitorExitCode(0, 4), 0);
+  assert.equal(monitorExitCode(0, 0), 1);
 });

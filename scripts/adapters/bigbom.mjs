@@ -9,6 +9,8 @@ import { createOffer } from "./offer-factory.mjs";
 import { logoUrlForStoreId } from "../../src/shared/store-logos.mjs";
 import { decodeHtmlEntities } from "../domain/html-entities.mjs";
 import { FlyerHttpError } from "./flyer-http.mjs";
+import { locateOfferSource } from "./offer-page-navigation.mjs";
+import { readFlyerPageUrl, writeFlyerRecord } from "./flyer-page-cache.mjs";
 
 const BIGBOM_STORE = {
   name: "Big Bom",
@@ -17,8 +19,16 @@ const BIGBOM_STORE = {
   source: "Folheto oficial · São João da Boa Vista",
 };
 
-const DEFAULT_FLYER_URL = "https://bigbom.com.br/wp-content/uploads/2026/12/Big-Ofertas.pdf";
+const BIGBOM_ORIGIN = "https://bigbom.com.br/";
+const BIGBOM_CACHE = new URL("./data/bigbom-flyer.json", import.meta.url);
 const USER_AGENT = "FeiraBoaOfferIngest/1.0 (official public flyer extraction)";
+
+/** @param {string} html */
+export function flyerUrlFromBigBomHtml(html) {
+  const decoded = decodeHtmlEntities(html ?? "");
+  const pdfs = [...decoded.matchAll(/href=["'](https?:\/\/bigbom\.com\.br\/wp-content\/uploads\/[^"']+\.pdf)["']/gi)].map((match) => match[1]);
+  return selectBigBomFlyerUrl(pdfs);
+}
 
 export function selectBigBomFlyerUrl(urls) {
   const dated = [];
@@ -37,29 +47,36 @@ export function selectBigBomFlyerUrl(urls) {
   return (current.find((item) => item.main) ?? current[0]).url;
 }
 
-export async function discoverBigBomFlyer(pageUrl = "https://bigbom.com.br/") {
+export async function discoverBigBomFlyer(pageUrl = BIGBOM_ORIGIN) {
   try {
     const res = await fetchWithRetry(pageUrl, { headers: { "User-Agent": USER_AGENT } });
-    if (!res.ok) return DEFAULT_FLYER_URL;
-    const html = decodeHtmlEntities(await res.text());
-    const pdfs = [...html.matchAll(/href=["'](https?:\/\/bigbom\.com\.br\/wp-content\/uploads\/[^"']+\.pdf)["']/gi)].map((m) => m[1]);
-    return selectBigBomFlyerUrl(pdfs) || DEFAULT_FLYER_URL;
+    if (!res.ok) return null;
+    return flyerUrlFromBigBomHtml(await res.text());
   } catch (error) {
     if (error instanceof FlyerHttpError) throw error;
-    return DEFAULT_FLYER_URL;
+    return null;
   }
 }
 
 export async function extractBigBom(customUrl = null) {
-  let flyerUrl = customUrl?.trim();
-  if (!flyerUrl) {
-    flyerUrl = await discoverBigBomFlyer();
-  } else if (!flyerUrl.toLowerCase().endsWith(".pdf")) {
-    const target = flyerUrl.startsWith("http") ? flyerUrl : new URL(flyerUrl, "https://bigbom.com.br/").href;
-    flyerUrl = await discoverBigBomFlyer(target);
-  } else if (!flyerUrl.startsWith("http")) {
-    flyerUrl = new URL(flyerUrl, "https://bigbom.com.br/").href;
+  let flyerUrl = customUrl?.trim() || "";
+  let pageUrl = readFlyerPageUrl(BIGBOM_CACHE, BIGBOM_ORIGIN);
+  if (flyerUrl && !flyerUrl.startsWith("http")) {
+    flyerUrl = new URL(flyerUrl, BIGBOM_ORIGIN).href;
   }
+  const directPdf = flyerUrl && /\.pdf(?:$|\?)/i.test(flyerUrl);
+  if (!directPdf) {
+    const located = await locateOfferSource({
+      origin: BIGBOM_ORIGIN,
+      pageUrl: flyerUrl || pageUrl,
+      discoverHtml: (html) => flyerUrlFromBigBomHtml(html),
+      discoverFile: (url) => (/\.pdf(?:$|\?)/i.test(url) && /oferta/i.test(url) ? url : null),
+    });
+    if (!located?.discovered) throw new FlyerHttpError("bigbom", flyerUrl || pageUrl, 404);
+    flyerUrl = String(located.discovered);
+    pageUrl = located.pageUrl;
+  }
+  writeFlyerRecord(BIGBOM_CACHE, { flyerPageUrl: pageUrl, flyerUrl });
   const res = await fetchWithRetry(flyerUrl, { headers: { "User-Agent": USER_AGENT } });
   if (!res.ok) throw new FlyerHttpError("bigbom", flyerUrl, res.status);
 

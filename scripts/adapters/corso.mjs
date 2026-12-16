@@ -3,7 +3,6 @@ import { classifyProduct } from "../domain/taxonomy.mjs";
 import { mergeBrandIntoName } from "../domain/brands.mjs";
 import { createOffer } from "./offer-factory.mjs";
 import { promoTagsForCampaign } from "../domain/offer-promo-tags.mjs";
-import { fetchWithRetry } from "./http.mjs";
 import { validateOffer } from "../domain/validation.mjs";
 import { logoUrlForStoreId } from "../../src/shared/store-logos.mjs";
 import {
@@ -17,6 +16,8 @@ import {
 } from "../domain/corso-flyer.mjs";
 import { ocrCorsoFlyerImages, ocrCorsoImageUrl } from "./corso-ocr.mjs";
 import { FlyerHttpError } from "./flyer-http.mjs";
+import { locateOfferSource } from "./offer-page-navigation.mjs";
+import { readFlyerPageUrl, writeFlyerRecord } from "./flyer-page-cache.mjs";
 import { extractCorsoCampaignsViaGemini, geminiExtractionEnabled } from "./corso-gemini.mjs";
 
 const CORSO_URL = "https://corso.com.br/jornalfrente.php";
@@ -30,17 +31,17 @@ const CORSO_STORE = {
   branch: "Rua Eduardo Lopes Castilho, 495 · São João",
   source: "Folheto oficial · São João da Boa Vista",
 };
-const USER_AGENT = "FeiraBoaOfferIngest/1.0 (official public flyer extraction)";
-
 function readCache() {
   return loadCorsoCampaignFile(JSON.parse(readFileSync(CACHE_PATH, "utf8")));
 }
 
 function writeCache({ flyerHash, campaigns, extractionMethod }) {
+  const previous = JSON.parse(readFileSync(CACHE_PATH, "utf8"));
   writeFileSync(
     CACHE_PATH,
     `${JSON.stringify(
       {
+        ...previous,
         flyerHash,
         updatedAt: new Date().toISOString(),
         extractionMethod,
@@ -169,14 +170,20 @@ async function resolveCampaigns(flyer, cache) {
   return { campaigns: capped, extractionMethod };
 }
 
-export async function extractCorso(customUrl = null) {
-  const pageUrl = customUrl || CORSO_URL;
-  const res = await fetchWithRetry(pageUrl, { headers: { "User-Agent": USER_AGENT } });
-  if (!res.ok) throw new FlyerHttpError("corso", pageUrl, res.status);
-  const html = await res.text();
+const CORSO_ORIGIN = "https://corso.com.br/";
 
-  const flyer = discoverCorsoFlyerFromHtml(html);
-  if (!flyer) throw new Error("Could not discover Corso flyer image URLs in the official page.");
+export async function extractCorso(customUrl = null) {
+  let pageUrl = customUrl || readFlyerPageUrl(CACHE_PATH, CORSO_URL);
+  const located = await locateOfferSource({
+    origin: CORSO_ORIGIN,
+    pageUrl,
+    discoverHtml: (html) => discoverCorsoFlyerFromHtml(html),
+    discoverFile: (url) => discoverCorsoFlyerFromHtml(`<img src="${url}">`),
+  });
+  if (!located?.discovered) throw new FlyerHttpError("corso", pageUrl, 404);
+  pageUrl = located.pageUrl;
+  writeFlyerRecord(CACHE_PATH, { flyerPageUrl: pageUrl });
+  const flyer = located.discovered;
 
   const cache = readCache();
   const { campaigns, extractionMethod } = await resolveCampaigns(flyer, cache);

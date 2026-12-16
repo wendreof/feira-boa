@@ -101,7 +101,9 @@ jobs:
 
       - name: Save updated offers and source status
         id: changes
-        if: steps.ingest.outcome == 'success' && steps.health.outcome == 'success'
+        # A stale store still fails the job below. It must not discard snapshots
+        # that this run already extracted for the other stores.
+        if: steps.ingest.outcome == 'success'
         shell: bash
         env:
           GITHUB_TOKEN: ${{ github.token }}

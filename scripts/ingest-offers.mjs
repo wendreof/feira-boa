@@ -10,6 +10,8 @@ import { extractCorso } from "./adapters/corso.mjs";
 import { extractForteMix } from "./adapters/fortemix.mjs";
 import { snapshotCampaignChanged } from "./domain/snapshot-campaign.mjs";
 import { validateSnapshot } from "./domain/validation.mjs";
+import { ingestHasDeadFlyer } from "./domain/ingest-result.mjs";
+import { flyerHttpStatus } from "./adapters/flyer-http.mjs";
 
 const STATE_DIR = new URL("../state/", import.meta.url);
 const PREVIOUS_DIR = new URL("../state/previous/", import.meta.url);
@@ -93,8 +95,16 @@ async function ingestAll() {
         results.push({ id, name, status: snapshot.status, count: 0 });
       }
     } catch (error) {
+      const httpStatus = flyerHttpStatus(error);
       console.warn(`[${name}] Extraction error: ${error.message}; retaining existing snapshot.`);
-      results.push({ id, name, status: "error", error: error.message, count: existing?.offers?.length ?? 0 });
+      results.push({
+        id,
+        name,
+        status: "error",
+        error: error.message,
+        httpStatus,
+        count: existing?.offers?.length ?? 0,
+      });
     }
   }
 
@@ -105,6 +115,10 @@ async function ingestAll() {
   console.log("\nIngestion complete summary:");
   for (const r of results) {
     console.log(`- ${r.name}: ${r.status} (${r.count} offers)`);
+  }
+  if (ingestHasDeadFlyer(results)) {
+    console.error("Dead flyer link: a store flyer returned a non-200 status. That snapshot was not replaced.");
+    process.exitCode = 1;
   }
 }
 

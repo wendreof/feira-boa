@@ -39,10 +39,18 @@ test("cleaned flyer offers satisfy the presentation guard", () => {
     { name: "Maionese Light Leve 600g Pague", brand: "", detail: "500g", note: "" },
     { name: "a Mais COMPRE 2 UNIDS. E GANHE GUARANÁ ANTÁRCTICA 2L 1 Macarrão Instantâneo CUP NOODLES", brand: "", detail: "65/72g", note: "" },
     { name: "TOALHA UMEDECIDA TROPOLINO PAGUE 100 LEVE 120 UNIDADES", brand: "", detail: "Unidade", note: "" },
+    { name: "enquanto durarem os estoques. Salvo erros de impressão e digitação. Fotos meramente ilustrativas. BEBA COM MODERAÇÃO. Granola GRINGS", brand: "", detail: "250g", note: "" },
+    { name: "enquanto durarem os estoques. Salvo erros de impressão e digitação. Fotos meramente ilustrativas. Consulte formas de pagamento na loja. PAGUE TAMBÉM COM PIX MAIS FACILIDADE PARA VOCÊ! Não vendemos bebidas alcoólicas para menores de 18 anos Lei nº 8.069 90. Art. 81 do Estatuto da Criança e do Adolescente. BEBA COM MODERAÇÃO. Granola GRINGS", brand: "", detail: "Unidade", note: "" },
   ];
   for (const source of dirtyOffers) {
     const cleaned = normalizeOfferPresentation(source);
     if (!cleaned.name) continue;
     assert.deepEqual(presentationViolations(cleaned), [], `guard must pass for ${cleaned.name}`);
   }
+  const legal = normalizeOfferPresentation({
+    name: "enquanto durarem os estoques. Salvo erros de impressão e digitação. Fotos meramente ilustrativas. Consulte formas de pagamento na loja. PAGUE TAMBÉM COM PIX MAIS FACILIDADE PARA VOCÊ! Não vendemos bebidas alcoólicas para menores de 18 anos Lei nº 8.069 90. Art. 81 do Estatuto da Criança e do Adolescente. BEBA COM MODERAÇÃO. Granola GRINGS",
+    detail: "Unidade",
+    note: "",
+  });
+  assert.equal(legal.name, "Granola Grings");
 });

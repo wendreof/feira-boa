@@ -6,7 +6,9 @@ import { USER_AGENT } from "./adapters/gemini-flyer.mjs";
 import { discoverCorsoFlyerFromHtml } from "./domain/corso-flyer.mjs";
 import { discoverSpassoFlyersFromHtml } from "./domain/spasso-flyer.mjs";
 import { flyerCacheHashProblems } from "./domain/flyer-cache-health.mjs";
+import { flyerFreshnessProblems, todayInSaoPaulo } from "./domain/flyer-freshness.mjs";
 import {
+  freshnessStoreIds,
   normalizeIngestStoreFilter,
   snapshotAgeStoreIds,
   visionCacheStoreIds,
@@ -34,7 +36,9 @@ const VISION_CACHE_STORES = [
 
 const storeFilter = normalizeIngestStoreFilter(process.env.INGEST_STORE);
 const snapshotIds = snapshotAgeStoreIds(storeFilter);
+const freshnessIds = freshnessStoreIds(storeFilter);
 const visionIds = new Set(visionCacheStoreIds(storeFilter));
+const today = todayInSaoPaulo();
 
 async function loadSnapshot(id) {
   try {
@@ -78,6 +82,16 @@ for (const id of snapshotIds) {
   const snap = await loadSnapshot(id);
   if (!snap?.offers?.length) problems.push(`${id}: no offers in snapshot`);
   else if (ageMs(snap.fetchedAt) > MAX_AGE_MS) problems.push(`${id}: snapshot older than 30h (${snap.fetchedAt})`);
+}
+
+for (const id of freshnessIds) {
+  if (snapshotIds.includes(id)) continue;
+  const snap = await loadSnapshot(id);
+  problems.push(...flyerFreshnessProblems(id, snap, today));
+}
+for (const id of snapshotIds) {
+  const snap = await loadSnapshot(id);
+  problems.push(...flyerFreshnessProblems(id, snap, today));
 }
 
 try {

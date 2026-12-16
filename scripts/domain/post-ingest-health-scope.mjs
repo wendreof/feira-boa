@@ -1,5 +1,6 @@
 const AUTO_STORE_IDS = ["paguemenos", "bigbom", "spani"];
 const VISION_STORE_IDS = ["spasso", "corso"];
+const FRESHNESS_STORE_IDS = ["sempre", "bigbom", "corso", "paguemenos", "spasso", "spani", "fortemix"];
 
 const STORE_ALIASES = new Map([
   ["spasso sabores", "spasso"],
@@ -43,5 +44,12 @@ export function snapshotAgeStoreIds(storeFilter) {
 export function visionCacheStoreIds(storeFilter) {
   if (!storeFilter) return [...VISION_STORE_IDS];
   if (VISION_STORE_IDS.includes(storeFilter)) return [storeFilter];
+  return [];
+}
+
+/** @param {string | null} storeFilter */
+export function freshnessStoreIds(storeFilter) {
+  if (!storeFilter) return [...FRESHNESS_STORE_IDS];
+  if (FRESHNESS_STORE_IDS.includes(storeFilter)) return [storeFilter];
   return [];
 }

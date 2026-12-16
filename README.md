@@ -177,7 +177,7 @@ Adapters in `scripts/adapters/` build the catalog from official sources. Monitor
 
 Curated flyers (image/PDF): workflow in [`.agents/skills/offer-ingestion/SKILL.md`](.agents/skills/offer-ingestion/SKILL.md).
 
-**Schedule (GitHub Actions):** workflow `monitor-offers.yml` runs **four times per day** (06:00, 09:00, 15:00, and 18:00 America/Sao_Paulo), ingests, commits `offers.json` + `state/`, and triggers Cloudflare deploy. Ingest sets `GEMINI_INGEST_FAST_FAIL=1` so quota **429** responses fail fast and adapters can fall back to OCR or stale campaign cache instead of hitting the job timeout. `needs_review` on a source blocks **price alerts**, not the public feed.
+**Schedule (GitHub Actions):** workflow `monitor-offers.yml` runs **every 2 hours from 06:00 through 20:00 America/Sao_Paulo** (06:00, 08:00, 10:00, 12:00, 14:00, 16:00, 18:00, and 20:00), ingests, commits `offers.json` + `state/`, and triggers Cloudflare deploy. Ingest sets `GEMINI_INGEST_FAST_FAIL=1` so quota **429** responses fail fast and adapters can fall back to OCR or stale campaign cache instead of hitting the job timeout. `needs_review` on a source blocks **price alerts**, not the public feed.
 
 Pague Menos offers come from the online catalog and may differ from the physical store — the site shows that notice.
 

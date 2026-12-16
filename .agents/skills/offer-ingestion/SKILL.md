@@ -17,7 +17,7 @@ Use this skill when the operator wants to **refresh store offers** on Feira Boa.
 |----------|---------|---------------------------|-------------------------|
 | `paguemenos` | `paguemenos.mjs` | Live VTEX API | Rare — API auto-updates; only on adapter/API changes |
 | `bigbom` | `bigbom.mjs` | PDF text extraction | New flyer URL in page or `DEFAULT_FLYER_URL` in adapter when November PDF rotates |
-| `sempre` | `semprevale.mjs` | `data/sempre-campaigns.json` | Ingest **throws** when discovered PDF URL ≠ `flyerUrl` in JSON |
+| `sempre` | `semprevale.mjs` | `data/sempre-campaigns.json` | Front page `/ofertas`. Same flyer URL reuses the cache. A new URL is parsed from PDF text or Tesseract OCR and saved back to that JSON. Too few prices throws and keeps the previous snapshot. |
 | `corso` | `corso.mjs` | Auto: `jornal-frente` / `jornal-verso` JPG + hash; cache in `data/corso-campaigns.json` | Re-run ingest after hash/validity change; set `GEMINI_API_KEY` in CI for reliable vision OCR fallback |
 | `fortemix` | `fortemix.mjs` | **Manual** `data/fortemix-campaigns.json` | New WhatsApp / app festival flyer — user attaches images (only store kept manual for now) |
 | `spasso` | `spasso.mjs` | Auto: WordPress encarte JPG/PNG + hash; cache in `data/spasso-campaigns.json` | Re-run ingest after flyer hash change; set `GEMINI_API_KEY` in CI (same secret as Corso) |
@@ -28,8 +28,7 @@ Use this skill when the operator wants to **refresh store offers** on Feira Boa.
 1. **Read the official source** (user images, PDF, or store URL) — never invent prices.
 2. **Edit the campaign JSON** (not `state/*.json` by hand):
    - Forte Mix: `scripts/adapters/data/fortemix-campaigns.json` — bump `campaignId`, set `from`/`to`, `offers[]` with `{ name, brand, detail, cat, price, oldPrice, note? }`.
-   - Sempre Vale: `scripts/adapters/data/sempre-campaigns.json` — update `flyerUrl` to match discovery error URL.
-   - Corso / Spasso: do **not** hand-edit unless fixing a bad automated cache — adapters write `corso-campaigns.json` / `spasso-campaigns.json` after successful extraction.
+   - Sempre Vale, Corso, and Spasso: do **not** hand-edit the campaign JSON unless fixing a bad automated cache. Those adapters write it after a successful extraction.
 3. **Product names**: brand stays inside `name` after ingest (`mergeBrandIntoName` / feed build). Avoid flyer junk in `name` — validity banners and “Pague/Leve” codes belong in `note` when the adapter supports it.
 4. **Taxonomy**: use realistic `cat` strings; `classifyProduct` maps to site sectors.
 5. Do **not** add Gemini/OpenAI vision calls to adapters or CI unless the operator explicitly asks for that architecture change (`AGENT.md` — scheduled ingest has no paid vision API).

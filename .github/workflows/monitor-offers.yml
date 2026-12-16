@@ -8,9 +8,10 @@ on:
       - "**.md"
       - "docs/**"
   schedule:
-    # Four times a day: 06:00, 09:00, 15:00, and 18:00 America/Sao_Paulo (UTC-3) = 09:00, 12:00, 18:00, and 21:00 UTC.
+    # Every 2 hours through the shopping day: 06:00–20:00 America/Sao_Paulo (UTC-3)
+    # = 09:00, 11:00, 13:00, 15:00, 17:00, 19:00, 21:00, and 23:00 UTC.
     # GitHub may start scheduled jobs late; workflow_dispatch still allows a manual run.
-    - cron: "0 9,12,18,21 * * *"
+    - cron: "0 9,11,13,15,17,19,21,23 * * *"
   workflow_dispatch:
     inputs:
       store:
@@ -60,6 +61,8 @@ jobs:
         run: sudo apt-get update && sudo apt-get install -y tesseract-ocr tesseract-ocr-por
 
       - name: Ingest live offers
+        id: ingest
+        continue-on-error: true
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_INGEST_FAST_FAIL: "1"
@@ -81,12 +84,15 @@ jobs:
         run: node scripts/apply-plausibility-review.mjs
 
       - name: Verify ingest freshness
+        id: health
+        continue-on-error: true
         env:
           INGEST_STORE: ${{ github.event.inputs.store || 'all' }}
         run: node scripts/post-ingest-health.mjs
 
       - name: Save updated offers and source status
         id: changes
+        if: steps.ingest.outcome == 'success' && steps.health.outcome == 'success'
         shell: bash
         env:
           GITHUB_TOKEN: ${{ github.token }}
@@ -100,6 +106,7 @@ jobs:
             .offer-monitor-state.json
             scripts/adapters/data/corso-campaigns.json
             scripts/adapters/data/spasso-campaigns.json
+            scripts/adapters/data/sempre-campaigns.json
           )
           if ! git diff --quiet -- "${tracked[@]}"; then
             git config user.name "github-actions[bot]"
@@ -134,17 +141,17 @@ jobs:
           fi
 
       - name: Resolve failure issue
-        if: steps.monitor.outcome == 'success'
+        if: steps.monitor.outcome == 'success' && steps.ingest.outcome == 'success' && steps.health.outcome == 'success'
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: node scripts/github-issue.mjs --resolve "[ops] Source monitor failed"
 
       - name: Open or update failure issue
-        if: steps.monitor.outcome == 'failure'
+        if: steps.monitor.outcome == 'failure' || steps.ingest.outcome == 'failure' || steps.health.outcome == 'failure'
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: node scripts/github-issue.mjs "[ops] Source monitor failed"
 
       - name: Fail the workflow after saving state
-        if: steps.monitor.outcome == 'failure'
+        if: steps.monitor.outcome == 'failure' || steps.ingest.outcome == 'failure' || steps.health.outcome == 'failure'
         run: exit 1

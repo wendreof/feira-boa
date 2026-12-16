@@ -16,6 +16,7 @@ import {
   parseCorsoValidityHints,
 } from "../domain/corso-flyer.mjs";
 import { ocrCorsoFlyerImages, ocrCorsoImageUrl } from "./corso-ocr.mjs";
+import { FlyerHttpError } from "./flyer-http.mjs";
 import { extractCorsoCampaignsViaGemini, geminiExtractionEnabled } from "./corso-gemini.mjs";
 
 const CORSO_URL = "https://corso.com.br/jornalfrente.php";
@@ -171,7 +172,7 @@ async function resolveCampaigns(flyer, cache) {
 export async function extractCorso(customUrl = null) {
   const pageUrl = customUrl || CORSO_URL;
   const res = await fetchWithRetry(pageUrl, { headers: { "User-Agent": USER_AGENT } });
-  if (!res.ok) throw new Error(`Could not fetch Corso flyer page (${res.status})`);
+  if (!res.ok) throw new FlyerHttpError("corso", pageUrl, res.status);
   const html = await res.text();
 
   const flyer = discoverCorsoFlyerFromHtml(html);

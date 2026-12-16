@@ -48,7 +48,7 @@ If a unit test pins the constant you changed, run that file only (`node --test t
 
 | Store | Path fields | Prices |
 | --- | --- | --- |
-| Sempre Vale (`sempre`) | `SEMPRE_OFFERS_PAGE` in `semprevale.mjs`; PDF `flyerUrl` in `data/sempre-campaigns.json` | Transcription in that JSON. A path change does not replace offers. Ingest throws when the discovered PDF differs from `flyerUrl`. |
+| Sempre Vale (`sempre`) | `SEMPRE_OFFERS_PAGE` in `semprevale.mjs`; cached `flyerUrl` in `data/sempre-campaigns.json` | Front page href. Same URL reuses the cache. A new image or PDF is parsed and saved. A short parse throws and keeps the previous snapshot. |
 | Big Bom (`bigbom`) | `DEFAULT_FLYER_URL` in `bigbom.mjs` (fallback when homepage discovery finds no PDF) | PDF text at ingest time. Do not parse the PDF here. |
 | Pague Menos (`paguemenos`) | `PAGUE_MENOS_URL` in `paguemenos.mjs` | See API note below. |
 | Spasso (`spasso`) | `SPASSO_URL` in `spasso.mjs` | Image hash at ingest. Do not hand-edit `spasso-campaigns.json` for a page-URL fix. |

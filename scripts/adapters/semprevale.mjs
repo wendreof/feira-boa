@@ -1,10 +1,17 @@
-import { readFileSync } from "node:fs";
+import { createRequire } from "node:module";
+import { readFileSync, writeFileSync } from "node:fs";
 import { classifyProduct } from "../domain/taxonomy.mjs";
+import { SEMPRE_MIN_OFFERS, selectSempreCampaigns } from "../domain/sempre-flyer.mjs";
 import { fetchWithRetry } from "./http.mjs";
 import { validateOffer } from "../domain/validation.mjs";
 import { createOffer } from "./offer-factory.mjs";
 import { promoTagsForCampaign } from "../domain/offer-promo-tags.mjs";
 import { logoUrlForStoreId } from "../../src/shared/store-logos.mjs";
+import { ocrSempreValeImageBuffer } from "./semprevale-ocr.mjs";
+import { FlyerHttpError } from "./flyer-http.mjs";
+
+const require = createRequire(import.meta.url);
+const { PDFParse } = require("pdf-parse");
 
 const SEMPREVALE_STORE = {
   name: "Sempre Vale",
@@ -25,10 +32,46 @@ export function discoverSempreValeFlyerUrl(html, city = SAO_JOAO_CITY) {
   return new URL(href[1], SEMPRE_OFFERS_PAGE).href.replace(/\/$/, "");
 }
 
-// Manual transcription of the official flyer. Offers stay in data/sempre-campaigns.json.
-// Discovery reads the São João da Boa Vista card on /ofertas. A new flyer URL stops
-// ingest (the previous snapshot is kept) until that JSON is updated.
-const TRANSCRIPTION = JSON.parse(readFileSync(new URL("./data/sempre-campaigns.json", import.meta.url), "utf8"));
+const CACHE_PATH = new URL("./data/sempre-campaigns.json", import.meta.url);
+
+function readCache() {
+  return JSON.parse(readFileSync(CACHE_PATH, "utf8"));
+}
+
+function writeCache({ flyerUrl, campaigns, extractionMethod }) {
+  writeFileSync(
+    CACHE_PATH,
+    `${JSON.stringify(
+      {
+        flyerUrl,
+        updatedAt: new Date().toISOString(),
+        extractionMethod,
+        campaigns,
+      },
+      null,
+      2,
+    )}\n`,
+    "utf8",
+  );
+}
+
+async function readFlyerText(url) {
+  const res = await fetchWithRetry(url, {
+    headers: {
+      Accept: "application/pdf,image/*,*/*",
+      "User-Agent": USER_AGENT,
+    },
+  });
+  if (!res.ok) throw new FlyerHttpError("sempre", url, res.status);
+  const type = (res.headers.get("content-type") || "").toLowerCase();
+  const buffer = Buffer.from(await res.arrayBuffer());
+  if (type.includes("pdf") || /\.pdf(?:$|\?)/i.test(url)) {
+    const parser = new PDFParse({ data: buffer });
+    await parser.load();
+    return { text: (await parser.getText()).text, extractionMethod: "pdf" };
+  }
+  return { text: await ocrSempreValeImageBuffer(buffer), extractionMethod: "ocr" };
+}
 
 export async function extractSempreVale(customUrl = null) {
   let flyerUrl = customUrl?.trim() || null;
@@ -41,29 +84,40 @@ export async function extractSempreVale(customUrl = null) {
     }
   }
 
+  const cache = readCache();
   if (!flyerUrl) {
-    flyerUrl = TRANSCRIPTION.flyerUrl;
     const pageRes = await fetchWithRetry(SEMPRE_OFFERS_PAGE, {
       headers: {
         Accept: "text/html",
         "User-Agent": USER_AGENT,
       },
     });
-    if (!pageRes.ok) throw new Error(`Could not query Sempre Vale offers page (${pageRes.status})`);
-    const currentFlyer = discoverSempreValeFlyerUrl(await pageRes.text());
-    if (!currentFlyer) throw new Error("Could not discover Sempre Vale flyer link in official page.");
-    if (currentFlyer !== flyerUrl) {
-      throw new Error(
-        `Sempre Vale published a new flyer (${currentFlyer}). Re-transcribe scripts/adapters/data/sempre-campaigns.json before ingesting.`,
-      );
-    }
+    if (!pageRes.ok) throw new FlyerHttpError("sempre", SEMPRE_OFFERS_PAGE, pageRes.status);
+    flyerUrl = discoverSempreValeFlyerUrl(await pageRes.text());
+    if (!flyerUrl) throw new Error("Could not discover Sempre Vale flyer link in official page.");
+  }
+  flyerUrl = flyerUrl.replace(/\/$/, "");
+
+  const cachedUrl = String(cache.flyerUrl ?? "").replace(/\/$/, "");
+  let selected;
+  if (flyerUrl === cachedUrl) {
+    selected = selectSempreCampaigns({ flyerUrl, cache, text: "" });
+  } else {
+    const { text, extractionMethod } = await readFlyerText(flyerUrl);
+    selected = selectSempreCampaigns({
+      flyerUrl,
+      cache,
+      text,
+      minOffers: SEMPRE_MIN_OFFERS,
+    });
+    writeCache({ flyerUrl, campaigns: selected.campaigns, extractionMethod });
   }
 
   const offers = [];
   let validFrom = null;
   let validTo = null;
 
-  for (const campaign of TRANSCRIPTION.campaigns) {
+  for (const campaign of selected.campaigns) {
     validFrom = validFrom === null || campaign.from < validFrom ? campaign.from : validFrom;
     validTo = validTo === null || campaign.to > validTo ? campaign.to : validTo;
 

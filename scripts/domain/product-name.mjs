@@ -108,7 +108,8 @@ export function joinDetailQuantity(detail) {
  * O texto vira `notice` (aviso acima do nome), nunca nome.
  */
 export function takeValidityBanner(name) {
-  const match = name.match(/^(ofertas\s+(?:especiais|v[áa]lidas?)\b.*?estoques?\.)\s*/i);
+  const match = name.match(/^(ofertas\s+(?:especiais|v[áa]lidas?)\b.*?estoques?\.)\s*/i)
+    || name.match(/^(enquanto durarem os estoques\.[\s\S]*?modera[cç][aã]o\.)\s*/i);
   if (!match) return { banner: "", name };
   return { banner: match[1].replace(/\s+/g, " ").trim(), name: name.slice(match[0].length).trim() };
 }

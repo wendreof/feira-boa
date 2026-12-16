@@ -19,6 +19,7 @@ import {
 import { isTransientGeminiError } from "./gemini-flyer.mjs";
 import { extractSpassoCampaignsViaGemini, geminiExtractionEnabled } from "./spasso-gemini.mjs";
 import { ocrSpassoFlyerImages } from "./spasso-ocr.mjs";
+import { FlyerHttpError } from "./flyer-http.mjs";
 import { parseSpassoFlyerOcrText, pickSpassoExtractionWinner } from "../domain/spasso-flyer-ocr.mjs";
 
 const SPASSO_URL = "https://spassosabores.com.br/ofertas-sao-joao/";
@@ -195,7 +196,7 @@ export async function extractSpasso(customUrl = null) {
     pageUrl = new URL(pageUrl, "https://spassosabores.com.br/").href;
   }
   const res = await fetchWithRetry(pageUrl, { headers: { "User-Agent": USER_AGENT } });
-  if (!res.ok) throw new Error(`Could not fetch Spasso page (${res.status})`);
+  if (!res.ok) throw new FlyerHttpError("spasso", pageUrl, res.status);
   const html = await res.text();
 
   const flyer = discoverSpassoFlyersFromHtml(html);

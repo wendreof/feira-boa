@@ -271,7 +271,13 @@ export async function runMonitor({ statusOnly = false, fetchImpl = fetch } = {})
   await writeJson(STATE, newState);
   await writeStatus(newState, sources);
   const message = `Checked ${sources.length} source(s); ${failures} failed; ${alerts} awaiting review.`;
-  return { code: failures === sources.length ? 1 : 0, message };
+  return { code: monitorExitCode(failures, sources.length), message };
+}
+
+/** One dead flyer fails the monitor. An empty source list fails too. */
+export function monitorExitCode(failures, sourceCount) {
+  if (sourceCount === 0) return 1;
+  return failures > 0 ? 1 : 0;
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {

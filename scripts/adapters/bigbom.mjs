@@ -8,6 +8,7 @@ import { validateOffer } from "../domain/validation.mjs";
 import { createOffer } from "./offer-factory.mjs";
 import { logoUrlForStoreId } from "../../src/shared/store-logos.mjs";
 import { decodeHtmlEntities } from "../domain/html-entities.mjs";
+import { FlyerHttpError } from "./flyer-http.mjs";
 
 const BIGBOM_STORE = {
   name: "Big Bom",
@@ -19,15 +20,32 @@ const BIGBOM_STORE = {
 const DEFAULT_FLYER_URL = "https://bigbom.com.br/wp-content/uploads/2026/12/Big-Ofertas.pdf";
 const USER_AGENT = "FeiraBoaOfferIngest/1.0 (official public flyer extraction)";
 
+export function selectBigBomFlyerUrl(urls) {
+  const dated = [];
+  for (const url of urls ?? []) {
+    if (!/oferta/i.test(url) || !/\.pdf(?:$|\?)/i.test(url)) continue;
+    const stamp = String(url).match(/\/(20\d{2})\/(\d{2})\//);
+    dated.push({
+      url,
+      key: stamp ? `${stamp[1]}${stamp[2]}` : "000000",
+      main: /\/big-ofertas\.pdf(?:$|\?)/i.test(url),
+    });
+  }
+  if (dated.length === 0) return null;
+  const newest = dated.reduce((max, item) => (item.key > max ? item.key : max), "");
+  const current = dated.filter((item) => item.key === newest);
+  return (current.find((item) => item.main) ?? current[0]).url;
+}
+
 export async function discoverBigBomFlyer(pageUrl = "https://bigbom.com.br/") {
   try {
     const res = await fetchWithRetry(pageUrl, { headers: { "User-Agent": USER_AGENT } });
     if (!res.ok) return DEFAULT_FLYER_URL;
     const html = decodeHtmlEntities(await res.text());
     const pdfs = [...html.matchAll(/href=["'](https?:\/\/bigbom\.com\.br\/wp-content\/uploads\/[^"']+\.pdf)["']/gi)].map((m) => m[1]);
-    const flyerPdfs = pdfs.filter((u) => /oferta/i.test(u));
-    return flyerPdfs[0] || pdfs[0] || DEFAULT_FLYER_URL;
-  } catch {
+    return selectBigBomFlyerUrl(pdfs) || DEFAULT_FLYER_URL;
+  } catch (error) {
+    if (error instanceof FlyerHttpError) throw error;
     return DEFAULT_FLYER_URL;
   }
 }
@@ -43,7 +61,7 @@ export async function extractBigBom(customUrl = null) {
     flyerUrl = new URL(flyerUrl, "https://bigbom.com.br/").href;
   }
   const res = await fetchWithRetry(flyerUrl, { headers: { "User-Agent": USER_AGENT } });
-  if (!res.ok) throw new Error(`Could not fetch Big Bom flyer (${res.status} ${res.statusText})`);
+  if (!res.ok) throw new FlyerHttpError("bigbom", flyerUrl, res.status);
 
   const buffer = Buffer.from(await res.arrayBuffer());
   const parser = new PDFParse({ data: buffer });

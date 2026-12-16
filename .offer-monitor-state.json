@@ -5,14 +5,14 @@
     "branch": "Vila Zanetti · São João",
     "store_id": "big-bom",
     "store_key": "big-bom-vila-zanetti-sao-joao",
-    "sha256": "a4c6bdb48887cc046a462835d7ce7daecd431e451f194ca58f1215d2c523fd38",
+    "sha256": "2096fc2e5822ec17bdb366053a4e9325243b2407367b0da28d54a1bb8851aa8f",
     "status": 200,
     "content_type": "application/pdf",
     "final_url": "https://bigbom.com.br/wp-content/uploads/2026/12/Big-Ofertas.pdf",
-    "checked_at": "2026-12-09T23:57:13.231Z",
-    "last_success_at": "2026-12-09T23:57:13.231Z",
+    "checked_at": "2026-12-16T03:32:38.243Z",
+    "last_success_at": "2026-12-16T03:32:38.243Z",
     "last_error": null,
-    "needs_review": false
+    "needs_review": true
   },
   "https://corso.com.br/jornalfrente.php": {
     "url": "https://corso.com.br/jornalfrente.php",
@@ -20,14 +20,14 @@
     "branch": "Rua Eduardo Lopes Castilho, 495 · São João",
     "store_id": "corso",
     "store_key": "corso-rua-eduardo-lopes-castilho-495-sao-joao",
-    "sha256": "979ab1d34b1e4081d118ad851f7b6d3460d8284e9c392b1fff29a6a95441bc9b",
+    "sha256": "f25b77a6862386f6779cee06abf2e4c0da4431b613487a43010ee6ca4c919f86",
     "status": 200,
     "content_type": "text/html; charset=UTF-8",
     "final_url": "https://corso.com.br/jornalfrente.php",
-    "checked_at": "2026-12-09T23:57:14.711Z",
-    "last_success_at": "2026-12-09T23:57:14.711Z",
+    "checked_at": "2026-12-16T03:32:40.113Z",
+    "last_success_at": "2026-12-16T03:32:40.113Z",
     "last_error": null,
-    "needs_review": false
+    "needs_review": true
   },
   "https://smfortemix.com.br/": {
     "url": "https://smfortemix.com.br/",
@@ -35,12 +35,12 @@
     "branch": "Rede Forte · SJBV e região",
     "store_id": "forte-mix",
     "store_key": "forte-mix-rede-forte-sjbv-e-regiao",
-    "sha256": "e0f25a0b45771ef9a5a54537c63d1490f6a6814d77035e3657bb02c88b36a1e8",
+    "sha256": "5a47672a1003abc3e1643953c258014b5ce50ebf1a51712b033dcdefec333e6f",
     "status": 200,
     "content_type": "text/html; charset=UTF-8",
     "final_url": "https://smfortemix.com.br/",
-    "checked_at": "2026-12-09T23:57:15.608Z",
-    "last_success_at": "2026-12-09T23:57:15.608Z",
+    "checked_at": "2026-12-16T03:32:41.249Z",
+    "last_success_at": "2026-12-16T03:32:41.249Z",
     "last_error": null,
     "needs_review": true
   },
@@ -51,14 +51,15 @@
     "store_id": "pague-menos",
     "store_key": "pague-menos-loja-33-jardim-santo-andre",
     "catalog_total": 70,
-    "week_window": "2026-12-07/2026-12-13",
+    "week_window": "2026-12-14/2026-12-20",
     "status": 200,
     "content_type": "application/json",
     "final_url": "https://www.superpaguemenos.com.br/ofertas?productclusterids=161&fuzzy=0&operator=and&facets=productclusterids%2Cfuzzy%2Coperator&sort=score_desc&page=0",
-    "checked_at": "2026-12-09T23:57:18.456Z",
-    "last_success_at": "2026-12-09T23:57:18.456Z",
+    "checked_at": "2026-12-16T03:32:43.635Z",
+    "last_success_at": "2026-12-16T03:32:43.635Z",
     "last_error": null,
-    "needs_review": false
+    "needs_review": false,
+    "review_note": "Liberada pela verificação automática de plausibilidade."
   },
   "https://semprevale.com.br/storage/01M917KGRAXJF6AWWR6X5J4X77": {
     "url": "https://semprevale.com.br/storage/01M917KGRAXJF6AWWR6X5J4X77",
@@ -70,11 +71,10 @@
     "status": 200,
     "content_type": "image/webp",
     "final_url": "https://semprevale.com.br/storage/01M917KGRAXJF6AWWR6X5J4X77",
-    "checked_at": "2026-12-09T23:57:18.699Z",
-    "last_success_at": "2026-12-09T23:57:18.699Z",
+    "checked_at": "2026-12-16T03:32:44.140Z",
+    "last_success_at": "2026-12-16T03:32:44.140Z",
     "last_error": null,
-    "needs_review": false,
-    "review_note": "Liberada pela verificação automática de plausibilidade."
+    "needs_review": false
   },
   "https://www.spanionline.com.br/ofertas": {
     "url": "https://www.spanionline.com.br/ofertas",
@@ -87,9 +87,9 @@
     "status": 200,
     "content_type": "application/json",
     "final_url": "https://www.spanionline.com.br/ofertas",
-    "checked_at": "2026-12-09T23:57:19.255Z",
+    "checked_at": "2026-12-16T03:32:44.763Z",
     "last_success_at": "2026-12-09T23:57:19.255Z",
-    "last_error": null,
+    "last_error": "Error",
     "needs_review": true
   },
   "https://spassosabores.com.br/ofertas-sao-joao/": {
@@ -98,14 +98,13 @@
     "branch": "Av. Dr. Durval Nicolau, 1572 · São João",
     "store_id": "spasso-sabores",
     "store_key": "spasso-sabores-av-dr-durval-nicolau-1572-sao-joao",
-    "sha256": "1d22bbaae762d2afc3549d0cacf5fc2661e21172c1712a2bbc37ef994f90641e",
+    "sha256": "5ae0ee1945f7f850d7bcbbbf956c60babefd160ad9fb40d4eb591c6407d06d17",
     "status": 200,
     "content_type": "text/html; charset=UTF-8",
     "final_url": "https://spassosabores.com.br/ofertas-sao-joao/",
-    "checked_at": "2026-12-09T23:57:21.458Z",
-    "last_success_at": "2026-12-09T23:57:21.458Z",
+    "checked_at": "2026-12-16T03:32:46.446Z",
+    "last_success_at": "2026-12-16T03:32:46.446Z",
     "last_error": null,
-    "needs_review": false,
-    "review_note": "Liberada pela verificação automática de plausibilidade."
+    "needs_review": true
   }
 }

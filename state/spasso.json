@@ -9,7 +9,7 @@
     "from": "2026-12-14",
     "to": "2026-12-19"
   },
-  "fetchedAt": "2026-12-16T03:32:35.348Z",
+  "fetchedAt": "2026-12-16T03:43:07.892Z",
   "sourceUrl": "https://spassosabores.com.br/ofertas-sao-joao/",
   "flyerHash": "115dc356fd5f193b",
   "flyerImages": [
@@ -26,7 +26,7 @@
     "https://spassosabores.com.br/wp-content/uploads/2026/12/spasso-1-2.png",
     "https://spassosabores.com.br/wp-content/uploads/2026/12/spasso-2-2.png"
   ],
-  "extractionMethod": "gemini",
+  "extractionMethod": "cache",
   "offers": [
     {
       "id": "spasso-pessego-nacional-cada-100g-1-29-2-3",

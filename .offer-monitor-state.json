@@ -9,9 +9,9 @@
     "status": 200,
     "content_type": "application/pdf",
     "final_url": "https://bigbom.com.br/wp-content/uploads/2026/12/Big-Ofertas.pdf",
-    "checked_at": "2026-12-16T03:32:38.243Z",
+    "checked_at": "2026-12-16T03:43:10.152Z",
     "last_success_at": "2026-12-16T03:32:38.243Z",
-    "last_error": null,
+    "last_error": "TypeError",
     "needs_review": true
   },
   "https://corso.com.br/jornalfrente.php": {
@@ -24,8 +24,8 @@
     "status": 200,
     "content_type": "text/html; charset=UTF-8",
     "final_url": "https://corso.com.br/jornalfrente.php",
-    "checked_at": "2026-12-16T03:32:40.113Z",
-    "last_success_at": "2026-12-16T03:32:40.113Z",
+    "checked_at": "2026-12-16T03:43:45.671Z",
+    "last_success_at": "2026-12-16T03:43:45.671Z",
     "last_error": null,
     "needs_review": true
   },
@@ -35,12 +35,12 @@
     "branch": "Rede Forte · SJBV e região",
     "store_id": "forte-mix",
     "store_key": "forte-mix-rede-forte-sjbv-e-regiao",
-    "sha256": "5a47672a1003abc3e1643953c258014b5ce50ebf1a51712b033dcdefec333e6f",
+    "sha256": "af53276f63fc0fb2509b7caf31b3f0689ff1aef2437e5e31bd3692677d22a10c",
     "status": 200,
     "content_type": "text/html; charset=UTF-8",
     "final_url": "https://smfortemix.com.br/",
-    "checked_at": "2026-12-16T03:32:41.249Z",
-    "last_success_at": "2026-12-16T03:32:41.249Z",
+    "checked_at": "2026-12-16T03:43:46.801Z",
+    "last_success_at": "2026-12-16T03:43:46.801Z",
     "last_error": null,
     "needs_review": true
   },
@@ -55,11 +55,10 @@
     "status": 200,
     "content_type": "application/json",
     "final_url": "https://www.superpaguemenos.com.br/ofertas?productclusterids=161&fuzzy=0&operator=and&facets=productclusterids%2Cfuzzy%2Coperator&sort=score_desc&page=0",
-    "checked_at": "2026-12-16T03:32:43.635Z",
-    "last_success_at": "2026-12-16T03:32:43.635Z",
+    "checked_at": "2026-12-16T03:43:48.017Z",
+    "last_success_at": "2026-12-16T03:43:48.017Z",
     "last_error": null,
-    "needs_review": false,
-    "review_note": "Liberada pela verificação automática de plausibilidade."
+    "needs_review": false
   },
   "https://semprevale.com.br/storage/01M917KGRAXJF6AWWR6X5J4X77": {
     "url": "https://semprevale.com.br/storage/01M917KGRAXJF6AWWR6X5J4X77",
@@ -71,9 +70,9 @@
     "status": 200,
     "content_type": "image/webp",
     "final_url": "https://semprevale.com.br/storage/01M917KGRAXJF6AWWR6X5J4X77",
-    "checked_at": "2026-12-16T03:32:44.140Z",
+    "checked_at": "2026-12-16T03:43:48.227Z",
     "last_success_at": "2026-12-16T03:32:44.140Z",
-    "last_error": null,
+    "last_error": "TypeError",
     "needs_review": false
   },
   "https://www.spanionline.com.br/ofertas": {
@@ -82,14 +81,14 @@
     "branch": "São João da Boa Vista · Jardim das Flores",
     "store_id": "spani-atacadista",
     "store_key": "spani-atacadista-sao-joao-da-boa-vista-jardim-das-flores",
-    "catalog_total": 3142,
-    "week_window": "2026-12-07/2026-12-13",
+    "catalog_total": 0,
+    "week_window": "2026-12-14/2026-12-20",
     "status": 200,
     "content_type": "application/json",
     "final_url": "https://www.spanionline.com.br/ofertas",
-    "checked_at": "2026-12-16T03:32:44.763Z",
-    "last_success_at": "2026-12-09T23:57:19.255Z",
-    "last_error": "Error",
+    "checked_at": "2026-12-16T03:44:23.500Z",
+    "last_success_at": "2026-12-16T03:44:23.500Z",
+    "last_error": null,
     "needs_review": true
   },
   "https://spassosabores.com.br/ofertas-sao-joao/": {
@@ -98,13 +97,14 @@
     "branch": "Av. Dr. Durval Nicolau, 1572 · São João",
     "store_id": "spasso-sabores",
     "store_key": "spasso-sabores-av-dr-durval-nicolau-1572-sao-joao",
-    "sha256": "5ae0ee1945f7f850d7bcbbbf956c60babefd160ad9fb40d4eb591c6407d06d17",
+    "sha256": "beb09677bcaa479ad57db8b9560800e67e69c7f076a71cf68acbc91f06f65e98",
     "status": 200,
     "content_type": "text/html; charset=UTF-8",
     "final_url": "https://spassosabores.com.br/ofertas-sao-joao/",
-    "checked_at": "2026-12-16T03:32:46.446Z",
-    "last_success_at": "2026-12-16T03:32:46.446Z",
+    "checked_at": "2026-12-16T03:44:25.361Z",
+    "last_success_at": "2026-12-16T03:44:25.361Z",
     "last_error": null,
-    "needs_review": true
+    "needs_review": false,
+    "review_note": "Liberada pela verificação automática de plausibilidade."
   }
 }

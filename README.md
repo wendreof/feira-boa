@@ -40,8 +40,9 @@ The flow below connects **official sources** → **adapters** → **snapshots an
 ```mermaid
 flowchart TB
   subgraph sources [Official sources]
-    apis[API and HTML - Sempre Vale Pague Menos]
-    pdf[PDF and scrape - Big Bom Spani]
+    apis[Catalog API - Pague Menos Spani]
+    pdf[Big Bom PDF]
+    sempre[Sempre Vale offers page image or PDF]
     corso[Corso flyer JPG]
     spasso[Spasso images on site]
     manual[fortemix-campaigns.json manual]
@@ -57,7 +58,7 @@ flowchart TB
   subgraph persist [Versioned state]
     st[state per store .json]
     prev[state/previous]
-    cache[corso-campaigns.json spasso-campaigns.json]
+    cache[sempre corso spasso campaign caches]
   end
 
   subgraph feed [Public feed]
@@ -73,6 +74,8 @@ flowchart TB
 
   apis --> adp
   pdf --> adp
+  sempre --> ocr
+  sempre --> adp
   corso --> ocr
   corso --> gem
   spasso --> ocr
@@ -94,7 +97,7 @@ flowchart TB
   nb --> cf
 
   subgraph ci [GitHub Actions monitor-offers.yml]
-    sched[4x daily or workflow_dispatch]
+    sched[every 2 hours 06:00-20:00 Sao Paulo or workflow_dispatch]
     mon[monitor:sources and health]
     git[commit push main]
   end

@@ -16,7 +16,7 @@ Use this skill when the operator wants to **refresh store offers** on Feira Boa.
 | Store id | Adapter | How offers enter the repo | When the agent must act |
 |----------|---------|---------------------------|-------------------------|
 | `paguemenos` | `paguemenos.mjs` | Live VTEX API | Rare — API auto-updates; only on adapter/API changes |
-| `bigbom` | `bigbom.mjs` | PDF text extraction | New flyer URL in page or `DEFAULT_FLYER_URL` in adapter when November PDF rotates |
+| `bigbom` | `bigbom.mjs` | PDF text extraction | Homepage discovery, then the ofertas link, then one browser hop. No dated fallback URL. |
 | `sempre` | `semprevale.mjs` | `data/sempre-campaigns.json` | Front page `/ofertas`. Same flyer URL reuses the cache. A new URL is parsed from PDF text or Tesseract OCR and saved back to that JSON. Too few prices throws and keeps the previous snapshot. |
 | `corso` | `corso.mjs` | Auto: `jornal-frente` / `jornal-verso` JPG + hash; cache in `data/corso-campaigns.json` | Re-run ingest after hash/validity change; set `GEMINI_API_KEY` in CI for reliable vision OCR fallback |
 | `fortemix` | `fortemix.mjs` | **Manual** `data/fortemix-campaigns.json` | New WhatsApp / app festival flyer — user attaches images (only store kept manual for now) |

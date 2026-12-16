@@ -57,6 +57,15 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      - name: Cache Playwright Chromium
+        uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: ${{ runner.os }}-playwright-${{ hashFiles('package-lock.json') }}
+
+      - name: Install Playwright Chromium
+        run: npx playwright install --with-deps chromium
+
       - name: Install OCR for Corso flyer adapter
         run: sudo apt-get update && sudo apt-get install -y tesseract-ocr tesseract-ocr-por
 
@@ -107,6 +116,7 @@ jobs:
             scripts/adapters/data/corso-campaigns.json
             scripts/adapters/data/spasso-campaigns.json
             scripts/adapters/data/sempre-campaigns.json
+            scripts/adapters/data/bigbom-flyer.json
           )
           if ! git diff --quiet -- "${tracked[@]}"; then
             git config user.name "github-actions[bot]"

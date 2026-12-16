@@ -3,12 +3,13 @@ import { classifyProduct } from "../domain/taxonomy.mjs";
 import { mergeBrandIntoName } from "../domain/brands.mjs";
 import { createOffer } from "./offer-factory.mjs";
 import { promoTagsForCampaign } from "../domain/offer-promo-tags.mjs";
-import { fetchWithRetry } from "./http.mjs";
 import { validateOffer } from "../domain/validation.mjs";
 import { logoUrlForStoreId } from "../../src/shared/store-logos.mjs";
 import {
   defaultSpassoValidityWindow,
   discoverSpassoFlyersFromHtml,
+  hashSpassoFlyerSet,
+  isSpassoFlyerImage,
   loadSpassoCampaignFile,
   spassoCacheMatchesFlyer,
 } from "../domain/spasso-flyer.mjs";
@@ -20,6 +21,8 @@ import { isTransientGeminiError } from "./gemini-flyer.mjs";
 import { extractSpassoCampaignsViaGemini, geminiExtractionEnabled } from "./spasso-gemini.mjs";
 import { ocrSpassoFlyerImages } from "./spasso-ocr.mjs";
 import { FlyerHttpError } from "./flyer-http.mjs";
+import { locateOfferSource } from "./offer-page-navigation.mjs";
+import { readFlyerPageUrl, writeFlyerRecord } from "./flyer-page-cache.mjs";
 import { parseSpassoFlyerOcrText, pickSpassoExtractionWinner } from "../domain/spasso-flyer-ocr.mjs";
 
 const SPASSO_URL = "https://spassosabores.com.br/ofertas-sao-joao/";
@@ -33,17 +36,17 @@ const SPASSO_STORE = {
   branch: "Av. Dr. Durval Nicolau, 1572 · São João",
   source: "Folheto oficial · Loja São João",
 };
-const USER_AGENT = "FeiraBoaOfferIngest/1.0 (official public flyer extraction)";
-
 function readCache() {
   return loadSpassoCampaignFile(JSON.parse(readFileSync(CACHE_PATH, "utf8")));
 }
 
 function writeCache({ flyerHash, campaigns, extractionMethod }) {
+  const previous = JSON.parse(readFileSync(CACHE_PATH, "utf8"));
   writeFileSync(
     CACHE_PATH,
     `${JSON.stringify(
       {
+        ...previous,
         flyerHash,
         updatedAt: new Date().toISOString(),
         extractionMethod,
@@ -190,17 +193,27 @@ async function resolveCampaigns(flyer, cache) {
   return { campaigns, extractionMethod };
 }
 
-export async function extractSpasso(customUrl = null) {
-  let pageUrl = customUrl?.trim() || SPASSO_URL;
-  if (!pageUrl.startsWith("http")) {
-    pageUrl = new URL(pageUrl, "https://spassosabores.com.br/").href;
-  }
-  const res = await fetchWithRetry(pageUrl, { headers: { "User-Agent": USER_AGENT } });
-  if (!res.ok) throw new FlyerHttpError("spasso", pageUrl, res.status);
-  const html = await res.text();
+const SPASSO_ORIGIN = "https://spassosabores.com.br/";
 
-  const flyer = discoverSpassoFlyersFromHtml(html);
-  if (!flyer) throw new Error("Could not discover Spasso flyer image URLs on the official page.");
+export async function extractSpasso(customUrl = null) {
+  let pageUrl = customUrl?.trim() || readFlyerPageUrl(CACHE_PATH, SPASSO_URL);
+  if (!pageUrl.startsWith("http")) {
+    pageUrl = new URL(pageUrl, SPASSO_ORIGIN).href;
+  }
+  const located = await locateOfferSource({
+    origin: SPASSO_ORIGIN,
+    pageUrl,
+    discoverHtml: (html) => discoverSpassoFlyersFromHtml(html),
+    discoverFile: (url) => {
+      if (!isSpassoFlyerImage(url)) return null;
+      const imageUrls = [url];
+      return { imageUrls, hash: hashSpassoFlyerSet(imageUrls) };
+    },
+  });
+  if (!located?.discovered) throw new FlyerHttpError("spasso", pageUrl, 404);
+  pageUrl = located.pageUrl;
+  writeFlyerRecord(CACHE_PATH, { flyerPageUrl: pageUrl });
+  const flyer = located.discovered;
 
   const cache = readCache();
   const { campaigns, extractionMethod, skipReason } = await resolveCampaigns(flyer, cache);

@@ -9,6 +9,8 @@ import { promoTagsForCampaign } from "../domain/offer-promo-tags.mjs";
 import { logoUrlForStoreId } from "../../src/shared/store-logos.mjs";
 import { ocrSempreValeImageBuffer } from "./semprevale-ocr.mjs";
 import { FlyerHttpError } from "./flyer-http.mjs";
+import { locateOfferSource } from "./offer-page-navigation.mjs";
+import { readFlyerPageUrl, writeFlyerRecord } from "./flyer-page-cache.mjs";
 
 const require = createRequire(import.meta.url);
 const { PDFParse } = require("pdf-parse");
@@ -39,10 +41,12 @@ function readCache() {
 }
 
 function writeCache({ flyerUrl, campaigns, extractionMethod }) {
+  const previous = JSON.parse(readFileSync(CACHE_PATH, "utf8"));
   writeFileSync(
     CACHE_PATH,
     `${JSON.stringify(
       {
+        ...previous,
         flyerUrl,
         updatedAt: new Date().toISOString(),
         extractionMethod,
@@ -73,6 +77,8 @@ async function readFlyerText(url) {
   return { text: await ocrSempreValeImageBuffer(buffer), extractionMethod: "ocr" };
 }
 
+const SEMPRE_ORIGIN = "https://semprevale.com.br/";
+
 export async function extractSempreVale(customUrl = null) {
   let flyerUrl = customUrl?.trim() || null;
 
@@ -85,16 +91,18 @@ export async function extractSempreVale(customUrl = null) {
   }
 
   const cache = readCache();
+  let pageUrl = readFlyerPageUrl(CACHE_PATH, SEMPRE_OFFERS_PAGE);
   if (!flyerUrl) {
-    const pageRes = await fetchWithRetry(SEMPRE_OFFERS_PAGE, {
-      headers: {
-        Accept: "text/html",
-        "User-Agent": USER_AGENT,
-      },
+    const located = await locateOfferSource({
+      origin: SEMPRE_ORIGIN,
+      pageUrl,
+      discoverHtml: (html) => discoverSempreValeFlyerUrl(html),
+      discoverFile: (url) => url,
     });
-    if (!pageRes.ok) throw new FlyerHttpError("sempre", SEMPRE_OFFERS_PAGE, pageRes.status);
-    flyerUrl = discoverSempreValeFlyerUrl(await pageRes.text());
-    if (!flyerUrl) throw new Error("Could not discover Sempre Vale flyer link in official page.");
+    if (!located?.discovered) throw new FlyerHttpError("sempre", pageUrl, 404);
+    flyerUrl = String(located.discovered);
+    pageUrl = located.pageUrl;
+    writeFlyerRecord(CACHE_PATH, { flyerPageUrl: pageUrl });
   }
   flyerUrl = flyerUrl.replace(/\/$/, "");
 

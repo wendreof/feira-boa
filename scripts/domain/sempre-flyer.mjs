@@ -75,6 +75,14 @@ function offerCount(campaigns) {
 /**
  * Reuse the cached transcription when the front-page href is unchanged.
  * A new href must parse at least `minOffers` priced lines or this throws.
+ *
+ * @param {{
+ *   flyerUrl?: string,
+ *   cache?: { flyerUrl?: string, campaigns?: { offers?: unknown[] }[] },
+ *   text?: string,
+ *   minOffers?: number,
+ *   referenceYear?: number,
+ * }} [input]
  */
 export function selectSempreCampaigns({ flyerUrl, cache, text, minOffers = SEMPRE_MIN_OFFERS, referenceYear } = {}) {
   const current = String(flyerUrl ?? "").replace(/\/$/, "");

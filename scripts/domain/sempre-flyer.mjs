@@ -50,6 +50,20 @@ function validityFromText(text, referenceYear) {
 }
 
 /**
+ * The city card prints the validity next to the flyer. The image often does not.
+ *
+ * @param {string} html
+ * @param {string} [city]
+ */
+export function semprePageValidity(html, city = "São João da Boa Vista") {
+  if (!html || !city) return "";
+  const index = html.indexOf(city);
+  if (index < 0) return "";
+  const match = html.slice(index, index + 500).match(/\d{1,2}\s*(?:a|até|ate|-)\s*\d{1,2}\/\d{1,2}(?:\/\d{4})?/i);
+  return match ? match[0] : "";
+}
+
+/**
  * @param {string} text PDF or OCR text from the São João da Boa Vista flyer
  * @returns {{ from: string, to: string, label: string, offers: object[] }[]}
  */
@@ -68,6 +82,11 @@ export function parseSempreValeFlyerText(text, referenceYear = new Date().getFul
 
 export const SEMPRE_MIN_OFFERS = 8;
 
+/** @param {string} pageValidity @param {number} [referenceYear] */
+export function sempreUnreadableWindow(pageValidity, referenceYear = new Date().getFullYear()) {
+  return validityFromText(pageValidity, referenceYear);
+}
+
 function offerCount(campaigns) {
   return (campaigns ?? []).reduce((sum, campaign) => sum + (campaign.offers?.length ?? 0), 0);
 }
@@ -82,15 +101,24 @@ function offerCount(campaigns) {
  *   text?: string,
  *   minOffers?: number,
  *   referenceYear?: number,
+ *   pageValidity?: string,
  * }} [input]
  */
-export function selectSempreCampaigns({ flyerUrl, cache, text, minOffers = SEMPRE_MIN_OFFERS, referenceYear } = {}) {
+export function selectSempreCampaigns({
+  flyerUrl,
+  cache,
+  text,
+  minOffers = SEMPRE_MIN_OFFERS,
+  referenceYear,
+  pageValidity = "",
+} = {}) {
   const current = String(flyerUrl ?? "").replace(/\/$/, "");
   const cachedUrl = String(cache?.flyerUrl ?? "").replace(/\/$/, "");
   if (current && current === cachedUrl && offerCount(cache?.campaigns) > 0) {
     return { flyerUrl: current, campaigns: cache.campaigns, extractionMethod: "cache" };
   }
-  const campaigns = parseSempreValeFlyerText(text, referenceYear);
+  const datedText = pageValidity ? `${pageValidity}\n${text ?? ""}` : text;
+  const campaigns = parseSempreValeFlyerText(datedText, referenceYear);
   const count = offerCount(campaigns);
   if (count < minOffers) {
     throw new Error(`Sempre Vale flyer parse incomplete (${count} offers).`);

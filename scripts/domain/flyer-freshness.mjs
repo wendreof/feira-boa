@@ -26,7 +26,7 @@ function fetchedOn(fetchedAt, today) {
 export function flyerFreshnessProblems(storeId, snapshot, today) {
   const offers = Array.isArray(snapshot?.offers) ? snapshot.offers : [];
   const readToday = fetchedOn(snapshot?.fetchedAt, today);
-  if (readToday && snapshot?.status === "no_active_offers") return [];
+  if (readToday && (snapshot?.status === "no_active_offers" || snapshot?.status === "unreadable")) return [];
   const validTo = snapshot?.store?.to
     || offers.reduce((max, offer) => (offer.validTo && offer.validTo > max ? offer.validTo : max), "");
   if (readToday && validTo && validTo < today && offers.length > 0) return [];
@@ -37,4 +37,18 @@ export function flyerFreshnessProblems(storeId, snapshot, today) {
     return [`${storeId}: published flyer expired on ${validTo}`];
   }
   return [];
+}
+
+/**
+ * An empty file is a failed snapshot, except an empty catalog read today.
+ *
+ * @param {string} storeId
+ * @param {{ fetchedAt?: string, status?: string, offers?: unknown[] } | null} snapshot
+ * @param {string} today YYYY-MM-DD
+ */
+export function emptySnapshotProblems(storeId, snapshot, today) {
+  const offers = Array.isArray(snapshot?.offers) ? snapshot.offers : [];
+  if (offers.length > 0) return [];
+  if (flyerFreshnessProblems(storeId, snapshot, today).length === 0) return [];
+  return [`${storeId}: no offers in snapshot`];
 }

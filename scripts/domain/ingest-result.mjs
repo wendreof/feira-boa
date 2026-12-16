@@ -5,7 +5,7 @@
 export function snapshotDisposition({ offerCount, status, hasExisting, valid }) {
   if (offerCount > 0 && valid) return "update";
   if (offerCount > 0) return "invalid";
-  if (status === "no_active_offers") return "replace_empty";
+  if (status === "no_active_offers" || status === "unreadable") return "replace_empty";
   if (hasExisting) return "retain";
   return "save";
 }

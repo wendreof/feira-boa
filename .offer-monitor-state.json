@@ -9,7 +9,7 @@
     "status": 200,
     "content_type": "application/pdf",
     "final_url": "https://bigbom.com.br/wp-content/uploads/2026/12/Big-Ofertas.pdf",
-    "checked_at": "2026-12-16T03:56:21.590Z",
+    "checked_at": "2026-12-16T04:04:40.240Z",
     "last_success_at": "2026-12-16T03:32:38.243Z",
     "last_error": "TypeError",
     "needs_review": true
@@ -24,8 +24,8 @@
     "status": 200,
     "content_type": "text/html; charset=UTF-8",
     "final_url": "https://corso.com.br/jornalfrente.php",
-    "checked_at": "2026-12-16T03:56:57.101Z",
-    "last_success_at": "2026-12-16T03:56:57.101Z",
+    "checked_at": "2026-12-16T04:05:47.770Z",
+    "last_success_at": "2026-12-16T04:05:47.770Z",
     "last_error": null,
     "needs_review": true
   },
@@ -35,12 +35,12 @@
     "branch": "Rede Forte · SJBV e região",
     "store_id": "forte-mix",
     "store_key": "forte-mix-rede-forte-sjbv-e-regiao",
-    "sha256": "af53276f63fc0fb2509b7caf31b3f0689ff1aef2437e5e31bd3692677d22a10c",
+    "sha256": "301229e553525390cbad22ad80f240e2d1d3a5ffb255a5c3659653b125389eba",
     "status": 200,
     "content_type": "text/html; charset=UTF-8",
     "final_url": "https://smfortemix.com.br/",
-    "checked_at": "2026-12-16T03:56:57.741Z",
-    "last_success_at": "2026-12-16T03:56:57.741Z",
+    "checked_at": "2026-12-16T04:05:49.209Z",
+    "last_success_at": "2026-12-16T04:05:49.209Z",
     "last_error": null,
     "needs_review": true
   },
@@ -55,8 +55,8 @@
     "status": 200,
     "content_type": "application/json",
     "final_url": "https://www.superpaguemenos.com.br/ofertas?productclusterids=161&fuzzy=0&operator=and&facets=productclusterids%2Cfuzzy%2Coperator&sort=score_desc&page=0",
-    "checked_at": "2026-12-16T03:57:00.373Z",
-    "last_success_at": "2026-12-16T03:57:00.373Z",
+    "checked_at": "2026-12-16T04:05:54.294Z",
+    "last_success_at": "2026-12-16T04:05:54.294Z",
     "last_error": null,
     "needs_review": false
   },
@@ -70,7 +70,7 @@
     "status": 200,
     "content_type": "image/webp",
     "final_url": "https://semprevale.com.br/storage/01M917KGRAXJF6AWWR6X5J4X77",
-    "checked_at": "2026-12-16T03:57:00.834Z",
+    "checked_at": "2026-12-16T04:05:55.117Z",
     "last_success_at": "2026-12-16T03:32:44.140Z",
     "last_error": "TypeError",
     "needs_review": false
@@ -86,8 +86,8 @@
     "status": 200,
     "content_type": "application/json",
     "final_url": "https://www.spanionline.com.br/ofertas",
-    "checked_at": "2026-12-16T03:57:35.855Z",
-    "last_success_at": "2026-12-16T03:57:35.855Z",
+    "checked_at": "2026-12-16T04:07:02.602Z",
+    "last_success_at": "2026-12-16T04:07:02.602Z",
     "last_error": null,
     "needs_review": true
   },
@@ -101,10 +101,9 @@
     "status": 200,
     "content_type": "text/html; charset=UTF-8",
     "final_url": "https://spassosabores.com.br/ofertas-sao-joao/",
-    "checked_at": "2026-12-16T03:57:38.441Z",
-    "last_success_at": "2026-12-16T03:57:38.441Z",
+    "checked_at": "2026-12-16T04:07:05.349Z",
+    "last_success_at": "2026-12-16T04:07:05.349Z",
     "last_error": null,
-    "needs_review": false,
-    "review_note": "Liberada pela verificação automática de plausibilidade."
+    "needs_review": false
   }
 }

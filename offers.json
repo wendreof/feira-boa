@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T03:56:21.282Z",
+  "updatedAt": "2026-12-16T04:04:39.847Z",
   "stores": [
     {
       "name": "Sempre Vale",
@@ -2903,6 +2903,30 @@
       "sourceUrl": "https://www.superpaguemenos.com.br/ofertas?productclusterids=161&fuzzy=0&operator=and&facets=productclusterids%2Cfuzzy%2Coperator&sort=score_desc&page=0"
     },
     {
+      "id": "paguemenos-spray-desinfetante-vim-espuma-poderosa-vim-450ml-2026-12-14",
+      "store": "Pague Menos",
+      "storeLogo": "logos/paguemenos.png",
+      "branch": "Loja 33 · Jardim Santo André",
+      "name": "Spray Desinfetante Vim Espuma Poderosa",
+      "detail": "450ml",
+      "category": "Casa e limpeza",
+      "department": "Casa e limpeza",
+      "productType": "Lavanderia e limpeza",
+      "productTypes": [
+        "Lavanderia e limpeza"
+      ],
+      "storeCategory": "Limpeza/Casa/Desinfetante",
+      "price": 19.99,
+      "previousPrice": null,
+      "icon": "🧺",
+      "tone": "#edf4e9",
+      "note": "Preço online oficial; pode variar na loja física",
+      "validFrom": "2026-12-14",
+      "validTo": "2026-12-20",
+      "source": "Ofertas online oficiais · Loja 33",
+      "sourceUrl": "https://www.superpaguemenos.com.br/ofertas?productclusterids=161&fuzzy=0&operator=and&facets=productclusterids%2Cfuzzy%2Coperator&sort=score_desc&page=0"
+    },
+    {
       "id": "paguemenos-maionese-hellmann-s-limao-hellmann-s-500g-2026-12-14",
       "store": "Pague Menos",
       "storeLogo": "logos/paguemenos.png",
@@ -3087,54 +3111,6 @@
       "price": 8.99,
       "previousPrice": null,
       "icon": "🥣",
-      "tone": "#edf4e9",
-      "note": "Preço online oficial; pode variar na loja física",
-      "validFrom": "2026-12-14",
-      "validTo": "2026-12-20",
-      "source": "Ofertas online oficiais · Loja 33",
-      "sourceUrl": "https://www.superpaguemenos.com.br/ofertas?productclusterids=161&fuzzy=0&operator=and&facets=productclusterids%2Cfuzzy%2Coperator&sort=score_desc&page=0"
-    },
-    {
-      "id": "paguemenos-hidratante-labial-nivea-cupcake-de-baunilha-disney-princesa-nivea-4-8g-2026-12-14",
-      "store": "Pague Menos",
-      "storeLogo": "logos/paguemenos.png",
-      "branch": "Loja 33 · Jardim Santo André",
-      "name": "Hidratante Labial Nivea Cupcake de Baunilha Disney Princesa",
-      "detail": "4,8g",
-      "category": "Higiene e cuidados",
-      "department": "Higiene e cuidados",
-      "productType": "Higiene pessoal",
-      "productTypes": [
-        "Higiene pessoal"
-      ],
-      "storeCategory": "Perfumaria/Facial/Protetor Labial",
-      "price": 27.99,
-      "previousPrice": null,
-      "icon": "🧴",
-      "tone": "#edf4e9",
-      "note": "Preço online oficial; pode variar na loja física",
-      "validFrom": "2026-12-14",
-      "validTo": "2026-12-20",
-      "source": "Ofertas online oficiais · Loja 33",
-      "sourceUrl": "https://www.superpaguemenos.com.br/ofertas?productclusterids=161&fuzzy=0&operator=and&facets=productclusterids%2Cfuzzy%2Coperator&sort=score_desc&page=0"
-    },
-    {
-      "id": "paguemenos-spray-desinfetante-vim-espuma-poderosa-vim-450ml-2026-12-14",
-      "store": "Pague Menos",
-      "storeLogo": "logos/paguemenos.png",
-      "branch": "Loja 33 · Jardim Santo André",
-      "name": "Spray Desinfetante Vim Espuma Poderosa",
-      "detail": "450ml",
-      "category": "Casa e limpeza",
-      "department": "Casa e limpeza",
-      "productType": "Lavanderia e limpeza",
-      "productTypes": [
-        "Lavanderia e limpeza"
-      ],
-      "storeCategory": "Limpeza/Casa/Desinfetante",
-      "price": 19.99,
-      "previousPrice": null,
-      "icon": "🧺",
       "tone": "#edf4e9",
       "note": "Preço online oficial; pode variar na loja física",
       "validFrom": "2026-12-14",

@@ -1,7 +1,12 @@
 import { createRequire } from "node:module";
 import { readFileSync, writeFileSync } from "node:fs";
 import { classifyProduct } from "../domain/taxonomy.mjs";
-import { SEMPRE_MIN_OFFERS, selectSempreCampaigns } from "../domain/sempre-flyer.mjs";
+import {
+  SEMPRE_MIN_OFFERS,
+  selectSempreCampaigns,
+  semprePageValidity,
+  sempreUnreadableWindow,
+} from "../domain/sempre-flyer.mjs";
 import { fetchWithRetry } from "./http.mjs";
 import { validateOffer } from "../domain/validation.mjs";
 import { createOffer } from "./offer-factory.mjs";
@@ -92,6 +97,7 @@ export async function extractSempreVale(customUrl = null) {
 
   const cache = readCache();
   let pageUrl = readFlyerPageUrl(CACHE_PATH, SEMPRE_OFFERS_PAGE);
+  let pageHtml = "";
   if (!flyerUrl) {
     const located = await locateOfferSource({
       origin: SEMPRE_ORIGIN,
@@ -102,8 +108,10 @@ export async function extractSempreVale(customUrl = null) {
     if (!located?.discovered) throw new FlyerHttpError("sempre", pageUrl, 404);
     flyerUrl = String(located.discovered);
     pageUrl = located.pageUrl;
+    pageHtml = located.html ?? "";
     writeFlyerRecord(CACHE_PATH, { flyerPageUrl: pageUrl });
   }
+  const pageValidity = semprePageValidity(pageHtml);
   flyerUrl = flyerUrl.replace(/\/$/, "");
 
   const cachedUrl = String(cache.flyerUrl ?? "").replace(/\/$/, "");
@@ -112,12 +120,33 @@ export async function extractSempreVale(customUrl = null) {
     selected = selectSempreCampaigns({ flyerUrl, cache, text: "" });
   } else {
     const { text, extractionMethod } = await readFlyerText(flyerUrl);
-    selected = selectSempreCampaigns({
-      flyerUrl,
-      cache,
-      text,
-      minOffers: SEMPRE_MIN_OFFERS,
-    });
+    try {
+      selected = selectSempreCampaigns({
+        flyerUrl,
+        cache,
+        text,
+        minOffers: SEMPRE_MIN_OFFERS,
+        pageValidity,
+      });
+    } catch (error) {
+      const window = sempreUnreadableWindow(pageValidity);
+      const incomplete = error instanceof Error && /parse incomplete/.test(error.message);
+      if (!window || !incomplete) throw error;
+      console.warn(`[Sempre Vale] Flyer image was not readable. Publishing no prices for ${window.from} to ${window.to}.`);
+      return {
+        storeId: "sempre",
+        store: {
+          ...SEMPREVALE_STORE,
+          sourceUrl: flyerUrl,
+          from: window.from,
+          to: window.to,
+        },
+        fetchedAt: new Date().toISOString(),
+        sourceUrl: flyerUrl,
+        offers: [],
+        status: "unreadable",
+      };
+    }
     writeCache({ flyerUrl, campaigns: selected.campaigns, extractionMethod });
   }
 

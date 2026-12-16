@@ -49,12 +49,12 @@ export async function resolveOfferSource({
    */
   function foundFromHtml(url, html, step) {
     const discovered = discoverHtml?.(html, url) ?? null;
-    if (discovered) return { pageUrl: url, discovered, step };
+    if (discovered) return { pageUrl: url, discovered, step, html };
     const file = pickKnownPageFile(htmlLinks(html, url));
     if (!file) return null;
     const viaFile = discoverFile?.(file) ?? null;
     if (!viaFile) return null;
-    return { pageUrl: url, discovered: viaFile, step };
+    return { pageUrl: url, discovered: viaFile, step, html };
   }
 
   const known = await fetchCached(pageUrl);
@@ -68,7 +68,7 @@ export async function resolveOfferSource({
     const next = pickHomepageOfferLink(htmlLinks(home.html, origin), origin);
     if (next && isFlyerFileUrl(next)) {
       const discovered = discoverFile?.(next) ?? null;
-      if (discovered) return { pageUrl: origin, discovered, step: "homepage" };
+      if (discovered) return { pageUrl: origin, discovered, step: "homepage", html: home.html };
     } else if (next && next !== known.url) {
       const followed = await fetchCached(next);
       if (followed.ok) {
@@ -82,7 +82,7 @@ export async function resolveOfferSource({
   const nav = await navigate(origin);
   if (nav?.fileUrl) {
     const discovered = discoverFile?.(nav.fileUrl) ?? null;
-    if (discovered) return { pageUrl: nav.pageUrl || origin, discovered, step: "browser" };
+    if (discovered) return { pageUrl: nav.pageUrl || origin, discovered, step: "browser", html: nav.html ?? "" };
   }
   if (nav?.html) {
     const hit = foundFromHtml(nav.pageUrl || origin, nav.html, "browser");

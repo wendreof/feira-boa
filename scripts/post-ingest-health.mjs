@@ -6,7 +6,7 @@ import { USER_AGENT } from "./adapters/gemini-flyer.mjs";
 import { discoverCorsoFlyerFromHtml } from "./domain/corso-flyer.mjs";
 import { discoverSpassoFlyersFromHtml } from "./domain/spasso-flyer.mjs";
 import { flyerCacheHashProblems } from "./domain/flyer-cache-health.mjs";
-import { flyerFreshnessProblems, todayInSaoPaulo } from "./domain/flyer-freshness.mjs";
+import { emptySnapshotProblems, flyerFreshnessProblems, todayInSaoPaulo } from "./domain/flyer-freshness.mjs";
 import {
   freshnessStoreIds,
   normalizeIngestStoreFilter,
@@ -80,8 +80,10 @@ if (storeFilter) {
 
 for (const id of snapshotIds) {
   const snap = await loadSnapshot(id);
-  if (!snap?.offers?.length) problems.push(`${id}: no offers in snapshot`);
-  else if (ageMs(snap.fetchedAt) > MAX_AGE_MS) problems.push(`${id}: snapshot older than 30h (${snap.fetchedAt})`);
+  problems.push(...emptySnapshotProblems(id, snap, today));
+  if (snap?.offers?.length && ageMs(snap.fetchedAt) > MAX_AGE_MS) {
+    problems.push(`${id}: snapshot older than 30h (${snap.fetchedAt})`);
+  }
 }
 
 for (const id of freshnessIds) {

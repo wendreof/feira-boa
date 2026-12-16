@@ -164,7 +164,7 @@ export async function probeSpaniCatalog(fetchImpl = fetch) {
   const sessaoId = await openClientSession(token, fetchImpl);
   const payload = await fetchOfferPage(1, token, sessaoId, fetchImpl);
   const total = payload.paginator?.total_items;
-  if (!Number.isFinite(total) || total <= 0) throw new Error("Spani catalog probe reported no products.");
+  if (!Number.isFinite(total) || total < 0) throw new Error("Spani catalog probe reported no products.");
   return { catalog_total: total };
 }
 

@@ -10,7 +10,7 @@ import { extractCorso } from "./adapters/corso.mjs";
 import { extractForteMix } from "./adapters/fortemix.mjs";
 import { snapshotCampaignChanged } from "./domain/snapshot-campaign.mjs";
 import { validateSnapshot } from "./domain/validation.mjs";
-import { ingestHasDeadFlyer } from "./domain/ingest-result.mjs";
+import { ingestHasDeadFlyer, snapshotDisposition } from "./domain/ingest-result.mjs";
 import { flyerHttpStatus } from "./adapters/flyer-http.mjs";
 
 const STATE_DIR = new URL("../state/", import.meta.url);
@@ -76,23 +76,31 @@ async function ingestAll() {
       console.log(`[${name}] Extracting live offers...`);
       const snapshot = await runner(argPath || null);
 
-      if (snapshot.offers.length > 0 && validateSnapshot(snapshot)) {
-        if (existing?.offers?.length > 0 && snapshotCampaignChanged(existing, snapshot)) {
+      const disposition = snapshotDisposition({
+        offerCount: snapshot.offers.length,
+        status: snapshot.status,
+        hasExisting: Boolean(existing?.offers?.length),
+        valid: validateSnapshot(snapshot),
+      });
+      if (disposition === "update" || disposition === "replace_empty" || disposition === "save") {
+        if (disposition === "update" && existing?.offers?.length > 0 && snapshotCampaignChanged(existing, snapshot)) {
           await savePreviousSnapshot(id, existing);
         }
         await saveSnapshot(id, snapshot);
-        console.log(`[${name}] OK: Extracted ${snapshot.offers.length} offers (valid ${snapshot.store.from} to ${snapshot.store.to}).`);
-        results.push({ id, name, status: "updated", count: snapshot.offers.length });
+        const label = disposition === "update" ? "OK" : "Empty";
+        console.log(`[${name}] ${label}: Extracted ${snapshot.offers.length} offers (valid ${snapshot.store.from} to ${snapshot.store.to}).`);
+        results.push({
+          id,
+          name,
+          status: disposition === "update" ? "updated" : snapshot.status,
+          count: snapshot.offers.length,
+        });
       } else if (snapshot.offers.length > 0) {
         console.warn(`[${name}] Snapshot produced offers but failed validation; retaining previous snapshot.`);
         results.push({ id, name, status: "retained_validation_failure", count: existing?.offers?.length ?? 0 });
-      } else if (existing && existing.offers?.length > 0) {
+      } else {
         console.log(`[${name}] No new text offers extracted; retaining existing snapshot with ${existing.offers.length} items.`);
         results.push({ id, name, status: "retained", count: existing.offers.length });
-      } else {
-        await saveSnapshot(id, snapshot);
-        console.log(`[${name}] Snapshot saved with status: ${snapshot.status}.`);
-        results.push({ id, name, status: snapshot.status, count: 0 });
       }
     } catch (error) {
       const httpStatus = flyerHttpStatus(error);

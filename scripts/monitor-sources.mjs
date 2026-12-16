@@ -4,6 +4,7 @@ import { readFile, readdir, rename, writeFile } from "node:fs/promises";
 import { pathToFileURL } from "node:url";
 import { getWeekValidity, probePagueMenosCatalog } from "./adapters/paguemenos.mjs";
 import { probeSpaniCatalog } from "./adapters/spani.mjs";
+import { fetchWithRetry } from "./adapters/http.mjs";
 
 const ROOT = new URL("../", import.meta.url);
 export const FEED = new URL("offers.json", ROOT);
@@ -87,33 +88,21 @@ export function previousFor(url, source, oldState) {
   return null;
 }
 
-const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
-
 async function fetchSource(url, fetchImpl = fetch) {
-  let lastError;
-  for (let attempt = 0; attempt <= RETRY_DELAYS.length; attempt += 1) {
-    try {
-      const response = await fetchImpl(url, {
-        headers: { "User-Agent": USER_AGENT },
-        signal: AbortSignal.timeout(TIMEOUT_MS),
-      });
-      if (!response.ok) throw new Error(`HTTP ${response.status}`);
-      const length = Number(response.headers.get("content-length"));
-      if (Number.isFinite(length) && length > MAX_BYTES) throw new Error("Source response exceeded the size limit.");
-      const body = Buffer.from(await response.arrayBuffer());
-      if (body.length > MAX_BYTES) throw new Error("Source response exceeded the size limit.");
-      return {
-        body,
-        status: response.status,
-        content_type: response.headers.get("content-type") ?? "",
-        final_url: response.url || url,
-      };
-    } catch (error) {
-      lastError = error;
-      if (attempt < RETRY_DELAYS.length) await sleep(RETRY_DELAYS[attempt]);
-    }
-  }
-  throw lastError ?? new Error("Source fetch failed.");
+  const response = await fetchWithRetry(url, {
+    headers: { "User-Agent": USER_AGENT },
+  }, { timeoutMs: TIMEOUT_MS, fetchImpl, attempts: RETRY_DELAYS.length + 1, delayMs: 1_000 });
+  if (!response.ok) throw new Error(`HTTP ${response.status}`);
+  const length = Number(response.headers.get("content-length"));
+  if (Number.isFinite(length) && length > MAX_BYTES) throw new Error("Source response exceeded the size limit.");
+  const body = Buffer.from(await response.arrayBuffer());
+  if (body.length > MAX_BYTES) throw new Error("Source response exceeded the size limit.");
+  return {
+    body,
+    status: response.status,
+    content_type: response.headers.get("content-type") ?? "",
+    final_url: response.url || url,
+  };
 }
 
 /**

@@ -28,5 +28,6 @@ test("scoped vision cache checks follow dispatched store", () => {
 test("freshness checks stay on the ingested store", () => {
   assert.deepEqual(freshnessStoreIds("bigbom"), ["bigbom"]);
   assert.equal(freshnessStoreIds(null).includes("sempre"), true);
+  assert.equal(freshnessStoreIds(null).includes("fortemix"), false);
   assert.deepEqual(freshnessStoreIds("not-a-store"), []);
 });

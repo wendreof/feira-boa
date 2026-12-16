@@ -1,6 +1,6 @@
 const AUTO_STORE_IDS = ["paguemenos", "bigbom", "spani"];
 const VISION_STORE_IDS = ["spasso", "corso"];
-const FRESHNESS_STORE_IDS = ["sempre", "bigbom", "corso", "paguemenos", "spasso", "spani", "fortemix"];
+const FRESHNESS_STORE_IDS = ["sempre", "bigbom", "corso", "paguemenos", "spasso", "spani"];
 
 const STORE_ALIASES = new Map([
   ["spasso sabores", "spasso"],

@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import { assignIcon } from "../scripts/domain/icons.mjs";
 import { classifyProduct } from "../scripts/domain/taxonomy.mjs";
-import { fetchWithRetry } from "../scripts/adapters/http.mjs";
+import { fetchWithRetry, responsePartsFromCurlHeaders } from "../scripts/adapters/http.mjs";
 import { normalizeOfferNote } from "../scripts/domain/offer-note.mjs";
 import { normalizeOfferPresentation } from "../scripts/domain/presentation.mjs";
 import { parseDateRange, parsePrice } from "../scripts/domain/parsing.mjs";
@@ -54,6 +54,28 @@ test("fetchWithRetry retries transient failures but not permanent ones", async (
   } finally {
     globalThis.fetch = originalFetch;
   }
+});
+
+test("fetchWithRetry uses curl when node fetch cannot connect", async () => {
+  let calls = 0;
+  const response = await fetchWithRetry("https://example.com/flyer", {}, {
+    attempts: 2,
+    delayMs: 1,
+    fetchImpl: async () => {
+      calls += 1;
+      throw new TypeError("fetch failed");
+    },
+    transportFallback: async () => new Response("pdf", { status: 200, headers: { "content-type": "application/pdf" } }),
+  });
+  assert.equal(calls, 2);
+  assert.equal(response.status, 200);
+  assert.equal(await response.text(), "pdf");
+});
+
+test("curl header dump keeps the status after redirects", () => {
+  const parts = responsePartsFromCurlHeaders("HTTP/1.1 302 Found\r\nLocation: /next\r\n\r\nHTTP/2 200\r\ncontent-type: image/webp\r\n\r\n");
+  assert.equal(parts.status, 200);
+  assert.equal(parts.headers.get("content-type"), "image/webp");
 });
 
 test("parsePrice converts Brazilian real strings to numbers", () => {

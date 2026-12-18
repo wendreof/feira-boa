@@ -9,7 +9,7 @@
     "from": "2026-12-14",
     "to": "2026-12-20"
   },
-  "fetchedAt": "2026-12-17T20:55:03.316Z",
+  "fetchedAt": "2026-12-18T00:01:26.780Z",
   "sourceUrl": "https://www.spanionline.com.br/ofertas",
   "offers": [
     {
@@ -41725,30 +41725,6 @@
       "price": 14.09,
       "previousPrice": 15.59,
       "icon": "🥬",
-      "tone": "#edf4e9",
-      "note": "Mais por menos · mín. 3 un. · Preço online oficial; pode variar na loja física",
-      "validFrom": "2026-12-14",
-      "validTo": "2026-12-20",
-      "source": "Ofertas online oficiais · retirada na loja",
-      "sourceUrl": "https://www.spanionline.com.br/ofertas"
-    },
-    {
-      "id": "spani-11120-2026-12-14",
-      "store": "Spani Atacadista",
-      "storeLogo": "logos/spani.png",
-      "branch": "São João da Boa Vista · Jardim das Flores",
-      "name": "Limpador Desengordurante Veja 400ml Embalagem Econômica Com 2 Un",
-      "detail": "UN",
-      "category": "Casa e limpeza",
-      "department": "Casa e limpeza",
-      "productType": "Lavanderia e limpeza",
-      "productTypes": [
-        "Lavanderia e limpeza"
-      ],
-      "storeCategory": "132",
-      "price": 17.9,
-      "previousPrice": 19.9,
-      "icon": "🧺",
       "tone": "#edf4e9",
       "note": "Mais por menos · mín. 3 un. · Preço online oficial; pode variar na loja física",
       "validFrom": "2026-12-14",

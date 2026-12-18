@@ -9,7 +9,7 @@
     "from": "2026-12-14",
     "to": "2026-12-20"
   },
-  "fetchedAt": "2026-12-18T15:31:06.488Z",
+  "fetchedAt": "2026-12-18T20:55:10.425Z",
   "sourceUrl": "https://www.spanionline.com.br/ofertas",
   "offers": [
     {
@@ -14462,6 +14462,30 @@
       "sourceUrl": "https://www.spanionline.com.br/ofertas"
     },
     {
+      "id": "spani-3004-2026-12-14",
+      "store": "Spani Atacadista",
+      "storeLogo": "logos/spani.png",
+      "branch": "São João da Boa Vista · Jardim das Flores",
+      "name": "Odorizante Gel Proauto Breeze 60g Talco",
+      "detail": "UN",
+      "category": "Mercearia",
+      "department": "Mercearia",
+      "productType": "Mercearia",
+      "productTypes": [
+        "Mercearia"
+      ],
+      "storeCategory": "137",
+      "price": 8.99,
+      "previousPrice": 9.99,
+      "icon": "🧺",
+      "tone": "#edf4e9",
+      "note": "Mais por menos · mín. 3 un. · Preço online oficial; pode variar na loja física",
+      "validFrom": "2026-12-14",
+      "validTo": "2026-12-20",
+      "source": "Ofertas online oficiais · retirada na loja",
+      "sourceUrl": "https://www.spanionline.com.br/ofertas"
+    },
+    {
       "id": "spani-3005-2026-12-14",
       "store": "Spani Atacadista",
       "storeLogo": "logos/spani.png",
@@ -18801,6 +18825,30 @@
       "icon": "🥤",
       "tone": "#edf4e9",
       "note": "Mais por menos · mín. 6 un. · Preço online oficial; pode variar na loja física",
+      "validFrom": "2026-12-14",
+      "validTo": "2026-12-20",
+      "source": "Ofertas online oficiais · retirada na loja",
+      "sourceUrl": "https://www.spanionline.com.br/ofertas"
+    },
+    {
+      "id": "spani-3883-2026-12-14",
+      "store": "Spani Atacadista",
+      "storeLogo": "logos/spani.png",
+      "branch": "São João da Boa Vista · Jardim das Flores",
+      "name": "Suco Misto Guaraviton 500ml Açaí",
+      "detail": "UN",
+      "category": "Bebidas",
+      "department": "Bebidas",
+      "productType": "Sucos e bebidas",
+      "productTypes": [
+        "Sucos e bebidas"
+      ],
+      "storeCategory": "35",
+      "price": 2.19,
+      "previousPrice": 2.69,
+      "icon": "🧃",
+      "tone": "#edf4e9",
+      "note": "Oferta · Preço online oficial; pode variar na loja física",
       "validFrom": "2026-12-14",
       "validTo": "2026-12-20",
       "source": "Ofertas online oficiais · retirada na loja",
@@ -36308,6 +36356,30 @@
       "sourceUrl": "https://www.spanionline.com.br/ofertas"
     },
     {
+      "id": "spani-9120-2026-12-14",
+      "store": "Spani Atacadista",
+      "storeLogo": "logos/spani.png",
+      "branch": "São João da Boa Vista · Jardim das Flores",
+      "name": "Gel Adesivo Sanitário Com Aplicador Marine Pato 38g Refil Oferta Especial",
+      "detail": "UN",
+      "category": "Mercearia",
+      "department": "Mercearia",
+      "productType": "Mercearia",
+      "productTypes": [
+        "Mercearia"
+      ],
+      "storeCategory": "240",
+      "price": 17.9,
+      "previousPrice": 19.77,
+      "icon": "🧺",
+      "tone": "#edf4e9",
+      "note": "Mais por menos · mín. 3 un. · Preço online oficial; pode variar na loja física",
+      "validFrom": "2026-12-14",
+      "validTo": "2026-12-20",
+      "source": "Ofertas online oficiais · retirada na loja",
+      "sourceUrl": "https://www.spanionline.com.br/ofertas"
+    },
+    {
       "id": "spani-9122-2026-12-14",
       "store": "Spani Atacadista",
       "storeLogo": "logos/spani.png",
@@ -44637,11 +44709,11 @@
       "sourceUrl": "https://www.spanionline.com.br/ofertas"
     },
     {
-      "id": "spani-12016-2026-12-14",
+      "id": "spani-12018-2026-12-14",
       "store": "Spani Atacadista",
       "storeLogo": "logos/spani.png",
       "branch": "São João da Boa Vista · Jardim das Flores",
-      "name": "Margarina Delicata 50% 1kg Com Sal",
+      "name": "Margarina Delicata 50% 500g Com Sal",
       "detail": "UN",
       "category": "Frios e laticínios",
       "department": "Frios e laticínios",
@@ -44650,8 +44722,8 @@
         "Manteiga"
       ],
       "storeCategory": "247",
-      "price": 12.59,
-      "previousPrice": 13.69,
+      "price": 6.39,
+      "previousPrice": 6.99,
       "icon": "🧂",
       "tone": "#edf4e9",
       "note": "Mais por menos · mín. 3 un. · Preço online oficial; pode variar na loja física",
@@ -49197,30 +49269,6 @@
       "sourceUrl": "https://www.spanionline.com.br/ofertas"
     },
     {
-      "id": "spani-12977-2026-12-14",
-      "store": "Spani Atacadista",
-      "storeLogo": "logos/spani.png",
-      "branch": "São João da Boa Vista · Jardim das Flores",
-      "name": "Salgadinho De Milho Elma Chips Fandangos 160g Queijo",
-      "detail": "UN",
-      "category": "Mercearia",
-      "department": "Mercearia",
-      "productType": "Doces e snacks",
-      "productTypes": [
-        "Doces e snacks"
-      ],
-      "storeCategory": "54",
-      "price": 12.9,
-      "previousPrice": 13.9,
-      "icon": "🥨",
-      "tone": "#edf4e9",
-      "note": "Mais por menos · mín. 6 un. · Preço online oficial; pode variar na loja física",
-      "validFrom": "2026-12-14",
-      "validTo": "2026-12-20",
-      "source": "Ofertas online oficiais · retirada na loja",
-      "sourceUrl": "https://www.spanionline.com.br/ofertas"
-    },
-    {
       "id": "spani-12979-2026-12-14",
       "store": "Spani Atacadista",
       "storeLogo": "logos/spani.png",
@@ -50173,6 +50221,54 @@
       "price": 3.89,
       "previousPrice": 4.29,
       "icon": "🧅",
+      "tone": "#edf4e9",
+      "note": "Mais por menos · mín. 6 un. · Preço online oficial; pode variar na loja física",
+      "validFrom": "2026-12-14",
+      "validTo": "2026-12-20",
+      "source": "Ofertas online oficiais · retirada na loja",
+      "sourceUrl": "https://www.spanionline.com.br/ofertas"
+    },
+    {
+      "id": "spani-13118-2026-12-14",
+      "store": "Spani Atacadista",
+      "storeLogo": "logos/spani.png",
+      "branch": "São João da Boa Vista · Jardim das Flores",
+      "name": "Fubá Mimoso Kisabor 1kg",
+      "detail": "UN",
+      "category": "Mercearia",
+      "department": "Mercearia",
+      "productType": "Mercearia",
+      "productTypes": [
+        "Mercearia"
+      ],
+      "storeCategory": "87",
+      "price": 4.99,
+      "previousPrice": 5.49,
+      "icon": "🏷️",
+      "tone": "#edf4e9",
+      "note": "Mais por menos · mín. 6 un. · Preço online oficial; pode variar na loja física",
+      "validFrom": "2026-12-14",
+      "validTo": "2026-12-20",
+      "source": "Ofertas online oficiais · retirada na loja",
+      "sourceUrl": "https://www.spanionline.com.br/ofertas"
+    },
+    {
+      "id": "spani-13119-2026-12-14",
+      "store": "Spani Atacadista",
+      "storeLogo": "logos/spani.png",
+      "branch": "São João da Boa Vista · Jardim das Flores",
+      "name": "Farinha De Milho Flocão Kisabor 500g",
+      "detail": "UN",
+      "category": "Mercearia",
+      "department": "Mercearia",
+      "productType": "Mercearia",
+      "productTypes": [
+        "Mercearia"
+      ],
+      "storeCategory": "88",
+      "price": 2.29,
+      "previousPrice": 2.59,
+      "icon": "🌾",
       "tone": "#edf4e9",
       "note": "Mais por menos · mín. 6 un. · Preço online oficial; pode variar na loja física",
       "validFrom": "2026-12-14",

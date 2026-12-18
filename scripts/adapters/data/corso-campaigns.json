@@ -1,19 +1,19 @@
 {
-  "flyerHash": "1796927824",
-  "updatedAt": "2026-12-16T03:30:05.464Z",
+  "flyerHash": "1797593622",
+  "updatedAt": "2026-12-18T20:52:45.932Z",
   "extractionMethod": "gemini",
   "campaigns": [
     {
-      "from": "2026-12-11",
-      "to": "2026-12-12",
+      "from": "2026-12-18",
+      "to": "2026-12-19",
       "offers": [
         {
           "name": "Alface",
           "brand": "",
           "detail": "Unidade",
           "cat": "Hortifruti",
-          "price": 3.98,
-          "oldPrice": 4.98
+          "price": 4.48,
+          "oldPrice": 5.48
         },
         {
           "name": "Brócolis Japonês",
@@ -52,40 +52,40 @@
           "brand": "",
           "detail": "Kg",
           "cat": "Hortifruti",
-          "price": 4.98,
-          "oldPrice": 5.98
+          "price": 5.18,
+          "oldPrice": 6.28
         },
         {
           "name": "Batata Lavada",
           "brand": "",
           "detail": "Kg",
           "cat": "Hortifruti",
-          "price": 5.98,
-          "oldPrice": 7.28
+          "price": 6.18,
+          "oldPrice": 7.48
         },
         {
           "name": "Beterraba",
           "brand": "",
           "detail": "Kg",
           "cat": "Hortifruti",
-          "price": 4.18,
-          "oldPrice": 4.98
+          "price": 3.78,
+          "oldPrice": 4.58
         },
         {
           "name": "Cebola",
           "brand": "",
           "detail": "Kg",
           "cat": "Hortifruti",
-          "price": 7.98,
-          "oldPrice": 9.88
+          "price": 7.78,
+          "oldPrice": 9.38
         },
         {
           "name": "Cenoura",
           "brand": "",
           "detail": "Kg",
           "cat": "Hortifruti",
-          "price": 3.58,
-          "oldPrice": 4.28
+          "price": 3.88,
+          "oldPrice": 4.68
         },
         {
           "name": "Chuchu",
@@ -116,8 +116,8 @@
           "brand": "",
           "detail": "Kg",
           "cat": "Hortifruti",
-          "price": 4.48,
-          "oldPrice": 5.38
+          "price": 4.98,
+          "oldPrice": 5.98
         },
         {
           "name": "Abacaxi",
@@ -132,8 +132,8 @@
           "brand": "",
           "detail": "Kg",
           "cat": "Hortifruti",
-          "price": 3.98,
-          "oldPrice": 5.28
+          "price": 3.68,
+          "oldPrice": 4.88
         },
         {
           "name": "Banana Prata",
@@ -156,16 +156,16 @@
           "brand": "",
           "detail": "Kg",
           "cat": "Hortifruti",
-          "price": 4.78,
-          "oldPrice": 5.98
+          "price": 4.28,
+          "oldPrice": 5.48
         },
         {
           "name": "Maçã Gala",
           "brand": "",
           "detail": "Kg",
           "cat": "Hortifruti",
-          "price": 8.78,
-          "oldPrice": 10.68
+          "price": 8.98,
+          "oldPrice": 10.98
         },
         {
           "name": "Mamão Formosa",
@@ -188,7 +188,7 @@
           "brand": "",
           "detail": "Kg",
           "cat": "Hortifruti",
-          "price": 5.58,
+          "price": 5.78,
           "oldPrice": 6.98
         },
         {
@@ -196,8 +196,8 @@
           "brand": "",
           "detail": "Kg",
           "cat": "Hortifruti",
-          "price": 2.98,
-          "oldPrice": 3.78
+          "price": 3.18,
+          "oldPrice": 3.98
         },
         {
           "name": "Uva Bandeja",
@@ -217,14 +217,14 @@
         },
         {
           "name": "Cobertura Cremosa Sul Minas Sabor Requeijão",
-          "brand": "Sul Minas",
+          "brand": "Sul Minas Sabor",
           "detail": "200g",
           "cat": "Laticínios",
           "price": 5.18,
           "oldPrice": null
         },
         {
-          "name": "Suan Suíno Frinni Congelado",
+          "name": "Suan Suíno",
           "brand": "Frinni",
           "detail": "Kg",
           "cat": "Carnes",
@@ -243,7 +243,7 @@
           "name": "Carne Moída Brasa Congelada",
           "brand": "Brasa",
           "detail": "500g",
-          "cat": "Carnes",
+          "cat": "Congelados",
           "price": 17.98,
           "oldPrice": null
         },
@@ -251,7 +251,7 @@
           "name": "Lagarto Bovino Fatiado Congelado",
           "brand": "",
           "detail": "Kg",
-          "cat": "Carnes",
+          "cat": "Congelados",
           "price": 45.9,
           "oldPrice": null
         },
@@ -275,7 +275,7 @@
           "name": "Coxa e Sobrecoxa de Frango Nutribem Congelada",
           "brand": "Nutribem",
           "detail": "Kg",
-          "cat": "Carnes",
+          "cat": "Congelados",
           "price": 9.48,
           "oldPrice": null
         },
@@ -283,7 +283,7 @@
           "name": "Frango Nutribem Congelado",
           "brand": "Nutribem",
           "detail": "Kg",
-          "cat": "Carnes",
+          "cat": "Congelados",
           "price": 9.38,
           "oldPrice": null
         },
@@ -291,15 +291,23 @@
           "name": "Frango a Passarinho Nutribem Temperado Congelado",
           "brand": "Nutribem",
           "detail": "1Kg",
-          "cat": "Carnes",
+          "cat": "Congelados",
           "price": 10.98,
+          "oldPrice": null
+        },
+        {
+          "name": "Carne Moída de Frango Nutribem Congelada",
+          "brand": "Nutribem",
+          "detail": "500g",
+          "cat": "Congelados",
+          "price": 8.48,
           "oldPrice": null
         },
         {
           "name": "Peito de Frango Nutribem com Osso Congelado",
           "brand": "Nutribem",
           "detail": "Kg",
-          "cat": "Carnes",
+          "cat": "Congelados",
           "price": 12.78,
           "oldPrice": null
         },
@@ -307,7 +315,7 @@
           "name": "Peito de Frango Gonzalez sem Osso Congelado",
           "brand": "Gonzalez",
           "detail": "Kg",
-          "cat": "Carnes",
+          "cat": "Congelados",
           "price": 18.68,
           "oldPrice": null
         },
@@ -328,9 +336,9 @@
           "oldPrice": null
         },
         {
-          "name": "Coxinha da Asa de Frango Seara Congelada",
+          "name": "Coxinha da Asa de Frango Seara Congelada IQF",
           "brand": "Seara",
-          "detail": "IQF 1Kg",
+          "detail": "1Kg",
           "cat": "Congelados",
           "price": 15.68,
           "oldPrice": null
@@ -363,7 +371,7 @@
           "name": "Linguiça de Frango Gonzalez Congelada",
           "brand": "Gonzalez",
           "detail": "1Kg",
-          "cat": "Carnes",
+          "cat": "Congelados",
           "price": 13.9,
           "oldPrice": null
         },
@@ -379,7 +387,7 @@
           "name": "Linguiça Toscana Aurora Congelada",
           "brand": "Aurora",
           "detail": "700g",
-          "cat": "Carnes",
+          "cat": "Congelados",
           "price": 17.5,
           "oldPrice": null
         },
@@ -387,16 +395,8 @@
           "name": "Ervilha Seara Congelada",
           "brand": "Seara",
           "detail": "300g",
-          "cat": "Hortifruti",
+          "cat": "Congelados",
           "price": 6.28,
-          "oldPrice": null
-        },
-        {
-          "name": "Massa para Pizza S&A c/ 2un",
-          "brand": "S&A",
-          "detail": "320g",
-          "cat": "Mercearia",
-          "price": 7.58,
           "oldPrice": null
         },
         {
@@ -410,8 +410,8 @@
       ]
     },
     {
-      "from": "2026-12-11",
-      "to": "2026-12-12",
+      "from": "2026-12-18",
+      "to": "2026-12-19",
       "offers": [
         {
           "name": "Arroz Albaruska Tipo 1",
@@ -422,8 +422,8 @@
           "oldPrice": null
         },
         {
-          "name": "Arroz Du Dé Tipo 1",
-          "brand": "Du Dé",
+          "name": "Arroz Du Dê Tipo 1",
+          "brand": "Du Dê",
           "detail": "5kg",
           "cat": "Mercearia",
           "price": 19.98,
@@ -454,7 +454,7 @@
           "oldPrice": null
         },
         {
-          "name": "Leite Longa Vida Mída Tirol Integral",
+          "name": "Leite Longa Vida Mida Tirol Integral",
           "brand": "Tirol",
           "detail": "1L",
           "cat": "Laticínios",
@@ -465,7 +465,7 @@
           "name": "Leite Condensado Cemil TP",
           "brand": "Cemil",
           "detail": "395g",
-          "cat": "Mercearia",
+          "cat": "Laticínios",
           "price": 6.28,
           "oldPrice": null
         },
@@ -474,11 +474,11 @@
           "brand": "Quatá",
           "detail": "200g",
           "cat": "Laticínios",
-          "price": 2.68,
+          "price": 3.18,
           "oldPrice": null
         },
         {
-          "name": "Molho de Tomate Predilecta Sachet",
+          "name": "Molho de Tomate Predilecta Sachê",
           "brand": "Predilecta",
           "detail": "300g",
           "cat": "Mercearia",
@@ -494,8 +494,8 @@
           "oldPrice": null
         },
         {
-          "name": "Feijão Carioca Du Dé",
-          "brand": "Du Dé",
+          "name": "Feijão Carioca Du Dê",
+          "brand": "Du Dê",
           "detail": "1Kg",
           "cat": "Mercearia",
           "price": 7.48,
@@ -510,8 +510,8 @@
           "oldPrice": null
         },
         {
-          "name": "Biscoito Triunto Maizena",
-          "brand": "Triunto",
+          "name": "Biscoito Triunfo Maizena",
+          "brand": "Triunfo",
           "detail": "345g",
           "cat": "Mercearia",
           "price": 3.98,
@@ -526,45 +526,29 @@
           "oldPrice": null
         },
         {
-          "name": "Refrigerante Coca-Cola Menos Açúcar Pet",
+          "name": "Refrigerante Coca-Cola Manos Açúcar Pet",
           "brand": "Coca-Cola",
           "detail": "2.5L",
           "cat": "Bebidas",
           "price": 8.68,
           "oldPrice": null
-        },
-        {
-          "name": "Pizza semi-pronta mussarela + Guaraná Cruzeiro",
-          "brand": "Guaraná Cruzeiro",
-          "detail": "aprox. 600g + 2L",
-          "cat": "Congelados",
-          "price": 24.99,
-          "oldPrice": null
         }
       ]
     },
     {
-      "from": "2026-12-11",
-      "to": "2026-12-12",
+      "from": "2026-12-18",
+      "to": "2026-12-19",
       "offers": [
         {
-          "name": "Farinha de Milho Jimbelê",
-          "brand": "Jimbelê",
+          "name": "Farinha de Milho Jimbêlê",
+          "brand": "Jimbêlê",
           "detail": "400g",
           "cat": "Mercearia",
           "price": 3.38,
           "oldPrice": null
         },
         {
-          "name": "Massa para Tapioca Amafil",
-          "brand": "Amafil",
-          "detail": "500g",
-          "cat": "Mercearia",
-          "price": 4.98,
-          "oldPrice": null
-        },
-        {
-          "name": "Atum Gomes da Costa Ralado",
+          "name": "Atum Gomes da Costa Ralaro",
           "brand": "Gomes da Costa",
           "detail": "170g",
           "cat": "Mercearia",
@@ -572,7 +556,15 @@
           "oldPrice": null
         },
         {
-          "name": "Azeitona Verde Diza Fatiada Sachet",
+          "name": "Sardinha Coqueiro",
+          "brand": "Coqueiro",
+          "detail": "125g",
+          "cat": "Mercearia",
+          "price": 6.48,
+          "oldPrice": null
+        },
+        {
+          "name": "Azeitona Verde Diza Fatiada Sachê",
           "brand": "Diza",
           "detail": "100g",
           "cat": "Mercearia",
@@ -580,43 +572,43 @@
           "oldPrice": null
         },
         {
-          "name": "Palmito Martendal Palmeira Real Rodela",
-          "brand": "Martendal",
+          "name": "Palmito Riviera Pupunha Inteiro",
+          "brand": "Riviera",
           "detail": "300g",
           "cat": "Mercearia",
-          "price": 17.98,
+          "price": 19.98,
           "oldPrice": null
         },
         {
-          "name": "Ervilha Fugiini Sachet",
-          "brand": "Fugiini",
+          "name": "Ervilha Fugini Sachê",
+          "brand": "Fugini",
           "detail": "170g",
           "cat": "Mercearia",
           "price": 3.08,
           "oldPrice": null
         },
         {
-          "name": "Milho Verde Fugiini Sachet",
-          "brand": "Fugiini",
+          "name": "Milho Verde Fugini Sachê",
+          "brand": "Fugini",
           "detail": "170g",
           "cat": "Mercearia",
           "price": 3.18,
           "oldPrice": null
         },
         {
-          "name": "Lasanha Petybon Direto ao Forno",
-          "brand": "Petybon",
-          "detail": "200g",
-          "cat": "Congelados",
-          "price": 3.68,
+          "name": "Maionese Hellmann's Tradicional",
+          "brand": "Hellmann's",
+          "detail": "500g",
+          "cat": "Mercearia",
+          "price": 9.98,
           "oldPrice": null
         },
         {
-          "name": "Queijo Ralado Bretuti",
-          "brand": "Bretuti",
-          "detail": "50g",
-          "cat": "Laticínios",
-          "price": 3.78,
+          "name": "Lasanha Petybon Direto ao Forno",
+          "brand": "Petybon",
+          "detail": "200g",
+          "cat": "Mercearia",
+          "price": 3.68,
           "oldPrice": null
         },
         {
@@ -628,6 +620,14 @@
           "oldPrice": null
         },
         {
+          "name": "Leite de Coco Menina",
+          "brand": "Menina",
+          "detail": "200ml",
+          "cat": "Mercearia",
+          "price": 3.78,
+          "oldPrice": null
+        },
+        {
           "name": "Gelatina Kinino",
           "brand": "Kinino",
           "detail": "20g",
@@ -636,7 +636,15 @@
           "oldPrice": null
         },
         {
-          "name": "Cereal Sucrilhos Kellogg's Sachet",
+          "name": "Bebida Láctea Mocoquinha Chocolate",
+          "brand": "Mocoquinha",
+          "detail": "200ml",
+          "cat": "Laticínios",
+          "price": 1.38,
+          "oldPrice": null
+        },
+        {
+          "name": "Cereal Sucrilhos Kellogg's Sachê",
           "brand": "Kellogg's",
           "detail": "280g",
           "cat": "Mercearia",
@@ -647,24 +655,8 @@
           "name": "Pão Francês",
           "brand": "",
           "detail": "Kg",
-          "cat": "Geral",
+          "cat": "Mercearia",
           "price": 14.98,
-          "oldPrice": null
-        },
-        {
-          "name": "Pão de Forma Visconti Tradicional",
-          "brand": "Visconti",
-          "detail": "400g",
-          "cat": "Mercearia",
-          "price": 5.98,
-          "oldPrice": null
-        },
-        {
-          "name": "Torrada Adria Tradicional",
-          "brand": "Adria",
-          "detail": "142g",
-          "cat": "Mercearia",
-          "price": 4.18,
           "oldPrice": null
         },
         {
@@ -677,7 +669,7 @@
         },
         {
           "name": "Pão de Queijo Tati Minas Tradicional Congelado",
-          "brand": "Tati Minas",
+          "brand": "Tati",
           "detail": "400g",
           "cat": "Congelados",
           "price": 7.98,
@@ -716,17 +708,9 @@
           "oldPrice": null
         },
         {
-          "name": "Aparelho Prestobarba Ultragrip c/ 2un",
-          "brand": "Prestobarba",
-          "detail": "Unidade",
-          "cat": "Geral",
-          "price": 5.98,
-          "oldPrice": null
-        },
-        {
-          "name": "Absorvente Sym Total Protect Cobertura Suave",
+          "name": "Absorvente Sym Total Protect Cobertura Suave c/ Abas",
           "brand": "Sym",
-          "detail": "Abas 8un",
+          "detail": "8un",
           "cat": "Geral",
           "price": 3.98,
           "oldPrice": null
@@ -780,6 +764,14 @@
           "oldPrice": null
         },
         {
+          "name": "Toalha Umedecida Tropolino Leve 120un e Pague 100un",
+          "brand": "Tropolino",
+          "detail": "Unidade",
+          "cat": "Geral",
+          "price": 9.98,
+          "oldPrice": null
+        },
+        {
           "name": "Desodorante Bozzano / Monange Aero",
           "brand": "Bozzano / Monange",
           "detail": "150ml",
@@ -790,7 +782,7 @@
         {
           "name": "Papel Higiênico Paloma Branco c/ 8un",
           "brand": "Paloma",
-          "detail": "Unidade",
+          "detail": "8un",
           "cat": "Geral",
           "price": 7.96,
           "oldPrice": null
@@ -820,7 +812,7 @@
           "oldPrice": null
         },
         {
-          "name": "Limpador Multi-Uso Triex",
+          "name": "Limpador Triex Multi-Uso",
           "brand": "Triex",
           "detail": "500ml",
           "cat": "Limpeza",
@@ -836,33 +828,25 @@
           "oldPrice": null
         },
         {
-          "name": "Álcool Safra Antibacteriano Neutro",
-          "brand": "Safra",
-          "detail": "46 Inpm 1L",
+          "name": "Esponja Bettanin Brilhus Multi Uso Emb. Econômica c/ 04 Un",
+          "brand": "Bettanin Brilhus",
+          "detail": "4un",
           "cat": "Limpeza",
-          "price": 8.48,
+          "price": 5.78,
           "oldPrice": null
         },
         {
-          "name": "Removedor Kin Limp Lavanda",
-          "brand": "Kin Limp",
-          "detail": "1L",
+          "name": "Lã de Aço Bombril",
+          "brand": "Bombril",
+          "detail": "45g",
           "cat": "Limpeza",
-          "price": 14.98,
-          "oldPrice": null
-        },
-        {
-          "name": "Inseticida Raid Multi Insetos Embalagem Econômica",
-          "brand": "Raid",
-          "detail": "420ml",
-          "cat": "Limpeza",
-          "price": 16.98,
+          "price": 2.38,
           "oldPrice": null
         },
         {
           "name": "Saco p/ Lixo Fortão",
           "brand": "Fortão",
-          "detail": "10x50L / 5x100L",
+          "detail": "10x50L/5x100L",
           "cat": "Limpeza",
           "price": 6.58,
           "oldPrice": null
@@ -871,31 +855,39 @@
           "name": "Toalha de Papel Maxim Branca",
           "brand": "Maxim",
           "detail": "2un",
-          "cat": "Geral",
+          "cat": "Limpeza",
           "price": 5.28,
           "oldPrice": null
         },
         {
-          "name": "Guardanapo Maxim Branca",
+          "name": "Guardanapo Maxim Branco",
           "brand": "Maxim",
           "detail": "23x22cm c/ 50un",
-          "cat": "Geral",
+          "cat": "Mercearia",
           "price": 1.98,
           "oldPrice": null
         },
         {
-          "name": "Filtro de Papel Wyda",
+          "name": "Filtro de Papel Melitta 103 c/ 30un",
+          "brand": "Melitta",
+          "detail": "30un",
+          "cat": "Mercearia",
+          "price": 4.78,
+          "oldPrice": null
+        },
+        {
+          "name": "Filme de PVC Wyda",
           "brand": "Wyda",
-          "detail": "103 c/ 30un",
-          "cat": "Geral",
-          "price": 4.18,
+          "detail": "28cmx15m",
+          "cat": "Mercearia",
+          "price": 6.28,
           "oldPrice": null
         },
         {
           "name": "Papel Alumínio Wyda",
           "brand": "Wyda",
           "detail": "30cmx4m",
-          "cat": "Geral",
+          "cat": "Mercearia",
           "price": 4.98,
           "oldPrice": null
         },
@@ -927,28 +919,28 @@
           "name": "Ave Millenium Ad'oro Temperada Congelada",
           "brand": "Ad'oro",
           "detail": "Kg",
-          "cat": "Carnes",
-          "price": 11.38,
+          "cat": "Congelados",
+          "price": 10.88,
           "oldPrice": null
         },
         {
           "name": "Peru Seara Temperado Congelado",
           "brand": "Seara",
           "detail": "Kg",
-          "cat": "Carnes",
+          "cat": "Congelados",
           "price": 35.98,
           "oldPrice": null
         },
         {
           "name": "Tender Estrela Bolinha Resfriado Peça",
           "brand": "Tender Estrela",
-          "detail": "Kg",
+          "detail": "Peça",
           "cat": "Carnes",
           "price": 54.98,
           "oldPrice": null
         },
         {
-          "name": "Pernil Frinni sem Osso Congelado Peça/pedaço",
+          "name": "Pernil Frinni Sem Osso Congelado Peça/pedaço",
           "brand": "Frinni",
           "detail": "Kg",
           "cat": "Carnes",

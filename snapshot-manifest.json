@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T21:50:23.791Z",
+  "updatedAt": "2026-12-20T01:36:22.311Z",
   "current": [
     {
       "role": "current",
@@ -33,7 +33,7 @@
       "storeId": "fortemix",
       "storeName": "Forte Mix",
       "branch": "Rede Forte · SJBV e região",
-      "fetchedAt": "2026-12-19T21:50:23.791Z",
+      "fetchedAt": "2026-12-20T01:36:22.311Z",
       "supersededAt": null,
       "offerCount": 61,
       "status": "ok",
@@ -46,7 +46,7 @@
       "storeId": "paguemenos",
       "storeName": "Pague Menos",
       "branch": "Loja 33 · Jardim Santo André",
-      "fetchedAt": "2026-12-19T21:48:37.797Z",
+      "fetchedAt": "2026-12-20T01:33:44.496Z",
       "supersededAt": null,
       "offerCount": 68,
       "status": "ok",
@@ -72,7 +72,7 @@
       "storeId": "spani",
       "storeName": "Spani Atacadista",
       "branch": "São João da Boa Vista · Jardim das Flores",
-      "fetchedAt": "2026-12-19T21:50:23.759Z",
+      "fetchedAt": "2026-12-20T01:36:22.281Z",
       "supersededAt": null,
       "offerCount": 2709,
       "status": "ok",
@@ -85,7 +85,7 @@
       "storeId": "spasso",
       "storeName": "Spasso Sabores",
       "branch": "Av. Dr. Durval Nicolau, 1572 · São João",
-      "fetchedAt": "2026-12-19T21:48:40.050Z",
+      "fetchedAt": "2026-12-20T01:33:45.623Z",
       "supersededAt": null,
       "offerCount": 268,
       "status": "ok",

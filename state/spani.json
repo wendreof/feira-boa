@@ -9,7 +9,7 @@
     "from": "2026-12-14",
     "to": "2026-12-20"
   },
-  "fetchedAt": "2026-12-19T21:50:23.759Z",
+  "fetchedAt": "2026-12-20T01:36:22.281Z",
   "sourceUrl": "https://www.spanionline.com.br/ofertas",
   "offers": [
     {
@@ -50661,30 +50661,6 @@
       "sourceUrl": "https://www.spanionline.com.br/ofertas"
     },
     {
-      "id": "spani-13193-2026-12-14",
-      "store": "Spani Atacadista",
-      "storeLogo": "logos/spani.png",
-      "branch": "São João da Boa Vista · Jardim das Flores",
-      "name": "Salgadinho De Milho Elma Chips Fandangos 160g Presunto",
-      "detail": "UN",
-      "category": "Mercearia",
-      "department": "Mercearia",
-      "productType": "Doces e snacks",
-      "productTypes": [
-        "Doces e snacks"
-      ],
-      "storeCategory": "54",
-      "price": 12.9,
-      "previousPrice": 13.9,
-      "icon": "🥨",
-      "tone": "#edf4e9",
-      "note": "Mais por menos · mín. 6 un. · Preço online oficial; pode variar na loja física",
-      "validFrom": "2026-12-14",
-      "validTo": "2026-12-20",
-      "source": "Ofertas online oficiais · retirada na loja",
-      "sourceUrl": "https://www.spanionline.com.br/ofertas"
-    },
-    {
       "id": "spani-13199-2026-12-14",
       "store": "Spani Atacadista",
       "storeLogo": "logos/spani.png",
@@ -55476,6 +55452,30 @@
       "storeCategory": "54",
       "price": 18.9,
       "previousPrice": 20.9,
+      "icon": "🥨",
+      "tone": "#edf4e9",
+      "note": "Mais por menos · mín. 2 un. · Preço online oficial; pode variar na loja física",
+      "validFrom": "2026-12-14",
+      "validTo": "2026-12-20",
+      "source": "Ofertas online oficiais · retirada na loja",
+      "sourceUrl": "https://www.spanionline.com.br/ofertas"
+    },
+    {
+      "id": "spani-14322-2026-12-14",
+      "store": "Spani Atacadista",
+      "storeLogo": "logos/spani.png",
+      "branch": "São João da Boa Vista · Jardim das Flores",
+      "name": "Salgadinho De Milho Elma Chips Fandangos 250g Presunto",
+      "detail": "UN",
+      "category": "Mercearia",
+      "department": "Mercearia",
+      "productType": "Doces e snacks",
+      "productTypes": [
+        "Doces e snacks"
+      ],
+      "storeCategory": "54",
+      "price": 17.9,
+      "previousPrice": 19.9,
       "icon": "🥨",
       "tone": "#edf4e9",
       "note": "Mais por menos · mín. 2 un. · Preço online oficial; pode variar na loja física",

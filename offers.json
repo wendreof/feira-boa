@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T14:58:04.879Z",
+  "updatedAt": "2026-12-20T19:00:06.410Z",
   "stores": [
     {
       "name": "Sempre Vale",
@@ -1787,7 +1787,7 @@
         "Higiene pessoal"
       ],
       "storeCategory": "Perfumaria/Facial/Protetor Labial",
-      "price": 31.99,
+      "price": 33.99,
       "previousPrice": null,
       "icon": "🧴",
       "tone": "#edf4e9",
@@ -2806,6 +2806,30 @@
       "sourceUrl": "https://www.superpaguemenos.com.br/ofertas?productclusterids=161&fuzzy=0&operator=and&facets=productclusterids%2Cfuzzy%2Coperator&sort=score_desc&page=0"
     },
     {
+      "id": "paguemenos-spray-desinfetante-vim-espuma-poderosa-vim-450ml-2026-12-14",
+      "store": "Pague Menos",
+      "storeLogo": "logos/paguemenos.png",
+      "branch": "Loja 33 · Jardim Santo André",
+      "name": "Spray Desinfetante Vim Espuma Poderosa",
+      "detail": "450ml",
+      "category": "Casa e limpeza",
+      "department": "Casa e limpeza",
+      "productType": "Lavanderia e limpeza",
+      "productTypes": [
+        "Lavanderia e limpeza"
+      ],
+      "storeCategory": "Limpeza/Casa/Desinfetante",
+      "price": 19.99,
+      "previousPrice": null,
+      "icon": "🧺",
+      "tone": "#edf4e9",
+      "note": "Preço online oficial; pode variar na loja física",
+      "validFrom": "2026-12-14",
+      "validTo": "2026-12-20",
+      "source": "Ofertas online oficiais · Loja 33",
+      "sourceUrl": "https://www.superpaguemenos.com.br/ofertas?productclusterids=161&fuzzy=0&operator=and&facets=productclusterids%2Cfuzzy%2Coperator&sort=score_desc&page=0"
+    },
+    {
       "id": "paguemenos-maionese-hellmann-s-limao-hellmann-s-500g-2026-12-14",
       "store": "Pague Menos",
       "storeLogo": "logos/paguemenos.png",
@@ -2974,30 +2998,6 @@
       "sourceUrl": "https://www.superpaguemenos.com.br/ofertas?productclusterids=161&fuzzy=0&operator=and&facets=productclusterids%2Cfuzzy%2Coperator&sort=score_desc&page=0"
     },
     {
-      "id": "paguemenos-hidratante-labial-nivea-bridgerton-torta-de-amora-nivea-4-8g-2026-12-14",
-      "store": "Pague Menos",
-      "storeLogo": "logos/paguemenos.png",
-      "branch": "Loja 33 · Jardim Santo André",
-      "name": "Hidratante Labial Nivea Bridgerton Torta de Amora",
-      "detail": "4,8g",
-      "category": "Higiene e cuidados",
-      "department": "Higiene e cuidados",
-      "productType": "Higiene pessoal",
-      "productTypes": [
-        "Higiene pessoal"
-      ],
-      "storeCategory": "Perfumaria/Facial/Protetor Labial",
-      "price": 27.99,
-      "previousPrice": null,
-      "icon": "🧴",
-      "tone": "#edf4e9",
-      "note": "Preço online oficial; pode variar na loja física",
-      "validFrom": "2026-12-14",
-      "validTo": "2026-12-20",
-      "source": "Ofertas online oficiais · Loja 33",
-      "sourceUrl": "https://www.superpaguemenos.com.br/ofertas?productclusterids=161&fuzzy=0&operator=and&facets=productclusterids%2Cfuzzy%2Coperator&sort=score_desc&page=0"
-    },
-    {
       "id": "paguemenos-hidratante-desodorante-nivea-beleza-radiante-cuidado-intenso-nivea-200ml-2026-12-14",
       "store": "Pague Menos",
       "storeLogo": "logos/paguemenos.png",
@@ -3013,30 +3013,6 @@
       "storeCategory": "Perfumaria/Corpo/Loção Hidratante",
       "price": 12.99,
       "previousPrice": 21.99,
-      "icon": "🧴",
-      "tone": "#edf4e9",
-      "note": "Preço online oficial; pode variar na loja física",
-      "validFrom": "2026-12-14",
-      "validTo": "2026-12-20",
-      "source": "Ofertas online oficiais · Loja 33",
-      "sourceUrl": "https://www.superpaguemenos.com.br/ofertas?productclusterids=161&fuzzy=0&operator=and&facets=productclusterids%2Cfuzzy%2Coperator&sort=score_desc&page=0"
-    },
-    {
-      "id": "paguemenos-hidratante-labial-nivea-original-care-nivea-4-8g-2026-12-14",
-      "store": "Pague Menos",
-      "storeLogo": "logos/paguemenos.png",
-      "branch": "Loja 33 · Jardim Santo André",
-      "name": "Hidratante Labial Nivea Original Care",
-      "detail": "4,8g",
-      "category": "Higiene e cuidados",
-      "department": "Higiene e cuidados",
-      "productType": "Higiene pessoal",
-      "productTypes": [
-        "Higiene pessoal"
-      ],
-      "storeCategory": "Perfumaria/Facial/Protetor Labial",
-      "price": 27.99,
-      "previousPrice": null,
       "icon": "🧴",
       "tone": "#edf4e9",
       "note": "Preço online oficial; pode variar na loja física",
@@ -3070,30 +3046,6 @@
       "sourceUrl": "https://www.superpaguemenos.com.br/ofertas?productclusterids=161&fuzzy=0&operator=and&facets=productclusterids%2Cfuzzy%2Coperator&sort=score_desc&page=0"
     },
     {
-      "id": "paguemenos-limpador-especialista-cif-derrete-gordura-cif-500ml-2026-12-14",
-      "store": "Pague Menos",
-      "storeLogo": "logos/paguemenos.png",
-      "branch": "Loja 33 · Jardim Santo André",
-      "name": "Limpador Especialista Cif Derrete Gordura",
-      "detail": "500ml",
-      "category": "Casa e limpeza",
-      "department": "Casa e limpeza",
-      "productType": "Lavanderia e limpeza",
-      "productTypes": [
-        "Lavanderia e limpeza"
-      ],
-      "storeCategory": "Limpeza/Cozinha/Desengordurante",
-      "price": 21.99,
-      "previousPrice": null,
-      "icon": "🧺",
-      "tone": "#edf4e9",
-      "note": "Preço online oficial; pode variar na loja física",
-      "validFrom": "2026-12-14",
-      "validTo": "2026-12-20",
-      "source": "Ofertas online oficiais · Loja 33",
-      "sourceUrl": "https://www.superpaguemenos.com.br/ofertas?productclusterids=161&fuzzy=0&operator=and&facets=productclusterids%2Cfuzzy%2Coperator&sort=score_desc&page=0"
-    },
-    {
       "id": "paguemenos-limpador-multiuso-cremoso-cif-limpeza-milagrosa-cif-450ml-2026-12-14",
       "store": "Pague Menos",
       "storeLogo": "logos/paguemenos.png",
@@ -3109,30 +3061,6 @@
       "storeCategory": "Limpeza/Casa/Limpadores",
       "price": 18.99,
       "previousPrice": 27.49,
-      "icon": "🧺",
-      "tone": "#edf4e9",
-      "note": "Preço online oficial; pode variar na loja física",
-      "validFrom": "2026-12-14",
-      "validTo": "2026-12-20",
-      "source": "Ofertas online oficiais · Loja 33",
-      "sourceUrl": "https://www.superpaguemenos.com.br/ofertas?productclusterids=161&fuzzy=0&operator=and&facets=productclusterids%2Cfuzzy%2Coperator&sort=score_desc&page=0"
-    },
-    {
-      "id": "paguemenos-spray-desinfetante-vim-espuma-poderosa-vim-450ml-2026-12-14",
-      "store": "Pague Menos",
-      "storeLogo": "logos/paguemenos.png",
-      "branch": "Loja 33 · Jardim Santo André",
-      "name": "Spray Desinfetante Vim Espuma Poderosa",
-      "detail": "450ml",
-      "category": "Casa e limpeza",
-      "department": "Casa e limpeza",
-      "productType": "Lavanderia e limpeza",
-      "productTypes": [
-        "Lavanderia e limpeza"
-      ],
-      "storeCategory": "Limpeza/Casa/Desinfetante",
-      "price": 19.99,
-      "previousPrice": null,
       "icon": "🧺",
       "tone": "#edf4e9",
       "note": "Preço online oficial; pode variar na loja física",
@@ -29623,11 +29551,11 @@
       "sourceUrl": "https://www.spanionline.com.br/ofertas"
     },
     {
-      "id": "spani-3150-2026-12-14",
+      "id": "spani-3151-2026-12-14",
       "store": "Spani Atacadista",
       "storeLogo": "logos/spani.png",
       "branch": "São João da Boa Vista · Jardim das Flores",
-      "name": "Alvejante sem Cloro Vanish Sachê Branco",
+      "name": "Alvejante sem Cloro Vanish Sachê Rosa",
       "detail": "500ml",
       "category": "Casa e limpeza",
       "department": "Casa e limpeza",
@@ -29647,11 +29575,11 @@
       "sourceUrl": "https://www.spanionline.com.br/ofertas"
     },
     {
-      "id": "spani-3151-2026-12-14",
+      "id": "spani-3150-2026-12-14",
       "store": "Spani Atacadista",
       "storeLogo": "logos/spani.png",
       "branch": "São João da Boa Vista · Jardim das Flores",
-      "name": "Alvejante sem Cloro Vanish Sachê Rosa",
+      "name": "Alvejante sem Cloro Vanish Sachê Branco",
       "detail": "500ml",
       "category": "Casa e limpeza",
       "department": "Casa e limpeza",
@@ -46096,30 +46024,6 @@
       "storeLogo": "logos/spani.png",
       "branch": "São João da Boa Vista · Jardim das Flores",
       "name": "Vinho Chileno Reservado Santa Helena Cabernet Sauvignon Merlot",
-      "detail": "750ml",
-      "category": "Bebidas",
-      "department": "Bebidas",
-      "productType": "Bebidas alcoólicas",
-      "productTypes": [
-        "Bebidas alcoólicas"
-      ],
-      "storeCategory": "43",
-      "price": 24.9,
-      "previousPrice": 26.9,
-      "icon": "🍷",
-      "tone": "#edf4e9",
-      "note": "Mais por menos · mín. 3 un. · Preço online oficial; pode variar na loja física",
-      "validFrom": "2026-12-14",
-      "validTo": "2026-12-20",
-      "source": "Ofertas online oficiais · retirada na loja",
-      "sourceUrl": "https://www.spanionline.com.br/ofertas"
-    },
-    {
-      "id": "spani-7438-2026-12-14",
-      "store": "Spani Atacadista",
-      "storeLogo": "logos/spani.png",
-      "branch": "São João da Boa Vista · Jardim das Flores",
-      "name": "Vinho Chileno Reservado Santa Helena Cabernet Sauvignon",
       "detail": "750ml",
       "category": "Bebidas",
       "department": "Bebidas",

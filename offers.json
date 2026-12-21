@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T22:04:20.429Z",
+  "updatedAt": "2026-12-21T01:42:09.659Z",
   "stores": [
     {
       "name": "Sempre Vale",
@@ -2470,6 +2470,30 @@
       "sourceUrl": "https://www.superpaguemenos.com.br/ofertas?productclusterids=161&fuzzy=0&operator=and&facets=productclusterids%2Cfuzzy%2Coperator&sort=score_desc&page=0"
     },
     {
+      "id": "paguemenos-creme-facial-nivea-antissinais-q10-energy-noite-nivea-50g-2026-12-14",
+      "store": "Pague Menos",
+      "storeLogo": "logos/paguemenos.png",
+      "branch": "Loja 33 · Jardim Santo André",
+      "name": "Creme Facial Nivea Antissinais Q10 Energy Noite",
+      "detail": "50g",
+      "category": "Higiene e cuidados",
+      "department": "Higiene e cuidados",
+      "productType": "Higiene pessoal",
+      "productTypes": [
+        "Higiene pessoal"
+      ],
+      "storeCategory": "Perfumaria/Facial/Creme Facial",
+      "price": 59.9,
+      "previousPrice": null,
+      "icon": "🏷️",
+      "tone": "#edf4e9",
+      "note": "Preço online oficial; pode variar na loja física",
+      "validFrom": "2026-12-14",
+      "validTo": "2026-12-20",
+      "source": "Ofertas online oficiais · Loja 33",
+      "sourceUrl": "https://www.superpaguemenos.com.br/ofertas?productclusterids=161&fuzzy=0&operator=and&facets=productclusterids%2Cfuzzy%2Coperator&sort=score_desc&page=0"
+    },
+    {
       "id": "paguemenos-creme-facial-nivea-antissinais-q10-energy-dia-fps-15-nivea-50g-2026-12-14",
       "store": "Pague Menos",
       "storeLogo": "logos/paguemenos.png",
@@ -3110,30 +3134,6 @@
       "price": 8.99,
       "previousPrice": null,
       "icon": "🥣",
-      "tone": "#edf4e9",
-      "note": "Preço online oficial; pode variar na loja física",
-      "validFrom": "2026-12-14",
-      "validTo": "2026-12-20",
-      "source": "Ofertas online oficiais · Loja 33",
-      "sourceUrl": "https://www.superpaguemenos.com.br/ofertas?productclusterids=161&fuzzy=0&operator=and&facets=productclusterids%2Cfuzzy%2Coperator&sort=score_desc&page=0"
-    },
-    {
-      "id": "paguemenos-creme-facial-nivea-antissinais-q10-energy-noite-nivea-50g-2026-12-14",
-      "store": "Pague Menos",
-      "storeLogo": "logos/paguemenos.png",
-      "branch": "Loja 33 · Jardim Santo André",
-      "name": "Creme Facial Nivea Antissinais Q10 Energy Noite",
-      "detail": "50g",
-      "category": "Higiene e cuidados",
-      "department": "Higiene e cuidados",
-      "productType": "Higiene pessoal",
-      "productTypes": [
-        "Higiene pessoal"
-      ],
-      "storeCategory": "Perfumaria/Facial/Creme Facial",
-      "price": 59.9,
-      "previousPrice": null,
-      "icon": "🏷️",
       "tone": "#edf4e9",
       "note": "Preço online oficial; pode variar na loja física",
       "validFrom": "2026-12-14",

@@ -12,18 +12,47 @@ export class TelegramApiError extends Error {
   }
 }
 
-export async function telegramCall(token, method, params = {}) {
-  const response = await fetch(`${TELEGRAM_API_URL}/bot${token}/${method}`, {
-    method: "POST",
-    headers: { "content-type": "application/json" },
-    body: JSON.stringify(params),
-    signal: AbortSignal.timeout(TIMEOUT_MS),
-  });
-  const data = await response.json().catch(() => null);
-  if (!response.ok || !data?.ok) {
-    throw new TelegramApiError(method, response.status, data?.description ?? "");
+function telegramTransportDetail(error) {
+  const cause = error && typeof error === "object" ? error.cause : null;
+  if (cause && typeof cause === "object") {
+    return cause.code || cause.message || "";
   }
-  return data.result;
+  return "";
+}
+
+export async function telegramCall(token, method, params = {}) {
+  let lastError = null;
+  for (let attempt = 1; attempt <= 3; attempt += 1) {
+    try {
+      const response = await fetch(`${TELEGRAM_API_URL}/bot${token}/${method}`, {
+        method: "POST",
+        headers: { "content-type": "application/json" },
+        body: JSON.stringify(params),
+        signal: AbortSignal.timeout(TIMEOUT_MS),
+      });
+      const data = await response.json().catch(() => null);
+      if (!response.ok || !data?.ok) {
+        throw new TelegramApiError(method, response.status, data?.description ?? "");
+      }
+      return data.result;
+    } catch (error) {
+      if (error instanceof TelegramApiError) throw error;
+      lastError = error;
+      const transport = error instanceof TypeError && error.message === "fetch failed";
+      if (!transport || attempt === 3) {
+        const detail = telegramTransportDetail(error);
+        if (transport) {
+          throw new TypeError(
+            `Telegram ${method} fetch failed${detail ? ` (${detail})` : ""}`,
+            { cause: error },
+          );
+        }
+        throw error;
+      }
+      await new Promise((resolve) => setTimeout(resolve, 400 * attempt));
+    }
+  }
+  throw lastError ?? new Error(`Telegram ${method} fetch failed`);
 }
 
 /** Envia texto simples (sem parse_mode, para não quebrar com nomes de produto). */

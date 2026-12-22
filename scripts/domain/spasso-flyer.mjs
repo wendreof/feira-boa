@@ -60,10 +60,33 @@ export function labelSpassoFlyerImage(url) {
 const SPASSO_UPLOAD_IMAGE_RE =
   /src=["'](https?:\/\/spassosabores\.com\.br\/wp-content\/uploads\/[^"']+\.(?:png|jpe?g|webp)[^"']*)["']/gi;
 
+function isSpassoWeeklySectionHeading(heading) {
+  return /hortifruti|a[cç]ougue|acougue|encarte\s+ter[cç]a/i.test(heading);
+}
+
+function weeklySpassoFlyerUrls(html) {
+  const headingRe = /<h2\b[^>]*>([\s\S]*?)<\/h2>/gi;
+  const headings = [...html.matchAll(headingRe)];
+  if (headings.length === 0) return [];
+  const urls = [];
+  for (let index = 0; index < headings.length; index += 1) {
+    const heading = headings[index][1].replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+    if (!isSpassoWeeklySectionHeading(heading)) continue;
+    const start = headings[index].index + headings[index][0].length;
+    const end = index + 1 < headings.length ? headings[index + 1].index : html.length;
+    const section = html.slice(start, end);
+    urls.push(...[...section.matchAll(SPASSO_UPLOAD_IMAGE_RE)].map((match) => match[1]));
+  }
+  return urls;
+}
+
 export function discoverSpassoFlyersFromHtml(html) {
   if (!html || typeof html !== "string") return null;
   const decoded = decodeHtmlEntities(html);
-  const urls = [...decoded.matchAll(SPASSO_UPLOAD_IMAGE_RE)].map((match) => match[1]);
+  const weeklyUrls = weeklySpassoFlyerUrls(decoded);
+  const urls = weeklyUrls.length > 0
+    ? weeklyUrls
+    : [...decoded.matchAll(SPASSO_UPLOAD_IMAGE_RE)].map((match) => match[1]);
   const imageUrls = filterSpassoFlyerImages(urls);
   if (imageUrls.length === 0) return null;
   return {

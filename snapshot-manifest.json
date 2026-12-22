@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T16:21:57.333Z",
+  "updatedAt": "2026-12-22T18:55:44.584Z",
   "current": [
     {
       "role": "current",
@@ -59,10 +59,10 @@
       "storeId": "sempre",
       "storeName": "Sempre Vale",
       "branch": "Durval Nicolau",
-      "fetchedAt": "2026-12-22T16:17:09.643Z",
+      "fetchedAt": "2026-12-22T18:55:44.584Z",
       "supersededAt": null,
-      "offerCount": 0,
-      "status": "unreadable",
+      "offerCount": 68,
+      "status": "ok",
       "validFrom": "2026-12-21",
       "validTo": "2026-12-23",
       "sourceUrl": "https://semprevale.com.br/uploads/2026/12/18/01MA59VSH10WFKBW1SQCR188Q3.pdf"

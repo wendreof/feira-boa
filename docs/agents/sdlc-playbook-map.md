@@ -28,7 +28,7 @@ Harness: Cursor. Claude Code reads `CLAUDE.md` if present. Superpowers is the pr
 | Skills | `.agents/skills/` only for Feira Boa procedures | Do not vendor Superpowers |
 | Parallel sessions | Separate chats on branches. Worktrees only if the user asks (`.cursor/rules/superpowers.mdc`) | Do not add `.claude/agents/` |
 | Feedback loop | `npm test`, `npm run typecheck`, `npm run test:ui`, `npm run build` | Named in `CLAUDE.md` |
-| Continuous evals | Not in CI | Needs a later yes, Claude Code, and API budget |
+| Continuous evals | `evals/` and `.github/workflows/agent-evals.yml` | Yes, offline. Zero cases until a real bugfix SHA. No API key and no Claude Code |
 | PR review | `REVIEW.md` plus human review. CI already runs typecheck, build, coverage | No claude-code-action |
 | Hooks as gates | Rule `no-agent-commits`. CI required check is a user GitHub setting, not a file | No bash hook on Windows |
 | CI/CD agent deploy | Cloudflare Pages builds from git. Agents do not hold deploy tokens | Do not add deploy MCP |

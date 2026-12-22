@@ -36,6 +36,84 @@ function offerFromLine(line) {
   return offer;
 }
 
+function normalizeSemprePdfText(text) {
+  return String(text)
+    .replace(/\r/g, "")
+    .replace(/(\d+),\s*\n\s*(\d{2})\b/g, "$1,$2")
+    .replace(/R\$\s*\n\s*/g, "R$ ")
+    .replace(/(\d+)\s+,\s*(\d{2})/g, "$1,$2")
+    .replace(/(\d+,\d{2})R\$/g, "$1 R$");
+}
+
+function barePricesInLine(line) {
+  const prices = [];
+  for (const match of line.matchAll(/(?:R\$\s*)?(\d+),(\d{2})/gi)) {
+    prices.push(parseFloat(`${match[1]}.${match[2]}`));
+  }
+  return prices.filter((price) => Number.isFinite(price) && price > 0);
+}
+
+function isSemprePdfJunkLine(line) {
+  return /^(?:limite por cliente|jornal de ofertas|resfriados|mercearias|bazar)\b/i.test(line)
+    || /^--\s*\d+\s+of\s+\d+\s*--/i.test(line)
+    || /^(?:validade|ofertas v[aá]lidas|\d{1,2}\s*a\s*\d{1,2}(?:\/\d{1,2}|\s+de\s+|$))/i.test(line)
+    || /^de\s+[a-záéíóú.]{3}/i.test(line)
+    || /^[-–—.]+$/.test(line)
+    || /^\d+$/.test(line);
+}
+
+function offerFromNameAndPrices(nameText, prices) {
+  const cleaned = nameText.replace(/\s+/g, " ").trim();
+  if (cleaned.length < 3 || prices.length === 0) return null;
+  if (/^(?:jornal de ofertas|ofertas validas|valido|validade)\b/i.test(cleaned)) return null;
+  const { name, detail } = splitDetail(cleaned);
+  if (name.length < 3) return null;
+  const sale = Math.min(...prices);
+  const previous = Math.max(...prices);
+  const offer = { name, detail, cat: "Geral", price: sale };
+  if (prices.length >= 2 && previous > sale) offer.oldPrice = previous;
+  return offer;
+}
+
+function parseSemprePdfBlocks(text) {
+  const lines = normalizeSemprePdfText(text)
+    .split("\n")
+    .map((line) => line.replace(/\s+/g, " ").trim())
+    .filter(Boolean);
+  const offers = [];
+  let nameParts = [];
+
+  const flush = (priceLine) => {
+    const offer = offerFromNameAndPrices(nameParts.join(" "), barePricesInLine(priceLine));
+    nameParts = [];
+    if (offer) offers.push(offer);
+  };
+
+  for (const line of lines) {
+    if (isSemprePdfJunkLine(line)) continue;
+    const prices = barePricesInLine(line);
+    const stripped = line.replace(/(?:R\$\s*)?\d+,\d{2}/gi, "").replace(/R\$/g, "").trim();
+    if (prices.length > 0 && /^R\$/i.test(line) && offers.length > 0 && nameParts.length === 0) {
+      const previous = Math.max(...prices);
+      const last = offers[offers.length - 1];
+      if (previous > last.price) last.oldPrice = previous;
+      if (stripped.length >= 3) nameParts.push(stripped);
+      continue;
+    }
+    if (prices.length > 0 && stripped.length < 3) {
+      if (nameParts.length > 0) flush(line);
+      continue;
+    }
+    if (prices.length > 0 && stripped.length >= 3) {
+      nameParts.push(stripped);
+      flush(line);
+      continue;
+    }
+    nameParts.push(line);
+  }
+  return offers;
+}
+
 function validityFromText(text, referenceYear) {
   const ranged = parseDateRange(text, referenceYear);
   if (ranged) return ranged;
@@ -75,6 +153,12 @@ export function parseSempreValeFlyerText(text, referenceYear = new Date().getFul
   for (const rawLine of text.split(/\r?\n/)) {
     const offer = offerFromLine(rawLine.replace(/\s+/g, " ").trim());
     if (offer) offers.push(offer);
+  }
+  if (offers.length === 0) {
+    offers.push(...parseSemprePdfBlocks(text).filter((offer) => (
+      !/--\s*\d+\s+of\s+\d+/i.test(offer.name)
+      && !/^\d{1,2}\s*a\s*\d{1,2}\b/i.test(offer.name)
+    )));
   }
   if (offers.length === 0) return [];
   return [{ from: validity.from, to: validity.to, label: "Jornal de Ofertas", offers }];

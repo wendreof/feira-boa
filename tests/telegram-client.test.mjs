@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { parseStartToken, sendTelegramMessage } from "../scripts/telegram-client.mjs";
+import { getTelegramUpdates, parseStartToken, sendTelegramMessage } from "../scripts/telegram-client.mjs";
 
 const TOKEN = "AbC_123-xyzABC_123-xyz";
 
@@ -40,4 +40,24 @@ test("sendTelegramMessage disables link previews and never sends a custom previe
   assert.deepEqual(captured.body.link_preview_options, { is_disabled: true });
   assert.equal(captured.body.link_preview_options.url, undefined);
   assert.equal("url" in (captured.body.link_preview_options), false);
+});
+
+test("getTelegramUpdates retries a transport fetch failure", async () => {
+  const originalFetch = globalThis.fetch;
+  let calls = 0;
+  globalThis.fetch = async () => {
+    calls += 1;
+    if (calls < 2) throw new TypeError("fetch failed");
+    return new Response(JSON.stringify({ ok: true, result: [] }), {
+      status: 200,
+      headers: { "content-type": "application/json" },
+    });
+  };
+  try {
+    const updates = await getTelegramUpdates(TOKEN);
+    assert.deepEqual(updates, []);
+    assert.equal(calls, 2);
+  } finally {
+    globalThis.fetch = originalFetch;
+  }
 });

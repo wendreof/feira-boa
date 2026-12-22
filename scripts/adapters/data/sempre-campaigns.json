@@ -1,306 +1,476 @@
 {
-  "flyerUrl": "https://semprevale.com.br/storage/01M917KGRAXJF6AWWR6X5J4X77",
+  "flyerUrl": "https://semprevale.com.br/uploads/2026/12/18/01MA59VSH10WFKBW1SQCR188Q3.pdf",
   "campaigns": [
     {
-      "from": "2026-12-07",
-      "to": "2026-12-09",
-      "label": "Super Feirão",
+      "from": "2026-12-21",
+      "to": "2026-12-23",
+      "label": "Jornal de Ofertas",
       "offers": [
         {
-          "name": "Laranja Pêra Graúda",
+          "name": "TULIPA FRANGO AD'ORO 1KG SOLTINHOS",
+          "detail": "Unidade",
+          "cat": "Geral",
+          "price": 25.9
+        },
+        {
+          "name": "LOMBO SUINO C/OSSO CONG",
           "detail": "kg",
-          "cat": "Hortifruti",
-          "price": 1.99,
-          "oldPrice": 5.99,
-          "note": "Clube Sempre+. Limite 10 kg por cliente."
-        },
-        {
-          "name": "Batata Monalisa",
-          "detail": "kg",
-          "cat": "Hortifruti",
-          "price": 4.99,
-          "oldPrice": 7.99,
-          "note": "Clube Sempre+. Limite 5 kg por cliente."
-        },
-        {
-          "name": "Pêssego Graúdo Premium",
-          "detail": "kg",
-          "cat": "Hortifruti",
-          "price": 8.99,
-          "oldPrice": 14.98,
-          "note": "Clube Sempre+. Limite 5 kg por cliente."
-        },
-        {
-          "name": "Ovos Brancos Casagrande",
-          "detail": "c/ 20 un.",
-          "cat": "Mercearia",
-          "price": 10.98,
-          "oldPrice": 15.98,
-          "note": "Clube Sempre+."
-        },
-        {
-          "name": "Ovos Vermelhos São Caipira",
-          "detail": "10 un.",
-          "cat": "Mercearia",
-          "price": 9.98,
-          "oldPrice": 13.98,
-          "note": "Clube Sempre+."
-        },
-        {
-          "name": "Banana Nanica",
-          "detail": "kg",
-          "cat": "Hortifruti",
-          "price": 3.99,
-          "oldPrice": 7.99,
-          "note": "Clube Sempre+."
-        },
-        {
-          "name": "Manga Palmer",
-          "detail": "kg",
-          "cat": "Hortifruti",
-          "price": 4.99,
-          "oldPrice": 7.99,
-          "note": "Clube Sempre+."
-        },
-        {
-          "name": "Melão Amarelo",
-          "detail": "kg",
-          "cat": "Hortifruti",
-          "price": 5.99,
-          "oldPrice": 7.99,
-          "note": "Clube Sempre+."
-        },
-        {
-          "name": "Limão Tahiti",
-          "detail": "kg",
-          "cat": "Hortifruti",
-          "price": 5.99,
-          "oldPrice": 15.98,
-          "note": "Clube Sempre+."
-        },
-        {
-          "name": "Manga Tomy",
-          "detail": "kg",
-          "cat": "Hortifruti",
-          "price": 6.99,
-          "note": "Clube Sempre+."
-        },
-        {
-          "name": "Abacaxi Pérola",
-          "detail": "un.",
-          "cat": "Hortifruti",
-          "price": 7.99,
-          "oldPrice": 11.98,
-          "note": "Clube Sempre+."
-        },
-        {
-          "name": "Banana Prata",
-          "detail": "kg",
-          "cat": "Hortifruti",
-          "price": 9.98,
-          "oldPrice": 11.98,
-          "note": "Clube Sempre+."
-        },
-        {
-          "name": "Maçã Fuji Graúda",
-          "detail": "kg",
-          "cat": "Hortifruti",
-          "price": 9.98,
-          "oldPrice": 12.98,
-          "note": "Clube Sempre+."
-        },
-        {
-          "name": "Ameixa BDJ",
-          "detail": "500g",
-          "cat": "Hortifruti",
-          "price": 6.99,
-          "oldPrice": 9.98,
-          "note": "Clube Sempre+."
-        },
-        {
-          "name": "Uva Verde sem Semente",
-          "detail": "500g",
-          "cat": "Hortifruti",
-          "price": 12.98,
-          "oldPrice": 14.98,
-          "note": "Clube Sempre+."
-        },
-        {
-          "name": "Alho",
-          "detail": "100g granel",
-          "cat": "Hortifruti",
-          "price": 2.99,
-          "oldPrice": 3.69,
-          "note": "Clube Sempre+."
-        },
-        {
-          "name": "Chuchu",
-          "detail": "kg",
-          "cat": "Hortifruti",
-          "price": 2.99,
-          "oldPrice": 4.99,
-          "note": "Clube Sempre+."
-        },
-        {
-          "name": "Abóbora Cabotiá",
-          "detail": "kg",
-          "cat": "Hortifruti",
-          "price": 3.99,
-          "oldPrice": 4.99,
-          "note": "Clube Sempre+."
-        },
-        {
-          "name": "Cenoura",
-          "detail": "kg",
-          "cat": "Hortifruti",
-          "price": 4.99,
-          "oldPrice": 5.99,
-          "note": "Clube Sempre+."
-        },
-        {
-          "name": "Tomate Grape BDJ",
-          "detail": "180g",
-          "cat": "Hortifruti",
-          "price": 5.99,
-          "oldPrice": 8.99,
-          "note": "Clube Sempre+."
-        },
-        {
-          "name": "Abobrinha Brasileira",
-          "detail": "kg",
-          "cat": "Hortifruti",
-          "price": 5.99,
-          "oldPrice": 12.98,
-          "note": "Clube Sempre+."
-        },
-        {
-          "name": "Pepino Japonês",
-          "detail": "kg",
-          "cat": "Hortifruti",
-          "price": 6.99,
-          "oldPrice": 7.99,
-          "note": "Clube Sempre+."
-        },
-        {
-          "name": "Berinjela",
-          "detail": "kg",
-          "cat": "Hortifruti",
-          "price": 7.99,
-          "oldPrice": 10.98,
-          "note": "Clube Sempre+."
-        },
-        {
-          "name": "Panceta Suína Congelada",
-          "detail": "kg a granel",
-          "cat": "Açougue",
-          "price": 19.98,
-          "note": "Clube Sempre+."
-        },
-        {
-          "name": "Filezinho de Frango Seara / Ad'oro Soltinhos",
-          "detail": "1kg",
-          "cat": "Açougue",
+          "cat": "Geral",
           "price": 17.98,
-          "oldPrice": 23.98,
-          "note": "Clube Sempre+."
+          "oldPrice": 23.9
         },
         {
-          "name": "Posta de Tilápia Aurora",
-          "detail": "800g",
-          "cat": "Açougue",
-          "price": 25.9,
-          "oldPrice": 29.98,
-          "note": "Clube Sempre+."
-        },
-        {
-          "name": "Ave Fiesta Seara Temperada",
+          "name": "PERNIL SUÍNO C/ OSSO CONG. PURURUCA",
           "detail": "kg",
-          "cat": "Açougue",
-          "price": 24.9,
-          "oldPrice": 27.9,
-          "note": "Clube Sempre+."
+          "cat": "Geral",
+          "price": 11.9
         },
         {
-          "name": "Acém / Peito Bovino Pedaço / Moído",
-          "detail": "kg a granel",
-          "cat": "Açougue",
-          "price": 37.9,
-          "note": "Clube Sempre+."
-        },
-        {
-          "name": "Linguiça Toscana Perdigão / Nabrasa",
-          "detail": "kg a granel",
-          "cat": "Açougue",
-          "price": 19.9,
-          "oldPrice": 27.9,
-          "note": "Clube Sempre+."
-        },
-        {
-          "name": "Presunto Seara s/ Capa",
-          "detail": "100g",
-          "cat": "Frios",
-          "price": 2.79,
-          "oldPrice": 3.99,
-          "note": "Clube Sempre+."
-        },
-        {
-          "name": "Queijo Mussarela Aurora",
-          "detail": "150g fatiado",
-          "cat": "Frios",
-          "price": 9.9,
-          "oldPrice": 12.98,
-          "note": "Clube Sempre+."
-        },
-        {
-          "name": "Tender Bolinha Estrela",
+          "name": "CONTRAFILE BOVINO ESTRELA / MULT BEEF PEÇA A VACUO",
           "detail": "kg",
-          "cat": "Frios",
-          "price": 44.9,
-          "oldPrice": 49.9,
-          "note": "Clube Sempre+."
+          "cat": "Geral",
+          "price": 54.9,
+          "oldPrice": 64.9
         },
         {
-          "name": "Big Chicken Perdigão Queijo",
-          "detail": "1kg",
-          "cat": "Frios",
-          "price": 29.9,
-          "oldPrice": 39.9,
-          "note": "Clube Sempre+. Exceto loja 15-34."
+          "name": "CONTRAFILE BOVINO C/ OSSO (BISTECÃO) KG Limite por cliente 10",
+          "detail": "Unidade",
+          "cat": "Geral",
+          "price": 39.9
         },
         {
-          "name": "Margarina Delícia",
-          "detail": "500g",
-          "cat": "Laticínios",
-          "price": 6.99,
-          "oldPrice": 8.99,
-          "note": "Clube Sempre+."
+          "name": "KG LAGARTO BOVINO ESTRELA KG VACUO",
+          "detail": "Unidade",
+          "cat": "Geral",
+          "price": 39.9,
+          "oldPrice": 42.9
         },
         {
-          "name": "Creme de Leite Quatá",
-          "detail": "180g",
-          "cat": "Laticínios",
-          "price": 6.99,
-          "oldPrice": 8.99,
-          "note": "Clube Sempre+."
+          "name": "PANCETA SUÍNA CONGELADA KG GRANEL",
+          "detail": "Unidade",
+          "cat": "Geral",
+          "price": 19.98
         },
         {
-          "name": "Leite Fermentado Patati Patatá",
-          "detail": "450g sabores",
-          "cat": "Laticínios",
+          "name": "AVE NATALINA TEMPERADA MILLENIUM",
+          "detail": "kg",
+          "cat": "Geral",
+          "price": 9.99
+        },
+        {
+          "name": "AVE FIESTA SEARA TEMP.",
+          "detail": "kg",
+          "cat": "Geral",
+          "price": 19.9
+        },
+        {
+          "name": " TENDER BOLINHA ESTRELA",
+          "detail": "kg",
+          "cat": "Geral",
+          "price": 39.9
+        },
+        {
+          "name": "CERVEJA LAGER AMSTEL 350ML",
+          "detail": "un",
+          "cat": "Geral",
+          "price": 2.99
+        },
+        {
+          "name": "CERVEJA PURO MALTE 3.0 350ML",
+          "detail": "Unidade",
+          "cat": "Geral",
+          "price": 1.99,
+          "oldPrice": 10.49
+        },
+        {
+          "name": "REFRIGERANTE COCA COLA 2L",
+          "detail": "un",
+          "cat": "Geral",
+          "price": 8.99
+        },
+        {
+          "name": "ENERGÉTICO MONSTER ENERGY 473ML",
+          "detail": "Unidade",
+          "cat": "Geral",
+          "price": 7.99,
+          "oldPrice": 9.99
+        },
+        {
+          "name": "BEBIDA ALCOÓLICA MISTA 51 ICE 275ML",
+          "detail": "Unidade",
+          "cat": "Geral",
           "price": 4.99,
-          "oldPrice": 6.99,
-          "note": "Clube Sempre+."
+          "oldPrice": 5.99
         },
         {
-          "name": "Iogurte Líquido Vigor",
-          "detail": "1150g",
-          "cat": "Laticínios",
+          "name": "VINHO NACIONAL CAMPINO 750ML",
+          "detail": "Unidade",
+          "cat": "Geral",
+          "price": 17.9,
+          "oldPrice": 21.9
+        },
+        {
+          "name": "WHISKY ESCOCÊS JOHNNIE WALKER RED LABEL 1L",
+          "detail": "Unidade",
+          "cat": "Geral",
+          "price": 99.9,
+          "oldPrice": 132.9
+        },
+        {
+          "name": "VODKA SUE ABSOLUT 1L ORIG",
+          "detail": "Unidade",
+          "cat": "Geral",
+          "price": 89.9,
+          "oldPrice": 129.9
+        },
+        {
+          "name": "LING. TOSC. PERDIGÃO NABRASA KG GRANEL",
+          "detail": "Unidade",
+          "cat": "Geral",
+          "price": 18.9,
+          "oldPrice": 27.9
+        },
+        {
+          "name": "LINGUIÇA CALABRESA DEFUMADA SEARA",
+          "detail": "kg",
+          "cat": "Geral",
+          "price": 24.9,
+          "oldPrice": 28.9
+        },
+        {
+          "name": "BACON SEARA DEFUMADO KG GRANEL",
+          "detail": "Unidade",
+          "cat": "Geral",
+          "price": 29.9,
+          "oldPrice": 37.9
+        },
+        {
+          "name": "NECTARINA",
+          "detail": "kg",
+          "cat": "Geral",
+          "price": 12.98,
+          "oldPrice": 16.98
+        },
+        {
+          "name": "BATATA MONALISA",
+          "detail": "kg",
+          "cat": "Geral",
+          "price": 6.99,
+          "oldPrice": 8.99
+        },
+        {
+          "name": "AMEIXA SECA S/CAROÇO CADA 100G",
+          "detail": "Unidade",
+          "cat": "Geral",
+          "price": 3.39,
+          "oldPrice": 3.99
+        },
+        {
+          "name": "UVA PASSA PRETA S/S CADA 100G TÂMARA C/ CAROÇO BDJA 200G",
+          "detail": "Unidade",
+          "cat": "Geral",
+          "price": 7.99,
+          "oldPrice": 9.98
+        },
+        {
+          "name": "MAÇÃ FUJI GRAUDA",
+          "detail": "kg",
+          "cat": "Geral",
+          "price": 10.98,
+          "oldPrice": 14.98
+        },
+        {
+          "name": "UVA VERDE S/SEMENTE 500G",
+          "detail": "Unidade",
+          "cat": "Geral",
+          "price": 12.98
+        },
+        {
+          "name": "ABACAXI PÉROLA GRAÚDO",
+          "detail": "un.",
+          "cat": "Geral",
+          "price": 2.99,
+          "oldPrice": 3.69
+        },
+        {
+          "name": "ALHO CADA 100G GRANEL MELÃO AMARELO",
+          "detail": "kg",
+          "cat": "Geral",
+          "price": 6.99,
+          "oldPrice": 7.99
+        },
+        {
+          "name": "MANGA PALMER",
+          "detail": "kg",
+          "cat": "Geral",
+          "price": 5.99,
+          "oldPrice": 7.99
+        },
+        {
+          "name": "CEREJA CHILENA BDJA 150G",
+          "detail": "Unidade",
+          "cat": "Geral",
+          "price": 7.99,
+          "oldPrice": 9.98
+        },
+        {
+          "name": "LARANJA PÊRA GRAÚDA",
+          "detail": "kg",
+          "cat": "Geral",
+          "price": 3.99,
+          "oldPrice": 5.99
+        },
+        {
+          "name": "MELANCIA",
+          "detail": "kg",
+          "cat": "Geral",
+          "price": 3.99,
+          "oldPrice": 4.49
+        },
+        {
+          "name": "TOMATE GRAPE BDJ 180G",
+          "detail": "Unidade",
+          "cat": "Geral",
+          "price": 5.99,
+          "oldPrice": 8.99
+        },
+        {
+          "name": "LIMÃO TAHITI",
+          "detail": "kg",
+          "cat": "Geral",
+          "price": 2.99,
+          "oldPrice": 7.99
+        },
+        {
+          "name": "AMEIXA VERMELHA",
+          "detail": "kg",
+          "cat": "Geral",
+          "price": 15.98,
+          "oldPrice": 19.98
+        },
+        {
+          "name": "CENOURA",
+          "detail": "kg",
+          "cat": "Geral",
+          "price": 4.99,
+          "oldPrice": 6.99
+        },
+        {
+          "name": "VINHO CHILENO CONCHA Y TORO RESERVADO 750ML",
+          "detail": "Unidade",
+          "cat": "Geral",
+          "price": 29.9,
+          "oldPrice": 37.9
+        },
+        {
+          "name": "MAIONESE HELLMANN’S 500G TRADICIONAL",
+          "detail": "Unidade",
+          "cat": "Geral",
+          "price": 8.99
+        },
+        {
+          "name": "KETCHUP HEMMER PREMIUM 320G TRAD",
+          "detail": "Unidade",
+          "cat": "Geral",
+          "price": 8.98,
+          "oldPrice": 13.98
+        },
+        {
+          "name": "BATATA PALHA YOKI 100G/ 105G extra fina/trad",
+          "detail": "Unidade",
+          "cat": "Geral",
+          "price": 7.98,
+          "oldPrice": 10.98
+        },
+        {
+          "name": "MILHO VERDE FUGINI 170G",
+          "detail": "Unidade",
+          "cat": "Geral",
+          "price": 3.49,
+          "oldPrice": 3.98
+        },
+        {
+          "name": "MOLHO TOM SALSARETTI SAC 300G TRAD, MOLHO TOM QUERO SAC 240G TRAD",
+          "detail": "Unidade",
+          "cat": "Geral",
+          "price": 1.79,
+          "oldPrice": 2.49
+        },
+        {
+          "name": "PALMITO ACAI EQUADOR 300G INTEIRO, PALMITO ACAI PIRIQUITO 300G INTEIRO",
+          "detail": "Unidade",
+          "cat": "Geral",
+          "price": 22.99,
+          "oldPrice": 28.9
+        },
+        {
+          "name": "SARDINHA GOMES DA COSTA 125G",
+          "detail": "Unidade",
+          "cat": "Geral",
+          "price": 6.99,
+          "oldPrice": 8.99
+        },
+        {
+          "name": "CREME DE LEITE PIRACANJUBA 200G",
+          "detail": "Unidade",
+          "cat": "Geral",
+          "price": 4.49,
+          "oldPrice": 4.99
+        },
+        {
+          "name": "LEITE COND. PIRACANJUBA / ITALAC 395G SEMIDESNATADO",
+          "detail": "Unidade",
+          "cat": "Geral",
+          "price": 6.49,
+          "oldPrice": 17.98
+        },
+        {
+          "name": "PÊSSEGO EM CALDA SCHRAMM 450G",
+          "detail": "un",
+          "cat": "Geral",
+          "price": 11.9
+        },
+        {
+          "name": "BAUDUCCO 140g",
+          "detail": "Unidade",
+          "cat": "Geral",
+          "price": 3.99,
+          "oldPrice": 4.59
+        },
+        {
+          "name": "CHOCOLATE WAFER LACTA BIS 100,8G",
+          "detail": "Unidade",
+          "cat": "Geral",
+          "price": 6.89,
+          "oldPrice": 7.98
+        },
+        {
+          "name": "BOMBOM LACTA FAVORITOS 250,6G/ GAROTO SORT. 220G/ NESTLÉ ESPECIALIDADES 220G",
+          "detail": "Unidade",
+          "cat": "Geral",
           "price": 12.9,
-          "oldPrice": 17.98,
-          "note": "Clube Sempre+."
+          "oldPrice": 15.98
+        },
+        {
+          "name": "CHOC. LACTA 80G",
+          "detail": "Unidade",
+          "cat": "Geral",
+          "price": 8.99,
+          "oldPrice": 9.98
+        },
+        {
+          "name": "CREME DE AVELÃ NUTELLA 350G",
+          "detail": "Unidade",
+          "cat": "Geral",
+          "price": 26.99,
+          "oldPrice": 38.99
+        },
+        {
+          "name": "BATATA CONGELADA BEM BRASIL 1,5KG TRAD.",
+          "detail": "Unidade",
+          "cat": "Geral",
+          "price": 23.9,
+          "oldPrice": 29.9
+        },
+        {
+          "name": "QUEIJO COALHO QUATÁ 300G",
+          "detail": "Unidade",
+          "cat": "Geral",
+          "price": 23.9,
+          "oldPrice": 26.9
+        },
+        {
+          "name": "SORVETE NESTLÉ TRADICIONAL 1,5L",
+          "detail": "Unidade",
+          "cat": "Geral",
+          "price": 21.9
+        },
+        {
+          "name": "SUCO LIFE 1,5L LARANJA",
+          "detail": "Unidade",
+          "cat": "Geral",
+          "price": 16.9
+        },
+        {
+          "name": "CAFÉ CABOCLO 500G",
+          "detail": "Unidade",
+          "cat": "Geral",
+          "price": 19.9,
+          "oldPrice": 32.9
+        },
+        {
+          "name": "AZEITE EXTRA VIRGEM POR. ANDORINHA 500ML UN Limite por cliente ARROZ TIPO 1 EMPÓRIO SÃO JOÃO 5KG",
+          "detail": "Unidade",
+          "cat": "Geral",
+          "price": 25.9
+        },
+        {
+          "name": "HOT WHEELS CARROS BASIC NOVO SORTID.",
+          "detail": "Unidade",
+          "cat": "Geral",
+          "price": 19.99,
+          "oldPrice": 23.9
+        },
+        {
+          "name": "FILTRO DE PAPEL MELITTA 103 30UN.",
+          "detail": "Unidade",
+          "cat": "Geral",
+          "price": 4.99,
+          "oldPrice": 6.99
+        },
+        {
+          "name": "ASSAD ALUM FACILITA&PRONTO 4000ML OVAL",
+          "detail": "Unidade",
+          "cat": "Geral",
+          "price": 7.99,
+          "oldPrice": 9.99
+        },
+        {
+          "name": "FOLHA DE ALUMÍNIO WYDA 30CMX7,5M CARVÃO JACARÉ 2,5KG",
+          "detail": "Unidade",
+          "cat": "Geral",
+          "price": 23.99,
+          "oldPrice": 26.9
+        },
+        {
+          "name": "DESODORANTE AEROSOL DOVE 150ML",
+          "detail": "Unidade",
+          "cat": "Geral",
+          "price": 17.9,
+          "oldPrice": 21.9
+        },
+        {
+          "name": "KIT SKALA SHAMPOO + CONDICIONADOR 325ML",
+          "detail": "Unidade",
+          "cat": "Geral",
+          "price": 17.9,
+          "oldPrice": 19.98
+        },
+        {
+          "name": "LAVA ROUPA EM PÓ TIXAN 2,2KG",
+          "detail": "Unidade",
+          "cat": "Geral",
+          "price": 18.9,
+          "oldPrice": 25.9
+        },
+        {
+          "name": "TOALHA PAPEL YURI FIT 50FLS 2 ROLOS",
+          "detail": "Unidade",
+          "cat": "Geral",
+          "price": 4.9,
+          "oldPrice": 6.99
+        },
+        {
+          "name": "PAPEL HIGIÊNICO F. DUPLA PERSONAL 20M L12 P11",
+          "detail": "Unidade",
+          "cat": "Geral",
+          "price": 15.9,
+          "oldPrice": 17.99
         }
       ]
     }
   ],
-  "flyerPageUrl": "https://semprevale.com.br/ofertas"
+  "flyerPageUrl": "https://semprevale.com.br/ofertas",
+  "updatedAt": "2026-12-22T18:55:44.547Z",
+  "extractionMethod": "pdf"
 }

@@ -1,6 +1,24 @@
 
 const SECTION_HEADER_PATTERN = /^(?:bebidas|mercearias|mercearia|a[cç]ougue(?:\s+e\s+peixaria)?|limpeza e perfumaria|bazar|hortifruti|padaria|higiene pessoal|congelados|frios e latic[ií]nios|latic[ií]nios e ovos)\s+/i;
 
+// Leading flyer payment/installment copy, accents optional. Bare "cartão"
+// and "3x1" stay: those are product words, not a payment clause.
+const PAYMENT_CLAUSE_PREFIX = /^(?:parcelad[oa](?:\s+(?:em|no|na)(?:\s+(?:\d+\s*x(?:\s*de)?|(?:no\s+)?cart[aãáà]o(?:\s+de\s+cr[eé]dito)?))?)?|em\s+\d+\s*x(?:\s*de)?|\d+\s*x\s*de|no\s+cart[aãáà]o(?:\s+de\s+cr[eé]dito)?|cart[aãáà]o\s+de\s+cr[eé]dito|no\s+cr[eé]dito)(?=$|[^\p{L}\p{N}])/iu;
+const LEADING_PUNCTUATION = /^[\s\p{P}\p{S}\p{C}]+/u;
+
+function stripLeadingPaymentClauses(name) {
+  let value = name;
+  for (;;) {
+    const next = value
+      .replace(LEADING_PUNCTUATION, "")
+      .replace(/^(?:ou|e)\s+/i, "")
+      .replace(PAYMENT_CLAUSE_PREFIX, "")
+      .trim();
+    if (next === value) return value;
+    value = next;
+  }
+}
+
 function stripSectionHeaders(name) {
   let value = name;
   for (;;) {
@@ -13,7 +31,7 @@ function stripSectionHeaders(name) {
 }
 
 export function cleanProductName(name) {
-  return stripSectionHeaders(
+  return stripLeadingPaymentClauses(stripSectionHeaders(
     name.replace(/\s+/g, " ")
       .replace(/^\d{1,2}\s+a\s+\d{1,2}\s+de\s+[a-zç]{3,}\.?\s+/i, "")
       .replace(/^a\s+mais\s+/i, "")
@@ -21,7 +39,7 @@ export function cleanProductName(name) {
       .replace(/^nesta (?:embalagem|oferta) a unid(?:e|ade)\.?\s+sai por\s*:?\s*/i, "")
       .replace(/^(?:ou|e)\s+/i, "")
       .replace(/\s+(?:ou|e)$/i, ""),
-  ).replace(/^[\s\p{P}\p{S}\p{C}]+|[\s·,/;\-\u2013\u2014\p{S}\p{C}]+$/gu, "").trim();
+  ).replace(/^[\s\p{P}\p{S}\p{C}]+|[\s·,/;\-\u2013\u2014\p{S}\p{C}]+$/gu, "").trim());
 }
 
 

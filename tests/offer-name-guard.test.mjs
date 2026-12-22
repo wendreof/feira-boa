@@ -14,6 +14,9 @@ test("presentationViolations flags every known flyer-junk class", () => {
     { name: "LIMPEZA E PERFUMARIA BAZAR DETERGENTE", detail: "500ML", note: "" },
     { name: "□ VINHO CHILENO", detail: "750ML", note: "" },
     { name: "Arroz Tipo 1", detail: "5KG", note: "Limite por cliente— —UN" },
+    { name: "No Cartão de Crédito Pernil Suíno", detail: "kg", note: "" },
+    { name: "Em 3xde", detail: "Unidade", note: "" },
+    { name: "no cartao Feijão Carioca", detail: "kg", note: "" },
   ];
   for (const offer of cases) {
     assert.ok(presentationViolations(offer).length > 0, `expected violations for ${JSON.stringify(offer)}`);
@@ -41,6 +44,9 @@ test("cleaned flyer offers satisfy the presentation guard", () => {
     { name: "TOALHA UMEDECIDA TROPOLINO PAGUE 100 LEVE 120 UNIDADES", brand: "", detail: "Unidade", note: "" },
     { name: "enquanto durarem os estoques. Salvo erros de impressão e digitação. Fotos meramente ilustrativas. BEBA COM MODERAÇÃO. Granola GRINGS", brand: "", detail: "250g", note: "" },
     { name: "enquanto durarem os estoques. Salvo erros de impressão e digitação. Fotos meramente ilustrativas. Consulte formas de pagamento na loja. PAGUE TAMBÉM COM PIX MAIS FACILIDADE PARA VOCÊ! Não vendemos bebidas alcoólicas para menores de 18 anos Lei nº 8.069 90. Art. 81 do Estatuto da Criança e do Adolescente. BEBA COM MODERAÇÃO. Granola GRINGS", brand: "", detail: "Unidade", note: "" },
+    { name: "No Cartão de Crédito Pernil Suíno c/ Couro e Osso", brand: "", detail: "kg", note: "" },
+    { name: "em 3 x de Feijão Carioca", brand: "", detail: "kg", note: "" },
+    { name: "- Parcelado no cartao Arroz Tipo 1", brand: "", detail: "5kg", note: "" },
   ];
   for (const source of dirtyOffers) {
     const cleaned = normalizeOfferPresentation(source);

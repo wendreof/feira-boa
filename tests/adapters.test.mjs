@@ -534,6 +534,61 @@ test("normalizeOfferPresentation strips promo prefixes, section headers and stra
   assert.equal(phantom.name, "");
 });
 
+test("normalizeOfferPresentation strips leading payment and installment clauses", () => {
+  const cases = [
+    ["No Cartão de Crédito Pernil Suíno c/ Couro e Osso", "Pernil Suíno c/ Couro e Osso"],
+    ["no cartao de credito Feijão Carioca", "Feijão Carioca"],
+    ["cartao de credito Arroz Tipo 1", "Arroz Tipo 1"],
+    ["NO CARTAO Leite Integral", "Leite Integral"],
+    ["no cartão Café Melitta", "Café Melitta"],
+    ["Em 3x de Açúcar Cristal", "Açúcar Cristal"],
+    ["em 3 x de Óleo de Soja", "Óleo de Soja"],
+    ["3x de Macarrão Renata", "Macarrão Renata"],
+    ["Em 3xde Panela Elétrica", "Panela Elétrica"],
+    ["em 3x Sabão em Pó", "Sabão em Pó"],
+    ["- Parcelado em 3x Molho de Tomate", "Molho de Tomate"],
+    ["• no cartao de credito Queijo Mussarela", "Queijo Mussarela"],
+    ["OU EM 3XDE Linguiça Toscana", "Linguiça Toscana"],
+  ];
+  for (const [dirty, expected] of cases) {
+    const offer = normalizeOfferPresentation({ name: dirty, brand: "", detail: "Unidade", note: "" });
+    assert.equal(offer.name, expected, dirty);
+  }
+});
+
+test("normalizeOfferPresentation drops names that are only payment copy", () => {
+  for (const dirty of ["Em 3xde", "OU EM 3XDE", "No Cartão de Crédito", "no cartao", "parcelado em 3x"]) {
+    const offer = normalizeOfferPresentation({ name: dirty, brand: "", detail: "Unidade", note: "" });
+    assert.equal(offer.name, "", dirty);
+  }
+});
+
+test("normalizeOfferPresentation keeps product names that only look like payment copy", () => {
+  const memory = normalizeOfferPresentation({
+    name: "Cartão de Memória 32GB",
+    brand: "",
+    detail: "Unidade",
+    note: "",
+  });
+  assert.match(memory.name, /Cartão de Memória/i);
+
+  const combo = normalizeOfferPresentation({
+    name: "Bisnaga 3x1 Catchup Mostarda Maionese",
+    brand: "",
+    detail: "Unidade",
+    note: "",
+  });
+  assert.match(combo.name, /3x1/);
+
+  const shampoo = normalizeOfferPresentation({
+    name: "Shampoo Head Shoulders 3x1",
+    brand: "",
+    detail: "Unidade",
+    note: "",
+  });
+  assert.match(shampoo.name, /3x1/);
+});
+
 test("normalizeOfferPresentation turns LV/PG codes into bundle notices", () => {
   const paper = normalizeOfferPresentation({
     name: "PAPEL HIGIÊNICO FOLHA DUPLA 30M MIMMO",

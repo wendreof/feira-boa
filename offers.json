@@ -2037,34 +2037,11 @@
       "sourceUrl": "https://bigbom.com.br/wp-content/uploads/2026/12/Big-Ofertas.pdf"
     },
     {
-      "id": "bigbom-ou-em-3xde-unidade-2026-12-22",
-      "store": "Big Bom",
-      "storeLogo": "logos/bigbom.png",
-      "branch": "Vila Zanetti · São João",
-      "name": "Em 3xde",
-      "detail": "Unidade",
-      "category": "Outros",
-      "department": "Outros",
-      "productType": "Outros",
-      "productTypes": [
-        "Outros"
-      ],
-      "price": 33.3,
-      "previousPrice": null,
-      "icon": "🏷️",
-      "tone": "#edf4e9",
-      "note": "",
-      "validFrom": "2026-12-22",
-      "validTo": "2026-12-27",
-      "source": "Folheto oficial · São João da Boa Vista",
-      "sourceUrl": "https://bigbom.com.br/wp-content/uploads/2026/12/Big-Ofertas.pdf"
-    },
-    {
       "id": "bigbom-no-cartao-de-credito-pernil-suino-c-couro-e-osso-kg-2026-12-22",
       "store": "Big Bom",
       "storeLogo": "logos/bigbom.png",
       "branch": "Vila Zanetti · São João",
-      "name": "No Cartão de Crédito Pernil Suíno c/ Couro e Osso",
+      "name": "Pernil Suíno c/ Couro e Osso",
       "detail": "kg",
       "category": "Açougue e peixaria",
       "department": "Açougue e peixaria",

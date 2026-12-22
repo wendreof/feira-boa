@@ -1,7 +1,7 @@
 /**
  * Guardrail de apresentação: confere se o nome/detalhe/aviso publicado ainda
  * carrega texto de folheto (banner de validade, promoção "pague:", código de
- * combo LV/PG, título de seção, símbolo solto, limite corrompido). Se um novo
+ * combo LV/PG, título de seção, cláusula de pagamento/parcela, símbolo solto, limite corrompido). Se um novo
  * folheto trouxer uma variante fora do limpo-padrão, o build falha em vez de
  * publicar a oferta suja — e o padrão novo entra no limpo-padrão.
  */
@@ -17,6 +17,7 @@ const TEXT_JUNK = [
   ["bundle promo", /\bleve\s*\d+.*\bpague|\bpague\s*\d+.*\bleve\s*\d+|\bcompre\s*\d+\s*unids?\b/i],
   ["section header", SECTION_HEADER_PREFIX],
   ["leading symbol", /^[^\p{L}\p{N}]/u],
+  ["payment clause", /^(?:(?:ou|e)\s+)?(?:parcelad[oa]\b|em\s+\d+\s*x|\d+\s*x\s*de|no\s+cart[aãáà]o\b|cart[aãáà]o\s+de\s+cr[eé]dito\b|no\s+cr[eé]dito\b)/i],
 ];
 
 /**

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T01:42:09.659Z",
+  "updatedAt": "2026-12-22T01:10:41.942Z",
   "current": [
     {
       "role": "current",
@@ -33,7 +33,7 @@
       "storeId": "fortemix",
       "storeName": "Forte Mix",
       "branch": "Rede Forte · SJBV e região",
-      "fetchedAt": "2026-12-21T01:42:09.659Z",
+      "fetchedAt": "2026-12-22T01:10:41.942Z",
       "supersededAt": null,
       "offerCount": 61,
       "status": "ok",
@@ -46,12 +46,12 @@
       "storeId": "paguemenos",
       "storeName": "Pague Menos",
       "branch": "Loja 33 · Jardim Santo André",
-      "fetchedAt": "2026-12-21T01:39:47.417Z",
+      "fetchedAt": "2026-12-22T01:08:19.237Z",
       "supersededAt": null,
-      "offerCount": 67,
+      "offerCount": 68,
       "status": "ok",
-      "validFrom": "2026-12-14",
-      "validTo": "2026-12-20",
+      "validFrom": "2026-12-21",
+      "validTo": "2026-12-27",
       "sourceUrl": "https://www.superpaguemenos.com.br/ofertas?productclusterids=161&fuzzy=0&operator=and&facets=productclusterids%2Cfuzzy%2Coperator&sort=score_desc&page=0"
     },
     {
@@ -72,12 +72,12 @@
       "storeId": "spani",
       "storeName": "Spani Atacadista",
       "branch": "São João da Boa Vista · Jardim das Flores",
-      "fetchedAt": "2026-12-21T01:42:09.624Z",
+      "fetchedAt": "2026-12-22T01:10:41.899Z",
       "supersededAt": null,
-      "offerCount": 2710,
+      "offerCount": 2716,
       "status": "ok",
-      "validFrom": "2026-12-14",
-      "validTo": "2026-12-20",
+      "validFrom": "2026-12-21",
+      "validTo": "2026-12-27",
       "sourceUrl": "https://www.spanionline.com.br/ofertas"
     },
     {
@@ -85,11 +85,11 @@
       "storeId": "spasso",
       "storeName": "Spasso Sabores",
       "branch": "Av. Dr. Durval Nicolau, 1572 · São João",
-      "fetchedAt": "2026-12-21T01:39:49.890Z",
+      "fetchedAt": "2026-12-22T01:08:21.458Z",
       "supersededAt": null,
       "offerCount": 268,
       "status": "ok",
-      "validFrom": "2026-12-14",
+      "validFrom": "2026-12-21",
       "validTo": "2026-12-26",
       "sourceUrl": "https://spassosabores.com.br/ofertas-sao-joao/"
     }
@@ -139,12 +139,12 @@
       "storeId": "paguemenos",
       "storeName": "Pague Menos",
       "branch": "Loja 33 · Jardim Santo André",
-      "fetchedAt": "2026-12-09T23:55:07.635Z",
-      "supersededAt": "2026-12-16T03:30:07.267Z",
-      "offerCount": 68,
+      "fetchedAt": "2026-12-21T01:39:47.417Z",
+      "supersededAt": "2026-12-22T01:08:19.237Z",
+      "offerCount": 67,
       "status": "ok",
-      "validFrom": "2026-12-07",
-      "validTo": "2026-12-13",
+      "validFrom": "2026-12-14",
+      "validTo": "2026-12-20",
       "sourceUrl": "https://www.superpaguemenos.com.br/ofertas?productclusterids=161&fuzzy=0&operator=and&facets=productclusterids%2Cfuzzy%2Coperator&sort=score_desc&page=0"
     },
     {
@@ -165,12 +165,12 @@
       "storeId": "spani",
       "storeName": "Spani Atacadista",
       "branch": "São João da Boa Vista · Jardim das Flores",
-      "fetchedAt": "2026-12-07T00:00:19.578Z",
-      "supersededAt": "2026-12-07T22:35:05.488Z",
-      "offerCount": 2685,
+      "fetchedAt": "2026-12-21T01:42:09.624Z",
+      "supersededAt": "2026-12-22T01:10:41.900Z",
+      "offerCount": 2710,
       "status": "ok",
-      "validFrom": "2026-11-30",
-      "validTo": "2026-12-06",
+      "validFrom": "2026-12-14",
+      "validTo": "2026-12-20",
       "sourceUrl": "https://www.spanionline.com.br/ofertas"
     },
     {
@@ -178,12 +178,12 @@
       "storeId": "spasso",
       "storeName": "Spasso Sabores",
       "branch": "Av. Dr. Durval Nicolau, 1572 · São João",
-      "fetchedAt": "2026-12-18T23:58:01.495Z",
-      "supersededAt": "2026-12-19T14:49:03.114Z",
+      "fetchedAt": "2026-12-21T01:39:49.890Z",
+      "supersededAt": "2026-12-22T01:08:21.458Z",
       "offerCount": 268,
       "status": "ok",
       "validFrom": "2026-12-14",
-      "validTo": "2026-12-19",
+      "validTo": "2026-12-26",
       "sourceUrl": "https://spassosabores.com.br/ofertas-sao-joao/"
     }
   ]

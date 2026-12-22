@@ -6,44 +6,301 @@
       "to": "2026-12-09",
       "label": "Super Feirão",
       "offers": [
-        { "name": "Laranja Pêra Graúda", "detail": "kg", "cat": "Hortifruti", "price": 1.99, "oldPrice": 5.99, "note": "Clube Sempre+. Limite 10 kg por cliente." },
-        { "name": "Batata Monalisa", "detail": "kg", "cat": "Hortifruti", "price": 4.99, "oldPrice": 7.99, "note": "Clube Sempre+. Limite 5 kg por cliente." },
-        { "name": "Pêssego Graúdo Premium", "detail": "kg", "cat": "Hortifruti", "price": 8.99, "oldPrice": 14.98, "note": "Clube Sempre+. Limite 5 kg por cliente." },
-        { "name": "Ovos Brancos Casagrande", "detail": "c/ 20 un.", "cat": "Mercearia", "price": 10.98, "oldPrice": 15.98, "note": "Clube Sempre+." },
-        { "name": "Ovos Vermelhos São Caipira", "detail": "10 un.", "cat": "Mercearia", "price": 9.98, "oldPrice": 13.98, "note": "Clube Sempre+." },
-        { "name": "Banana Nanica", "detail": "kg", "cat": "Hortifruti", "price": 3.99, "oldPrice": 7.99, "note": "Clube Sempre+." },
-        { "name": "Manga Palmer", "detail": "kg", "cat": "Hortifruti", "price": 4.99, "oldPrice": 7.99, "note": "Clube Sempre+." },
-        { "name": "Melão Amarelo", "detail": "kg", "cat": "Hortifruti", "price": 5.99, "oldPrice": 7.99, "note": "Clube Sempre+." },
-        { "name": "Limão Tahiti", "detail": "kg", "cat": "Hortifruti", "price": 5.99, "oldPrice": 15.98, "note": "Clube Sempre+." },
-        { "name": "Manga Tomy", "detail": "kg", "cat": "Hortifruti", "price": 6.99, "note": "Clube Sempre+." },
-        { "name": "Abacaxi Pérola", "detail": "un.", "cat": "Hortifruti", "price": 7.99, "oldPrice": 11.98, "note": "Clube Sempre+." },
-        { "name": "Banana Prata", "detail": "kg", "cat": "Hortifruti", "price": 9.98, "oldPrice": 11.98, "note": "Clube Sempre+." },
-        { "name": "Maçã Fuji Graúda", "detail": "kg", "cat": "Hortifruti", "price": 9.98, "oldPrice": 12.98, "note": "Clube Sempre+." },
-        { "name": "Ameixa BDJ", "detail": "500g", "cat": "Hortifruti", "price": 6.99, "oldPrice": 9.98, "note": "Clube Sempre+." },
-        { "name": "Uva Verde sem Semente", "detail": "500g", "cat": "Hortifruti", "price": 12.98, "oldPrice": 14.98, "note": "Clube Sempre+." },
-        { "name": "Alho", "detail": "100g granel", "cat": "Hortifruti", "price": 2.99, "oldPrice": 3.69, "note": "Clube Sempre+." },
-        { "name": "Chuchu", "detail": "kg", "cat": "Hortifruti", "price": 2.99, "oldPrice": 4.99, "note": "Clube Sempre+." },
-        { "name": "Abóbora Cabotiá", "detail": "kg", "cat": "Hortifruti", "price": 3.99, "oldPrice": 4.99, "note": "Clube Sempre+." },
-        { "name": "Cenoura", "detail": "kg", "cat": "Hortifruti", "price": 4.99, "oldPrice": 5.99, "note": "Clube Sempre+." },
-        { "name": "Tomate Grape BDJ", "detail": "180g", "cat": "Hortifruti", "price": 5.99, "oldPrice": 8.99, "note": "Clube Sempre+." },
-        { "name": "Abobrinha Brasileira", "detail": "kg", "cat": "Hortifruti", "price": 5.99, "oldPrice": 12.98, "note": "Clube Sempre+." },
-        { "name": "Pepino Japonês", "detail": "kg", "cat": "Hortifruti", "price": 6.99, "oldPrice": 7.99, "note": "Clube Sempre+." },
-        { "name": "Berinjela", "detail": "kg", "cat": "Hortifruti", "price": 7.99, "oldPrice": 10.98, "note": "Clube Sempre+." },
-        { "name": "Panceta Suína Congelada", "detail": "kg a granel", "cat": "Açougue", "price": 19.98, "note": "Clube Sempre+." },
-        { "name": "Filezinho de Frango Seara / Ad'oro Soltinhos", "detail": "1kg", "cat": "Açougue", "price": 17.98, "oldPrice": 23.98, "note": "Clube Sempre+." },
-        { "name": "Posta de Tilápia Aurora", "detail": "800g", "cat": "Açougue", "price": 25.9, "oldPrice": 29.98, "note": "Clube Sempre+." },
-        { "name": "Ave Fiesta Seara Temperada", "detail": "kg", "cat": "Açougue", "price": 24.9, "oldPrice": 27.9, "note": "Clube Sempre+." },
-        { "name": "Acém / Peito Bovino Pedaço / Moído", "detail": "kg a granel", "cat": "Açougue", "price": 37.9, "note": "Clube Sempre+." },
-        { "name": "Linguiça Toscana Perdigão / Nabrasa", "detail": "kg a granel", "cat": "Açougue", "price": 19.9, "oldPrice": 27.9, "note": "Clube Sempre+." },
-        { "name": "Presunto Seara s/ Capa", "detail": "100g", "cat": "Frios", "price": 2.79, "oldPrice": 3.99, "note": "Clube Sempre+." },
-        { "name": "Queijo Mussarela Aurora", "detail": "150g fatiado", "cat": "Frios", "price": 9.9, "oldPrice": 12.98, "note": "Clube Sempre+." },
-        { "name": "Tender Bolinha Estrela", "detail": "kg", "cat": "Frios", "price": 44.9, "oldPrice": 49.9, "note": "Clube Sempre+." },
-        { "name": "Big Chicken Perdigão Queijo", "detail": "1kg", "cat": "Frios", "price": 29.9, "oldPrice": 39.9, "note": "Clube Sempre+. Exceto loja 15-34." },
-        { "name": "Margarina Delícia", "detail": "500g", "cat": "Laticínios", "price": 6.99, "oldPrice": 8.99, "note": "Clube Sempre+." },
-        { "name": "Creme de Leite Quatá", "detail": "180g", "cat": "Laticínios", "price": 6.99, "oldPrice": 8.99, "note": "Clube Sempre+." },
-        { "name": "Leite Fermentado Patati Patatá", "detail": "450g sabores", "cat": "Laticínios", "price": 4.99, "oldPrice": 6.99, "note": "Clube Sempre+." },
-        { "name": "Iogurte Líquido Vigor", "detail": "1150g", "cat": "Laticínios", "price": 12.9, "oldPrice": 17.98, "note": "Clube Sempre+." }
+        {
+          "name": "Laranja Pêra Graúda",
+          "detail": "kg",
+          "cat": "Hortifruti",
+          "price": 1.99,
+          "oldPrice": 5.99,
+          "note": "Clube Sempre+. Limite 10 kg por cliente."
+        },
+        {
+          "name": "Batata Monalisa",
+          "detail": "kg",
+          "cat": "Hortifruti",
+          "price": 4.99,
+          "oldPrice": 7.99,
+          "note": "Clube Sempre+. Limite 5 kg por cliente."
+        },
+        {
+          "name": "Pêssego Graúdo Premium",
+          "detail": "kg",
+          "cat": "Hortifruti",
+          "price": 8.99,
+          "oldPrice": 14.98,
+          "note": "Clube Sempre+. Limite 5 kg por cliente."
+        },
+        {
+          "name": "Ovos Brancos Casagrande",
+          "detail": "c/ 20 un.",
+          "cat": "Mercearia",
+          "price": 10.98,
+          "oldPrice": 15.98,
+          "note": "Clube Sempre+."
+        },
+        {
+          "name": "Ovos Vermelhos São Caipira",
+          "detail": "10 un.",
+          "cat": "Mercearia",
+          "price": 9.98,
+          "oldPrice": 13.98,
+          "note": "Clube Sempre+."
+        },
+        {
+          "name": "Banana Nanica",
+          "detail": "kg",
+          "cat": "Hortifruti",
+          "price": 3.99,
+          "oldPrice": 7.99,
+          "note": "Clube Sempre+."
+        },
+        {
+          "name": "Manga Palmer",
+          "detail": "kg",
+          "cat": "Hortifruti",
+          "price": 4.99,
+          "oldPrice": 7.99,
+          "note": "Clube Sempre+."
+        },
+        {
+          "name": "Melão Amarelo",
+          "detail": "kg",
+          "cat": "Hortifruti",
+          "price": 5.99,
+          "oldPrice": 7.99,
+          "note": "Clube Sempre+."
+        },
+        {
+          "name": "Limão Tahiti",
+          "detail": "kg",
+          "cat": "Hortifruti",
+          "price": 5.99,
+          "oldPrice": 15.98,
+          "note": "Clube Sempre+."
+        },
+        {
+          "name": "Manga Tomy",
+          "detail": "kg",
+          "cat": "Hortifruti",
+          "price": 6.99,
+          "note": "Clube Sempre+."
+        },
+        {
+          "name": "Abacaxi Pérola",
+          "detail": "un.",
+          "cat": "Hortifruti",
+          "price": 7.99,
+          "oldPrice": 11.98,
+          "note": "Clube Sempre+."
+        },
+        {
+          "name": "Banana Prata",
+          "detail": "kg",
+          "cat": "Hortifruti",
+          "price": 9.98,
+          "oldPrice": 11.98,
+          "note": "Clube Sempre+."
+        },
+        {
+          "name": "Maçã Fuji Graúda",
+          "detail": "kg",
+          "cat": "Hortifruti",
+          "price": 9.98,
+          "oldPrice": 12.98,
+          "note": "Clube Sempre+."
+        },
+        {
+          "name": "Ameixa BDJ",
+          "detail": "500g",
+          "cat": "Hortifruti",
+          "price": 6.99,
+          "oldPrice": 9.98,
+          "note": "Clube Sempre+."
+        },
+        {
+          "name": "Uva Verde sem Semente",
+          "detail": "500g",
+          "cat": "Hortifruti",
+          "price": 12.98,
+          "oldPrice": 14.98,
+          "note": "Clube Sempre+."
+        },
+        {
+          "name": "Alho",
+          "detail": "100g granel",
+          "cat": "Hortifruti",
+          "price": 2.99,
+          "oldPrice": 3.69,
+          "note": "Clube Sempre+."
+        },
+        {
+          "name": "Chuchu",
+          "detail": "kg",
+          "cat": "Hortifruti",
+          "price": 2.99,
+          "oldPrice": 4.99,
+          "note": "Clube Sempre+."
+        },
+        {
+          "name": "Abóbora Cabotiá",
+          "detail": "kg",
+          "cat": "Hortifruti",
+          "price": 3.99,
+          "oldPrice": 4.99,
+          "note": "Clube Sempre+."
+        },
+        {
+          "name": "Cenoura",
+          "detail": "kg",
+          "cat": "Hortifruti",
+          "price": 4.99,
+          "oldPrice": 5.99,
+          "note": "Clube Sempre+."
+        },
+        {
+          "name": "Tomate Grape BDJ",
+          "detail": "180g",
+          "cat": "Hortifruti",
+          "price": 5.99,
+          "oldPrice": 8.99,
+          "note": "Clube Sempre+."
+        },
+        {
+          "name": "Abobrinha Brasileira",
+          "detail": "kg",
+          "cat": "Hortifruti",
+          "price": 5.99,
+          "oldPrice": 12.98,
+          "note": "Clube Sempre+."
+        },
+        {
+          "name": "Pepino Japonês",
+          "detail": "kg",
+          "cat": "Hortifruti",
+          "price": 6.99,
+          "oldPrice": 7.99,
+          "note": "Clube Sempre+."
+        },
+        {
+          "name": "Berinjela",
+          "detail": "kg",
+          "cat": "Hortifruti",
+          "price": 7.99,
+          "oldPrice": 10.98,
+          "note": "Clube Sempre+."
+        },
+        {
+          "name": "Panceta Suína Congelada",
+          "detail": "kg a granel",
+          "cat": "Açougue",
+          "price": 19.98,
+          "note": "Clube Sempre+."
+        },
+        {
+          "name": "Filezinho de Frango Seara / Ad'oro Soltinhos",
+          "detail": "1kg",
+          "cat": "Açougue",
+          "price": 17.98,
+          "oldPrice": 23.98,
+          "note": "Clube Sempre+."
+        },
+        {
+          "name": "Posta de Tilápia Aurora",
+          "detail": "800g",
+          "cat": "Açougue",
+          "price": 25.9,
+          "oldPrice": 29.98,
+          "note": "Clube Sempre+."
+        },
+        {
+          "name": "Ave Fiesta Seara Temperada",
+          "detail": "kg",
+          "cat": "Açougue",
+          "price": 24.9,
+          "oldPrice": 27.9,
+          "note": "Clube Sempre+."
+        },
+        {
+          "name": "Acém / Peito Bovino Pedaço / Moído",
+          "detail": "kg a granel",
+          "cat": "Açougue",
+          "price": 37.9,
+          "note": "Clube Sempre+."
+        },
+        {
+          "name": "Linguiça Toscana Perdigão / Nabrasa",
+          "detail": "kg a granel",
+          "cat": "Açougue",
+          "price": 19.9,
+          "oldPrice": 27.9,
+          "note": "Clube Sempre+."
+        },
+        {
+          "name": "Presunto Seara s/ Capa",
+          "detail": "100g",
+          "cat": "Frios",
+          "price": 2.79,
+          "oldPrice": 3.99,
+          "note": "Clube Sempre+."
+        },
+        {
+          "name": "Queijo Mussarela Aurora",
+          "detail": "150g fatiado",
+          "cat": "Frios",
+          "price": 9.9,
+          "oldPrice": 12.98,
+          "note": "Clube Sempre+."
+        },
+        {
+          "name": "Tender Bolinha Estrela",
+          "detail": "kg",
+          "cat": "Frios",
+          "price": 44.9,
+          "oldPrice": 49.9,
+          "note": "Clube Sempre+."
+        },
+        {
+          "name": "Big Chicken Perdigão Queijo",
+          "detail": "1kg",
+          "cat": "Frios",
+          "price": 29.9,
+          "oldPrice": 39.9,
+          "note": "Clube Sempre+. Exceto loja 15-34."
+        },
+        {
+          "name": "Margarina Delícia",
+          "detail": "500g",
+          "cat": "Laticínios",
+          "price": 6.99,
+          "oldPrice": 8.99,
+          "note": "Clube Sempre+."
+        },
+        {
+          "name": "Creme de Leite Quatá",
+          "detail": "180g",
+          "cat": "Laticínios",
+          "price": 6.99,
+          "oldPrice": 8.99,
+          "note": "Clube Sempre+."
+        },
+        {
+          "name": "Leite Fermentado Patati Patatá",
+          "detail": "450g sabores",
+          "cat": "Laticínios",
+          "price": 4.99,
+          "oldPrice": 6.99,
+          "note": "Clube Sempre+."
+        },
+        {
+          "name": "Iogurte Líquido Vigor",
+          "detail": "1150g",
+          "cat": "Laticínios",
+          "price": 12.9,
+          "oldPrice": 17.98,
+          "note": "Clube Sempre+."
+        }
       ]
     }
-  ]
+  ],
+  "flyerPageUrl": "https://semprevale.com.br/ofertas"
 }

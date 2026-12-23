@@ -30,6 +30,8 @@ export function normalizeOfferNote(value) {
     if (/^oferta do açougue/i.test(part)) return `Oferta do açougue${part.slice("Oferta do açougue".length)}`;
     const partLimit = formatLimitNote(part);
     if (partLimit) return partLimit;
+    const bareLimit = part.match(/^limite de (\d+(?:[.,]\d+)?) por cliente$/i);
+    if (bareLimit) return `Limite de ${bareLimit[1].replace(".", ",")} por cliente`;
     // Extrato corrompido pelo PDF (ex.: "Limite por cliente— —UN"): sem
     // quantidade não há aviso útil, então some em vez de publicar lixo.
     if (/^limite\b/i.test(part)) return "";

@@ -1,5 +1,5 @@
 import { BRAND_CANONICAL_NAMES, mergeBrandIntoName, normalizeForMatch } from "./brands.mjs";
-import { cleanProductName, expandDetailUnits, extractNameQuantity, joinDetailQuantity, normalizeProductNameCase, takeValidityBanner } from "./product-name.mjs";
+import { cleanProductName, expandDetailUnits, extractNameQuantity, joinDetailQuantity, normalizeProductNameCase, takeFirstGluedProduct, takeLimitFromName, takeValidityBanner } from "./product-name.mjs";
 import { extractBundleCodes, normalizeOfferNote } from "./offer-note.mjs";
 
 /**
@@ -13,14 +13,17 @@ export function normalizeOfferPresentation(offer) {
   const originalBrand = String(brand ?? "").replace(/\s+/g, " ").trim();
 
   const banner = takeValidityBanner(originalName);
+  const glued = takeFirstGluedProduct(banner.name);
+  const limit = takeLimitFromName(glued.name);
   const detailBundle = extractBundleCodes(String(source.detail ?? ""));
-  const nameBundle = extractBundleCodes(banner.name, detailBundle.text);
+  const nameBundle = extractBundleCodes(limit.name, detailBundle.text);
   const canonicalBrand = BRAND_CANONICAL_NAMES.get(normalizeForMatch(originalBrand)) ?? originalBrand;
   const quantity = extractNameQuantity(cleanProductName(nameBundle.text), detailBundle.text || "Unidade");
   const baseName = normalizeProductNameCase(quantity.name);
 
   const note = [
     normalizeOfferNote(source.note),
+    limit.note,
     ...nameBundle.notes,
     ...detailBundle.notes,
   ].filter(Boolean).join(" · ");

@@ -1,4 +1,6 @@
 
+import { decodeHtmlEntities } from "./html-entities.mjs";
+
 const SECTION_HEADER_PATTERN = /^(?:bebidas|mercearias|mercearia|a[cç]ougue(?:\s+e\s+peixaria)?|limpeza e perfumaria|bazar|hortifruti|padaria|higiene pessoal|congelados|frios e latic[ií]nios|latic[ií]nios e ovos)\s+/i;
 
 // Leading flyer payment/installment copy, accents optional. Bare "cartão"
@@ -30,13 +32,65 @@ function stripSectionHeaders(name) {
   }
 }
 
+const CTA_PREFIX = /^clique aqui\b[\s\S]*?(?:whatsapp!?\s*)/i;
+const SLOGAN_PREFIX = /^feito com amor e carinho\s+/i;
+
+function unglueAmpersand(name) {
+  return name.replace(/(\p{L}{3,})&(\p{L}{3,})/gu, "$1 & $2");
+}
+
+function stripFlyerChrome(name) {
+  let value = name.replace(SLOGAN_PREFIX, "").trim();
+  if (CTA_PREFIX.test(value)) value = value.replace(CTA_PREFIX, "").trim();
+  if (/^clique aqui\b/i.test(value)) return "";
+  return value;
+}
+
+/**
+ * Se o nome cola dois produtos em volta de "Limite por cliente", fica só o
+ * primeiro. Publicar os dois como um item esconde preço e identidade.
+ */
+export function takeFirstGluedProduct(name) {
+  const match = String(name ?? "").match(/^(.*?)\s+limite por cliente\s+(.+)$/i);
+  if (!match) return { name: String(name ?? ""), glued: false };
+  const rest = match[2].trim();
+  if (!rest || /^\d/.test(rest)) return { name: String(name ?? ""), glued: false };
+  return { name: match[1].trim(), glued: true };
+}
+
+export function takeLimitFromName(name) {
+  const value = String(name ?? "").replace(/\s+/g, " ").trim();
+  const leading = value.match(/^limite por cliente(?:\s+\d+(?:[.,]\d+)?)?(?:\s*(?:kg|g|un\.?|unid\.?|unidade?s?))?\s+(.+)$/i);
+  if (leading) return takeLimitFromName(leading[1]);
+  const match = value.match(/^(.*?)\s+limite por cliente(?:\s+(\d+(?:[.,]\d+)?))?(?:\s*(kg|g|un\.?|unid\.?|unidade?s?))?\s*$/i);
+  if (!match) return { name: value, note: "" };
+  const quantity = match[2];
+  const unit = (match[3] ?? "").toLowerCase().replace(".", "");
+  let note = "";
+  if (quantity) {
+    const unitLabel = unit === "kg" || unit === "g"
+      ? unit
+      : !unit || unit === "un" || unit.startsWith("unid")
+        ? (Number(quantity.replace(",", ".")) === 1 ? "unidade" : "unidades")
+        : unit;
+    note = unit ? `Limite de ${quantity} ${unitLabel} por cliente` : `Limite de ${quantity} por cliente`;
+  }
+  return { name: match[1].replace(/\s+(?:kg|g)$/i, "").trim(), note };
+}
+
 export function cleanProductName(name) {
+  const decoded = unglueAmpersand(decodeHtmlEntities(String(name ?? "")));
+  const withoutChrome = stripFlyerChrome(decoded.replace(/\s+/g, " ").trim());
+  if (!withoutChrome) return "";
   return stripLeadingPaymentClauses(stripSectionHeaders(
-    name.replace(/\s+/g, " ")
+    withoutChrome
       .replace(/^\d{1,2}\s+a\s+\d{1,2}\s+de\s+[a-zç]{3,}\.?\s+/i, "")
       .replace(/^a\s+mais\s+/i, "")
       .replace(/^(?:a\s*partir\s*de\s*)?(?:\d+\s*)?unidades?\s*,?\s*pague\s*:?\s*(?:r\$\s*)?(?:\d+(?:[.,]\d+)?\s*)?/i, "")
       .replace(/^nesta (?:embalagem|oferta) a unid(?:e|ade)\.?\s+sai por\s*:?\s*/i, "")
+      .replace(/\s+por\.\s+/gi, " ")
+      .replace(/\s+un\.?(?=\s|$)/gi, " ")
+      .replace(/\s+un\.?$/i, "")
       .replace(/^(?:ou|e)\s+/i, "")
       .replace(/\s+(?:ou|e)$/i, ""),
   ).replace(/^[\s\p{P}\p{S}\p{C}]+|[\s·,/;\-\u2013\u2014\p{S}\p{C}]+$/gu, "").trim());

@@ -1306,34 +1306,6 @@
       ]
     },
     {
-      "id": "spasso-ovos-sabor-ovo-sabor-ovo-20-unidades-11-98-2-3",
-      "store": "Spasso Sabores",
-      "storeLogo": "logos/spasso.png",
-      "branch": "Av. Dr. Durval Nicolau, 1572 · São João",
-      "name": "Ovos Sabor Ovo",
-      "detail": "20 unidades",
-      "category": "Mercearia",
-      "department": "Mercearia",
-      "productType": "Ovos",
-      "productTypes": [
-        "Ovos"
-      ],
-      "storeCategory": "Hortifruti",
-      "price": 11.98,
-      "previousPrice": null,
-      "icon": "🥚",
-      "tone": "#edf4e9",
-      "note": "",
-      "validFrom": "2026-12-21",
-      "validTo": "2026-12-26",
-      "source": "Folheto oficial · Loja São João",
-      "sourceUrl": "https://spassosabores.com.br/ofertas-sao-joao/",
-      "validWeekdays": [
-        2,
-        3
-      ]
-    },
-    {
       "id": "spasso-uva-red-globe-500g-12-98-2-3",
       "store": "Spasso Sabores",
       "storeLogo": "logos/spasso.png",

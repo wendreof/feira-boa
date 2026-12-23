@@ -23,7 +23,8 @@
           "name": "PERNIL SUÍNO C/ OSSO CONG. PURURUCA",
           "detail": "kg",
           "cat": "Geral",
-          "price": 11.9
+          "price": 11.9,
+          "note": "Limite de 10 kg por cliente"
         },
         {
           "name": "CONTRAFILE BOVINO ESTRELA / MULT BEEF PEÇA A VACUO",
@@ -33,10 +34,11 @@
           "oldPrice": 64.9
         },
         {
-          "name": "CONTRAFILE BOVINO C/ OSSO (BISTECÃO) KG Limite por cliente 10",
-          "detail": "Unidade",
+          "name": "CONTRAFILE BOVINO C/ OSSO (BISTECÃO)",
+          "detail": "kg",
           "cat": "Geral",
-          "price": 39.9
+          "price": 39.9,
+          "note": "Limite de 10 por cliente"
         },
         {
           "name": "KG LAGARTO BOVINO ESTRELA KG VACUO",
@@ -71,9 +73,10 @@
         },
         {
           "name": "CERVEJA LAGER AMSTEL 350ML",
-          "detail": "un",
+          "detail": "Unidade",
           "cat": "Geral",
-          "price": 2.99
+          "price": 2.99,
+          "note": "Limite de 36 un por cliente"
         },
         {
           "name": "CERVEJA PURO MALTE 3.0 350ML",
@@ -84,9 +87,10 @@
         },
         {
           "name": "REFRIGERANTE COCA COLA 2L",
-          "detail": "un",
+          "detail": "Unidade",
           "cat": "Geral",
-          "price": 8.99
+          "price": 8.99,
+          "note": "Limite de 6 un por cliente"
         },
         {
           "name": "ENERGÉTICO MONSTER ENERGY 473ML",
@@ -107,7 +111,8 @@
           "detail": "Unidade",
           "cat": "Geral",
           "price": 17.9,
-          "oldPrice": 21.9
+          "oldPrice": 21.9,
+          "note": "Limite de 2 un por cliente"
         },
         {
           "name": "WHISKY ESCOCÊS JOHNNIE WALKER RED LABEL 1L",
@@ -162,15 +167,22 @@
           "name": "AMEIXA SECA S/CAROÇO CADA 100G",
           "detail": "Unidade",
           "cat": "Geral",
-          "price": 3.39,
-          "oldPrice": 3.99
+          "price": 4.99,
+          "oldPrice": 5.99
         },
         {
-          "name": "UVA PASSA PRETA S/S CADA 100G TÂMARA C/ CAROÇO BDJA 200G",
-          "detail": "Unidade",
+          "name": "TÂMARA C/CAROÇO BDJA 200",
+          "detail": "g",
           "cat": "Geral",
           "price": 7.99,
           "oldPrice": 9.98
+        },
+        {
+          "name": "UVA PASSA PRETA S/S CADA 100",
+          "detail": "g",
+          "cat": "Geral",
+          "price": 3.39,
+          "oldPrice": 3.99
         },
         {
           "name": "MAÇÃ FUJI GRAUDA",
@@ -187,17 +199,24 @@
         },
         {
           "name": "ABACAXI PÉROLA GRAÚDO",
-          "detail": "un.",
+          "detail": "Unidade",
           "cat": "Geral",
-          "price": 2.99,
-          "oldPrice": 3.69
+          "price": 10.98,
+          "oldPrice": 12.98
         },
         {
-          "name": "ALHO CADA 100G GRANEL MELÃO AMARELO",
+          "name": "MELÃO AMARELO",
           "detail": "kg",
           "cat": "Geral",
           "price": 6.99,
           "oldPrice": 7.99
+        },
+        {
+          "name": "ALHO CADA 100 G GRANEL",
+          "detail": "Unidade",
+          "cat": "Geral",
+          "price": 2.99,
+          "oldPrice": 3.69
         },
         {
           "name": "MANGA PALMER",
@@ -239,7 +258,8 @@
           "detail": "kg",
           "cat": "Geral",
           "price": 2.99,
-          "oldPrice": 7.99
+          "oldPrice": 7.99,
+          "note": "Limite de 5 kg por cliente"
         },
         {
           "name": "AMEIXA VERMELHA",
@@ -326,12 +346,12 @@
         },
         {
           "name": "PÊSSEGO EM CALDA SCHRAMM 450G",
-          "detail": "un",
+          "detail": "Unidade",
           "cat": "Geral",
           "price": 11.9
         },
         {
-          "name": "BAUDUCCO 140g",
+          "name": "BISCOITO WAFER BAUDUCCO 140g",
           "detail": "Unidade",
           "cat": "Geral",
           "price": 3.99,
@@ -399,7 +419,13 @@
           "oldPrice": 32.9
         },
         {
-          "name": "AZEITE EXTRA VIRGEM POR. ANDORINHA 500ML UN Limite por cliente ARROZ TIPO 1 EMPÓRIO SÃO JOÃO 5KG",
+          "name": "AZEITE EXTRA VIRGEM ANDORINHA 500ML",
+          "detail": "Unidade",
+          "cat": "Geral",
+          "price": 25.9
+        },
+        {
+          "name": "ARROZ TIPO 1 EMPÓRIO SÃO JOÃO 5KG",
           "detail": "Unidade",
           "cat": "Geral",
           "price": 25.9
@@ -426,7 +452,13 @@
           "oldPrice": 9.99
         },
         {
-          "name": "FOLHA DE ALUMÍNIO WYDA 30CMX7,5M CARVÃO JACARÉ 2,5KG",
+          "name": "FOLHA DE ALUMÍNIO WYDA 30CMX7,5M",
+          "detail": "Unidade",
+          "cat": "Geral",
+          "price": 7.99
+        },
+        {
+          "name": "CARVÃO JACARÉ 2,5KG",
           "detail": "Unidade",
           "cat": "Geral",
           "price": 23.99,
@@ -471,6 +503,7 @@
     }
   ],
   "flyerPageUrl": "https://semprevale.com.br/ofertas",
-  "updatedAt": "2026-12-22T18:55:44.547Z",
-  "extractionMethod": "pdf"
+  "updatedAt": "2026-12-22T20:33:05.355Z",
+  "extractionMethod": "pdf",
+  "parserRevision": 5
 }

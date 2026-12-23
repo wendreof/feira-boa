@@ -52,6 +52,21 @@ test("reuses cached Sempre Vale offers when the front-page href is unchanged", (
   assert.equal(selected.campaigns, cache.campaigns);
 });
 
+test("reparses Sempre Vale flyer text even when the cached href is unchanged", () => {
+  const cache = {
+    flyerUrl: "https://semprevale.com.br/storage/SAME",
+    campaigns: [{ from: "2026-12-10", to: "2026-12-13", offers: [{ name: "Stale", price: 1 }] }],
+  };
+  const selected = selectSempreCampaigns({
+    flyerUrl: "https://semprevale.com.br/storage/SAME",
+    cache,
+    text: "Ofertas válidas de 10 a 13/12/2026\n" + "Leite Integral 1L R$ 4,79\n".repeat(8),
+    minOffers: 8,
+  });
+  assert.equal(selected.extractionMethod, "parsed");
+  assert.equal(selected.campaigns[0].offers[0].name, "Leite Integral 1L");
+});
+
 test("throws when a new Sempre Vale flyer does not yield enough offers", () => {
   assert.throws(
     () => selectSempreCampaigns({

@@ -18,6 +18,9 @@ const TEXT_JUNK = [
   ["section header", SECTION_HEADER_PREFIX],
   ["leading symbol", /^[^\p{L}\p{N}]/u],
   ["payment clause", /^(?:(?:ou|e)\s+)?(?:parcelad[oa]\b|em\s+\d+\s*x|\d+\s*x\s*de|no\s+cart[aãáà]o\b|cart[aãáà]o\s+de\s+cr[eé]dito\b|no\s+cr[eé]dito\b)/i],
+  ["whatsapp cta", /\bclique aqui\b|\bgrupo de ofertas\b|\bwhatsapp\b/i],
+  ["flyer slogan", /\bfeito com amor e carinho\b/i],
+  ["limit in name", /\blimite por cliente\b/i],
 ];
 
 /**

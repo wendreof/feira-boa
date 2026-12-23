@@ -17,6 +17,7 @@ import {
   isSpassoSectionBannerName,
   spassoCampaignOfferValidity,
 } from "../domain/spasso-weekday-validity.mjs";
+import { repairSpassoCampaignOffers } from "../domain/spasso-offer-names.mjs";
 import { isTransientGeminiError } from "./gemini-flyer.mjs";
 import { extractSpassoCampaignsViaGemini, geminiExtractionEnabled } from "./spasso-gemini.mjs";
 import { ocrSpassoFlyerImages } from "./spasso-ocr.mjs";
@@ -216,7 +217,9 @@ export async function extractSpasso(customUrl = null) {
   const flyer = located.discovered;
 
   const cache = readCache();
-  const { campaigns, extractionMethod, skipReason } = await resolveCampaigns(flyer, cache);
+  const resolved = await resolveCampaigns(flyer, cache);
+  const campaigns = repairSpassoCampaignOffers(resolved.campaigns);
+  const { extractionMethod, skipReason } = resolved;
 
   if (campaigns.length === 0) {
     if (skipReason) {

@@ -8,6 +8,7 @@ import { validateOffer } from "../domain/validation.mjs";
 import { createOffer } from "./offer-factory.mjs";
 import { logoUrlForStoreId } from "../../src/shared/store-logos.mjs";
 import { decodeHtmlEntities } from "../domain/html-entities.mjs";
+import { cleanProductName } from "../domain/product-name.mjs";
 import { FlyerHttpError } from "./flyer-http.mjs";
 import { locateOfferSource } from "./offer-page-navigation.mjs";
 import { readFlyerPageUrl, writeFlyerRecord } from "./flyer-page-cache.mjs";
@@ -84,55 +85,66 @@ export async function extractBigBom(customUrl = null) {
   const parser = new PDFParse({ data: buffer });
   await parser.load();
   const fullText = (await parser.getText()).text;
+  return parseBigBomFlyerText(fullText, flyerUrl);
+}
 
-  // Extract dates
-  // The flyer often breaks its validity range across separate text lines, for
-  // example: "30 DE OUTUBRO A" then "02 DE NOVEMBRO DE 2026".
+const BIGBOM_PRICE_REGEX = /R\$\s*(\d+)\s*[,.]\s*(\d{2})/g;
+const COMBO_CLAUSE = /\s*NESTA OFERTA\s+A UNID\.?\s*SAI\s*POR\s*$/i;
+const CONDITION_SIZE = /(\d+(?:[.,]\d+)?\s*(?:kg|g|ml|l)|unid\.?)\s*$/i;
+
+function segmentBigBomPrices(text) {
+  const matches = [];
+  let match;
+  BIGBOM_PRICE_REGEX.lastIndex = 0;
+  while ((match = BIGBOM_PRICE_REGEX.exec(text)) !== null) {
+    matches.push({
+      price: parseFloat(`${match[1]}.${match[2]}`),
+      index: match.index,
+      length: match[0].length,
+    });
+  }
+  const segments = [];
+  let lastIndex = 0;
+  for (const priced of matches) {
+    segments.push({
+      text: text.slice(lastIndex, priced.index).trim(),
+      price: priced.price,
+    });
+    lastIndex = priced.index + priced.length;
+  }
+  return segments;
+}
+
+function pageBigBomSegments(pageText) {
+  const legacyStripped = pageText.replace(/^[\s\S]*?(?:ESTOQUES\.|OFERTAS V[AÁ]LIDAS[^\n]+)/i, "").trim();
+  const legacy = legacyStripped === pageText.trim() ? [] : segmentBigBomPrices(legacyStripped);
+  if (legacy.length > 0) return legacy;
+  return segmentBigBomPrices(pageText.replace(/^\s*(?:DESTAQUES|COMBOS|OFERTAS)\b/i, "").trim());
+}
+
+function attachComboCondition(lastOffer, text, price) {
+  const conditionText = `${text} R$ ${price.toFixed(2).replace(".", ",")}`;
+  lastOffer.note = `${lastOffer.note ? `${lastOffer.note} · ` : ""}${conditionText}`.trim();
+  const size = text.match(CONDITION_SIZE);
+  if (size && (!lastOffer.detail || /^unidade$/i.test(lastOffer.detail))) {
+    lastOffer.detail = size[1].trim();
+  }
+  if (price > lastOffer.price) lastOffer.previousPrice = price;
+}
+
+/**
+ * @param {string} fullText
+ * @param {string} [flyerUrl]
+ * @param {number} [referenceYear]
+ */
+export function parseBigBomFlyerText(fullText, flyerUrl = "", referenceYear = 2026) {
   const dateMatch = fullText.match(/OFERTAS V[AÁ]LIDAS DE\s*([\s\S]{0,100}?\bDE\s+\d{4})/i);
-  const validity = parseDateRange(dateMatch ? dateMatch[1] : "", 2026);
+  const validity = parseDateRange(dateMatch ? dateMatch[1] : "", referenceYear);
   if (!validity) throw new Error("Could not read the Big Bom flyer validity dates.");
-
-  const priceRegex = /R\$\s*(\d+)\s*[,.]\s*(\d{2})/g;
-
-  function segmentPrices(text) {
-    const matches = [];
-    let match;
-    priceRegex.lastIndex = 0;
-    while ((match = priceRegex.exec(text)) !== null) {
-      matches.push({
-        price: parseFloat(`${match[1]}.${match[2]}`),
-        index: match.index,
-        length: match[0].length,
-      });
-    }
-    const segments = [];
-    let lastIndex = 0;
-    for (const priced of matches) {
-      segments.push({
-        text: text.slice(lastIndex, priced.index).trim(),
-        price: priced.price,
-      });
-      lastIndex = priced.index + priced.length;
-    }
-    return segments;
-  }
-
-  // Older flyers keep a banner ("... ESTOQUES." / "OFERTAS VÁLIDAS ...") above a
-  // single first-page grid. Newer ones spread the grid over several pages, label
-  // each section (DESTAQUES / COMBOS / OFERTAS) and end pages with the validity
-  // line, so the legacy strip would wipe the whole page. Process every page and
-  // keep whichever form still contains prices; text after the last price of a
-  // page (footers, addresses, legal) is dropped by construction.
-  function pageSegments(pageText) {
-    const legacyStripped = pageText.replace(/^[\s\S]*?(?:ESTOQUES\.|OFERTAS V[AÁ]LIDAS[^\n]+)/i, "").trim();
-    const legacy = legacyStripped === pageText.trim() ? [] : segmentPrices(legacyStripped);
-    if (legacy.length > 0) return legacy;
-    return segmentPrices(pageText.replace(/^\s*(?:DESTAQUES|COMBOS|OFERTAS)\b/i, "").trim());
-  }
 
   const rawSegments = fullText
     .split(/--\s*\d+ of \d+\s*--/i)
-    .flatMap((page) => pageSegments(page));
+    .flatMap((page) => pageBigBomSegments(page));
 
   const offers = [];
 
@@ -141,7 +153,13 @@ export async function extractBigBom(customUrl = null) {
     let text = seg.text.replace(/\s+/g, " ").trim();
     text = text.replace(/^(?:\d+\s+A\s+\d+[^.]*ESTOQUES\.\s*)/i, "").trim();
 
-    // Bundle trailers like "LEVE 8", "PAGUE 3 LEVE 4"
+    const comboTrailer = /^(?:POR\b|PAGUE\s+\d+|LEVE\s+\d+)/i.test(text)
+      && !/[A-Za-zÁÉÍÓÚáéíóú]{4,}/.test(text.replace(/\b(?:por|pague|leve|r\$|unid(?:ades?)?|kg|g|ml|l)\b/gi, " "));
+    if (comboTrailer) {
+      if (offers.length > 0) attachComboCondition(offers[offers.length - 1], text, seg.price);
+      continue;
+    }
+
     const bundlePrefixMatch = text.match(/^(?:(?:LEVE|PAGUE)\s+\d+(?:\s*(?:E|,)?\s*(?:LEVE|PAGUE)\s+\d+)?)\s+/i);
     if (bundlePrefixMatch) {
       if (offers.length > 0) {
@@ -151,31 +169,26 @@ export async function extractBigBom(customUrl = null) {
       text = text.slice(bundlePrefixMatch[0].length).trim();
     }
 
-    // Promotional condition clauses
     const isConditionOnly = /^(?:NESTA (?:OFERTA|EMBALAGEM)|A UNID\.?\s*SAI\s*POR|POR)\b/i.test(text);
 
     if (isConditionOnly) {
-      if (offers.length > 0) {
-        const lastOffer = offers[offers.length - 1];
-        const conditionText = `${text} R$ ${seg.price.toFixed(2).replace(".", ",")}`;
-        lastOffer.note = `${lastOffer.note ? `${lastOffer.note} · ` : ""}${conditionText}`.trim();
-      }
+      if (offers.length > 0) attachComboCondition(offers[offers.length - 1], text, seg.price);
       continue;
     }
 
-    // Size-price tables (e.g. "72 70 60 ... P M G XG") leak into the segment of
-    // the next product on some grids; drop that leading run before the name.
     text = text.replace(/^(?:(?:\d{1,3}|XXXG|XXG|XG|[PMG])\s+)+/i, "").trim();
 
     const parts = text.split(/\s*\|\s*|\s*\n\s*/).filter(Boolean);
-    const fullName = parts.join(" ");
+    const fullName = parts.join(" ").replace(COMBO_CLAUSE, "").trim();
 
     const unitMatch = fullName.match(/(?:(?:Lata\s+)?\d+(?:[.,]\d+)?(?:\s*\/\s*\d+(?:[.,]\d+)?)?\s*(?:kg|g|ml|l|unids?\.?)|kg|unid\.?)$/i);
     const detail = unitMatch ? unitMatch[0].trim() : "Unidade";
-    const nameOnly = fullName
-      .replace(new RegExp(`\\s*${detail.replace(".", "\\.")}\\s*$`, "i"), "")
-      .replace(/\bBatata M C Cain\b/i, "Batata McCain")
-      .trim();
+    const nameOnly = cleanProductName(
+      fullName
+        .replace(new RegExp(`\\s*${detail.replace(".", "\\.")}\\s*$`, "i"), "")
+        .replace(/\bBatata M C Cain\b/i, "Batata McCain")
+        .trim(),
+    );
 
     if (nameOnly.length < 2 || /NESTA OFERTA|A UNID\.?\s*SAI\s*POR/i.test(nameOnly)) continue;
 
@@ -184,7 +197,7 @@ export async function extractBigBom(customUrl = null) {
       storeId: "bigbom",
       idKey: `${nameOnly}-${detail}-${validity.from}`,
       store: BIGBOM_STORE,
-      sourceUrl: flyerUrl,
+      sourceUrl: flyerUrl || "https://bigbom.com.br/",
       product: { name: nameOnly, detail, price: seg.price },
       validity,
       taxonomy,
@@ -210,5 +223,6 @@ export async function extractBigBom(customUrl = null) {
     sourceUrl: flyerUrl,
     offers,
     status: "ok",
+    validity,
   };
 }

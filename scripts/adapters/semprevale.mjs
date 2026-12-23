@@ -6,6 +6,7 @@ import {
   selectSempreCampaigns,
   semprePageValidity,
   sempreUnreadableWindow,
+  SEMPRE_PARSER_REVISION,
 } from "../domain/sempre-flyer.mjs";
 import { fetchWithRetry } from "./http.mjs";
 import { validateOffer } from "../domain/validation.mjs";
@@ -56,6 +57,7 @@ function writeCache({ flyerUrl, campaigns, extractionMethod }) {
         updatedAt: new Date().toISOString(),
         extractionMethod,
         campaigns,
+        parserRevision: SEMPRE_PARSER_REVISION,
       },
       null,
       2,
@@ -77,9 +79,36 @@ async function readFlyerText(url) {
   if (type.includes("pdf") || /\.pdf(?:$|\?)/i.test(url)) {
     const parser = new PDFParse({ data: buffer });
     await parser.load();
-    return { text: (await parser.getText()).text, extractionMethod: "pdf" };
+    return {
+      text: (await parser.getText()).text,
+      items: await readSemprePdfItems(buffer),
+      extractionMethod: "pdf",
+    };
   }
   return { text: await ocrSempreValeImageBuffer(buffer), extractionMethod: "ocr" };
+}
+
+async function readSemprePdfItems(buffer) {
+  const pdfjs = await import("pdfjs-dist/legacy/build/pdf.mjs");
+  const doc = await pdfjs.getDocument({ data: new Uint8Array(buffer), disableWorker: true }).promise;
+  const items = [];
+  for (let pageNumber = 1; pageNumber <= doc.numPages; pageNumber += 1) {
+    const page = await doc.getPage(pageNumber);
+    const content = await page.getTextContent();
+    for (const item of content.items) {
+      const text = String(item.str ?? "").replace(/\s+/g, " ").trim();
+      if (!text) continue;
+      items.push({
+        str: text,
+        x: item.transform[4],
+        y: item.transform[5],
+        w: item.width || 0,
+        h: Math.abs(item.transform[3]) || item.height || 0,
+        page: pageNumber,
+      });
+    }
+  }
+  return items;
 }
 
 const SEMPRE_ORIGIN = "https://semprevale.com.br/";
@@ -116,15 +145,16 @@ export async function extractSempreVale(customUrl = null) {
 
   const cachedUrl = String(cache.flyerUrl ?? "").replace(/\/$/, "");
   let selected;
-  if (flyerUrl === cachedUrl) {
+  if (flyerUrl === cachedUrl && cache.parserRevision === SEMPRE_PARSER_REVISION) {
     selected = selectSempreCampaigns({ flyerUrl, cache, text: "" });
   } else {
-    const { text, extractionMethod } = await readFlyerText(flyerUrl);
+    const { text, items, extractionMethod } = await readFlyerText(flyerUrl);
     try {
       selected = selectSempreCampaigns({
         flyerUrl,
         cache,
         text,
+        items,
         minOffers: SEMPRE_MIN_OFFERS,
         pageValidity,
       });

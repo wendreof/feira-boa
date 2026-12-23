@@ -1,4 +1,5 @@
 import { parseDateRange } from "./parsing.mjs";
+import { repairSempreOffersWithLayout, sempreOffersFromPdfItems } from "./sempre-flyer-layout.mjs";
 
 const PRICE_PATTERN = /R\$\s*(\d+)\s*[,.]\s*(\d{2})/gi;
 const DETAIL_PATTERN = /^(.*?)(?:\s+)(kg|g|ml|l|unid(?:ade)?s?\.?|un\.?)$/i;
@@ -62,17 +63,72 @@ function isSemprePdfJunkLine(line) {
     || /^\d+$/.test(line);
 }
 
+const TWO_SIZED_PRODUCTS = /^(.*?\d(?:[.,]\d+)?\s*(?:cmx\s*[\d.,]+\s*m|kg|g|ml))\s+(.+?\d(?:[.,]\d+)?\s*(?:kg|g|ml|l))$/i;
+
+function stripSempreNameJunk(name) {
+  return name
+    .replace(/\s+por\.\s+/gi, " ")
+    .replace(/\s+un\.?$/i, "")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+function takeLimitNote(name) {
+  const match = name.match(/^(.*?)\s+limite por cliente(?:\s+(\d+(?:[.,]\d+)?))?(?:\s*(kg|g|un\.?|unid\.?|unidade?s?))?\s*$/i);
+  if (!match) return { name, note: "" };
+  const quantity = match[2];
+  if (!quantity) return { name: match[1].trim(), note: "" };
+  const unit = (match[3] ?? "").toLowerCase().replace(".", "");
+  const unitLabel = unit === "kg" || unit === "g" ? unit : "";
+  const note = unitLabel
+    ? `Limite de ${quantity} ${unitLabel} por cliente`
+    : `Limite de ${quantity} por cliente`;
+  return { name: match[1].trim(), note };
+}
+
+function splitGluedSempreNames(nameText) {
+  const cleaned = stripSempreNameJunk(nameText);
+  const limitParts = cleaned.split(/\s+limite por cliente\b/i).map((part) => stripSempreNameJunk(part.replace(/^\s*\d+\s*(?:kg|g|un\.?|unid\.?)?\s*/i, "")));
+  if (limitParts.length >= 2 && limitParts[0].length >= 3 && limitParts[1].length >= 3) {
+    return limitParts.filter((part) => part.length >= 3);
+  }
+  return [cleaned];
+}
+
+function splitTwoSizedProducts(nameText) {
+  const match = stripSempreNameJunk(nameText).match(TWO_SIZED_PRODUCTS);
+  if (!match) return null;
+  return [match[1].trim(), match[2].trim()];
+}
+
 function offerFromNameAndPrices(nameText, prices) {
-  const cleaned = nameText.replace(/\s+/g, " ").trim();
+  const limited = takeLimitNote(nameText.replace(/\s+/g, " ").trim());
+  const cleaned = stripSempreNameJunk(limited.name);
   if (cleaned.length < 3 || prices.length === 0) return null;
-  if (/^(?:jornal de ofertas|ofertas validas|valido|validade)\b/i.test(cleaned)) return null;
+  if (/^(?:jornal de ofertas|ofertas validas|valido|validade|limite por cliente)\b/i.test(cleaned)) return null;
   const { name, detail } = splitDetail(cleaned);
   if (name.length < 3) return null;
   const sale = Math.min(...prices);
   const previous = Math.max(...prices);
   const offer = { name, detail, cat: "Geral", price: sale };
   if (prices.length >= 2 && previous > sale) offer.oldPrice = previous;
+  if (limited.note) offer.note = limited.note;
   return offer;
+}
+
+function offersFromNameAndPrices(nameText, prices, pendingPrice = null) {
+  const names = splitGluedSempreNames(nameText);
+  if (names.length === 2 && prices.length > 0) {
+    return names.map((name) => offerFromNameAndPrices(name, prices)).filter(Boolean);
+  }
+  const sized = pendingPrice && prices.length > 0 ? splitTwoSizedProducts(nameText) : null;
+  if (sized) {
+    const first = offerFromNameAndPrices(sized[0], [pendingPrice]);
+    const second = offerFromNameAndPrices(sized[1], prices);
+    return [first, second].filter(Boolean);
+  }
+  const offer = offerFromNameAndPrices(names[0] ?? nameText, pendingPrice ? [pendingPrice, ...prices] : prices);
+  return offer ? [offer] : [];
 }
 
 function parseSemprePdfBlocks(text) {
@@ -82,14 +138,35 @@ function parseSemprePdfBlocks(text) {
     .filter(Boolean);
   const offers = [];
   let nameParts = [];
+  let pendingPrice = null;
 
   const flush = (priceLine) => {
-    const offer = offerFromNameAndPrices(nameParts.join(" "), barePricesInLine(priceLine));
+    const parsed = offersFromNameAndPrices(nameParts.join(" "), barePricesInLine(priceLine), pendingPrice);
     nameParts = [];
-    if (offer) offers.push(offer);
+    pendingPrice = null;
+    offers.push(...parsed);
   };
 
   for (const line of lines) {
+    if (/\blimite por cliente\b/i.test(line)) {
+      const before = line.replace(/\blimite por cliente\b.*$/i, "").replace(/\bun\.?$/i, "").trim();
+      const after = line.replace(/^.*\blimite por cliente\b/i, "").trim();
+      const quantity = after.match(/^(\d+(?:[.,]\d+)?)\s*(kg|g|un\.?|unid\.?)?/i);
+      const trailingName = after.replace(/^(\d+(?:[.,]\d+)?)\s*(?:kg|g|un\.?|unid\.?)?\s*/i, "").trim();
+      if (before) nameParts.push(before);
+      if (nameParts.length === 0 && offers.length > 0) {
+        if (quantity) {
+          const unit = (quantity[2] ?? "").toLowerCase().replace(".", "");
+          offers[offers.length - 1].note = unit
+            ? `Limite de ${quantity[1]} ${unit} por cliente`
+            : `Limite de ${quantity[1]} por cliente`;
+        }
+      } else if (nameParts.length > 0) {
+        nameParts.push(quantity ? `Limite por cliente ${quantity[0]}` : "Limite por cliente");
+      }
+      if (trailingName && !/^\d/.test(trailingName)) nameParts.push(trailingName);
+      continue;
+    }
     if (isSemprePdfJunkLine(line)) continue;
     const prices = barePricesInLine(line);
     const stripped = line.replace(/(?:R\$\s*)?\d+,\d{2}/gi, "").replace(/R\$/g, "").trim();
@@ -102,6 +179,7 @@ function parseSemprePdfBlocks(text) {
     }
     if (prices.length > 0 && stripped.length < 3) {
       if (nameParts.length > 0) flush(line);
+      else pendingPrice = Math.min(...prices);
       continue;
     }
     if (prices.length > 0 && stripped.length >= 3) {
@@ -165,6 +243,7 @@ export function parseSempreValeFlyerText(text, referenceYear = new Date().getFul
 }
 
 export const SEMPRE_MIN_OFFERS = 8;
+export const SEMPRE_PARSER_REVISION = 5;
 
 /** @param {string} pageValidity @param {number} [referenceYear] */
 export function sempreUnreadableWindow(pageValidity, referenceYear = new Date().getFullYear()) {
@@ -183,6 +262,7 @@ function offerCount(campaigns) {
  *   flyerUrl?: string,
  *   cache?: { flyerUrl?: string, campaigns?: { offers?: unknown[] }[] },
  *   text?: string,
+ *   items?: { str: string, x: number, y: number, w?: number, h?: number, page?: number }[],
  *   minOffers?: number,
  *   referenceYear?: number,
  *   pageValidity?: string,
@@ -192,17 +272,24 @@ export function selectSempreCampaigns({
   flyerUrl,
   cache,
   text,
+  items,
   minOffers = SEMPRE_MIN_OFFERS,
   referenceYear,
   pageValidity = "",
 } = {}) {
   const current = String(flyerUrl ?? "").replace(/\/$/, "");
   const cachedUrl = String(cache?.flyerUrl ?? "").replace(/\/$/, "");
-  if (current && current === cachedUrl && offerCount(cache?.campaigns) > 0) {
+  if (current && current === cachedUrl && offerCount(cache?.campaigns) > 0 && !text) {
     return { flyerUrl: current, campaigns: cache.campaigns, extractionMethod: "cache" };
   }
   const datedText = pageValidity ? `${pageValidity}\n${text ?? ""}` : text;
   const campaigns = parseSempreValeFlyerText(datedText, referenceYear);
+  if (items?.length && campaigns[0]) {
+    campaigns[0].offers = repairSempreOffersWithLayout(
+      /** @type {import("./sempre-flyer-layout.mjs").SempreOffer[]} */ (campaigns[0].offers),
+      sempreOffersFromPdfItems(items),
+    );
+  }
   const count = offerCount(campaigns);
   if (count < minOffers) {
     throw new Error(`Sempre Vale flyer parse incomplete (${count} offers).`);

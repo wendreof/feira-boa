@@ -9,7 +9,7 @@
     "from": "2026-12-21",
     "to": "2026-12-26"
   },
-  "fetchedAt": "2026-12-23T02:59:08.621Z",
+  "fetchedAt": "2026-12-23T11:11:46.505Z",
   "sourceUrl": "https://spassosabores.com.br/ofertas-sao-joao/",
   "flyerHash": "2301ca2d1f6caeec",
   "flyerImages": [
@@ -1444,34 +1444,6 @@
       "price": 5.99,
       "previousPrice": 6.99,
       "icon": "🏷️",
-      "tone": "#edf4e9",
-      "note": "",
-      "validFrom": "2026-12-21",
-      "validTo": "2026-12-26",
-      "source": "Folheto oficial · Loja São João",
-      "sourceUrl": "https://spassosabores.com.br/ofertas-sao-joao/",
-      "validWeekdays": [
-        2,
-        3
-      ]
-    },
-    {
-      "id": "spasso-ovos-sabor-ovo-grandes-brancos-com-20-unidades-11-98-2-3",
-      "store": "Spasso Sabores",
-      "storeLogo": "logos/spasso.png",
-      "branch": "Av. Dr. Durval Nicolau, 1572 · São João",
-      "name": "Ovos Sabor Ovo",
-      "detail": "Grandes Brancos Com 20 Unidades",
-      "category": "Mercearia",
-      "department": "Mercearia",
-      "productType": "Ovos",
-      "productTypes": [
-        "Ovos"
-      ],
-      "storeCategory": "Hortifruti",
-      "price": 11.98,
-      "previousPrice": null,
-      "icon": "🥚",
       "tone": "#edf4e9",
       "note": "",
       "validFrom": "2026-12-21",

@@ -9,10 +9,10 @@
     "from": "2026-12-24",
     "to": "2026-12-30"
   },
-  "fetchedAt": "2026-12-24T02:58:42.388Z",
+  "fetchedAt": "2026-12-24T15:58:50.214Z",
   "sourceUrl": "https://corso.com.br/jornalfrente.php",
   "flyerHash": "1798076552",
-  "extractionMethod": "gemini",
+  "extractionMethod": "cache",
   "offers": [
     {
       "id": "corso-sabonete-antibacteriano-3-em-1-nivea-85g-2026-12-24",

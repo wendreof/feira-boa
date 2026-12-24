@@ -9,7 +9,7 @@
     "from": "2026-12-21",
     "to": "2026-12-27"
   },
-  "fetchedAt": "2026-12-24T02:58:44.066Z",
+  "fetchedAt": "2026-12-24T15:58:51.210Z",
   "sourceUrl": "https://www.superpaguemenos.com.br/ofertas?productclusterids=161&fuzzy=0&operator=and&facets=productclusterids%2Cfuzzy%2Coperator&sort=score_desc&page=0",
   "offers": [
     {
@@ -1490,8 +1490,8 @@
         "Mercearia"
       ],
       "storeCategory": "Mercearia/Molhos Frios/Maionese",
-      "price": 15.49,
-      "previousPrice": null,
+      "price": 11.39,
+      "previousPrice": 15.49,
       "icon": "🥫",
       "tone": "#edf4e9",
       "note": "Preço online oficial; pode variar na loja física",
@@ -1514,8 +1514,8 @@
         "Mercearia"
       ],
       "storeCategory": "Mercearia/Molhos Frios/Maionese",
-      "price": 15.49,
-      "previousPrice": null,
+      "price": 11.39,
+      "previousPrice": 15.49,
       "icon": "🥫",
       "tone": "#edf4e9",
       "note": "Preço online oficial; pode variar na loja física",

@@ -9,7 +9,7 @@
     "from": "2026-12-21",
     "to": "2026-12-27"
   },
-  "fetchedAt": "2026-12-27T15:49:26.008Z",
+  "fetchedAt": "2026-12-27T21:12:34.318Z",
   "sourceUrl": "https://www.spanionline.com.br/ofertas",
   "offers": [
     {
@@ -10926,30 +10926,6 @@
       "storeCategory": "20",
       "price": 17.49,
       "previousPrice": 18.89,
-      "icon": "🏷️",
-      "tone": "#edf4e9",
-      "note": "Mais por menos · mín. 3 un. · Preço online oficial; pode variar na loja física",
-      "validFrom": "2026-12-21",
-      "validTo": "2026-12-27",
-      "source": "Ofertas online oficiais · retirada na loja",
-      "sourceUrl": "https://www.spanionline.com.br/ofertas"
-    },
-    {
-      "id": "spani-2203-2026-12-21",
-      "store": "Spani Atacadista",
-      "storeLogo": "logos/spani.png",
-      "branch": "São João da Boa Vista · Jardim das Flores",
-      "name": "Garfo Plástico Strawplast C/50 Reforçado Cristal",
-      "detail": "UN",
-      "category": "Mercearia",
-      "department": "Mercearia",
-      "productType": "Mercearia",
-      "productTypes": [
-        "Mercearia"
-      ],
-      "storeCategory": "20",
-      "price": 6.89,
-      "previousPrice": 7.49,
       "icon": "🏷️",
       "tone": "#edf4e9",
       "note": "Mais por menos · mín. 3 un. · Preço online oficial; pode variar na loja física",
@@ -50038,30 +50014,6 @@
       "sourceUrl": "https://www.spanionline.com.br/ofertas"
     },
     {
-      "id": "spani-13191-2026-12-21",
-      "store": "Spani Atacadista",
-      "storeLogo": "logos/spani.png",
-      "branch": "São João da Boa Vista · Jardim das Flores",
-      "name": "Salgadinho De Trigo Palitinho Elma Chips 160g Stiky",
-      "detail": "UN",
-      "category": "Mercearia",
-      "department": "Mercearia",
-      "productType": "Doces e snacks",
-      "productTypes": [
-        "Doces e snacks"
-      ],
-      "storeCategory": "54",
-      "price": 9.89,
-      "previousPrice": 10.89,
-      "icon": "🥨",
-      "tone": "#edf4e9",
-      "note": "Mais por menos · mín. 2 un. · Preço online oficial; pode variar na loja física",
-      "validFrom": "2026-12-21",
-      "validTo": "2026-12-27",
-      "source": "Ofertas online oficiais · retirada na loja",
-      "sourceUrl": "https://www.spanionline.com.br/ofertas"
-    },
-    {
       "id": "spani-13199-2026-12-21",
       "store": "Spani Atacadista",
       "storeLogo": "logos/spani.png",
@@ -59130,30 +59082,6 @@
       "icon": "🧴",
       "tone": "#edf4e9",
       "note": "Mais por menos · mín. 3 un. · Preço online oficial; pode variar na loja física",
-      "validFrom": "2026-12-21",
-      "validTo": "2026-12-27",
-      "source": "Ofertas online oficiais · retirada na loja",
-      "sourceUrl": "https://www.spanionline.com.br/ofertas"
-    },
-    {
-      "id": "spani-15096-2026-12-21",
-      "store": "Spani Atacadista",
-      "storeLogo": "logos/spani.png",
-      "branch": "São João da Boa Vista · Jardim das Flores",
-      "name": "Bebida Energética Red Bull 250ml Maça",
-      "detail": "UN",
-      "category": "Hortifruti",
-      "department": "Hortifruti",
-      "productType": "Hortifruti",
-      "productTypes": [
-        "Hortifruti"
-      ],
-      "storeCategory": "47",
-      "price": 9.29,
-      "previousPrice": 9.69,
-      "icon": "🍎",
-      "tone": "#edf4e9",
-      "note": "Mais por menos · mín. 4 un. · Preço online oficial; pode variar na loja física",
       "validFrom": "2026-12-21",
       "validTo": "2026-12-27",
       "source": "Ofertas online oficiais · retirada na loja",

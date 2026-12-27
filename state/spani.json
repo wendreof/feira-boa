@@ -9,7 +9,7 @@
     "from": "2026-12-21",
     "to": "2026-12-27"
   },
-  "fetchedAt": "2026-12-27T00:14:16.881Z",
+  "fetchedAt": "2026-12-27T15:49:26.008Z",
   "sourceUrl": "https://www.spanionline.com.br/ofertas",
   "offers": [
     {
@@ -28604,30 +28604,6 @@
       "sourceUrl": "https://www.spanionline.com.br/ofertas"
     },
     {
-      "id": "spani-7065-2026-12-21",
-      "store": "Spani Atacadista",
-      "storeLogo": "logos/spani.png",
-      "branch": "São João da Boa Vista · Jardim das Flores",
-      "name": "Espumante Chandon 750ml Riche Demi Sec",
-      "detail": "UN",
-      "category": "Bebidas",
-      "department": "Bebidas",
-      "productType": "Bebidas alcoólicas",
-      "productTypes": [
-        "Bebidas alcoólicas"
-      ],
-      "storeCategory": "226",
-      "price": 84.9,
-      "previousPrice": 91.69,
-      "icon": "🍷",
-      "tone": "#edf4e9",
-      "note": "Mais por menos · mín. 3 un. · Preço online oficial; pode variar na loja física",
-      "validFrom": "2026-12-21",
-      "validTo": "2026-12-27",
-      "source": "Ofertas online oficiais · retirada na loja",
-      "sourceUrl": "https://www.spanionline.com.br/ofertas"
-    },
-    {
       "id": "spani-7066-2026-12-21",
       "store": "Spani Atacadista",
       "storeLogo": "logos/spani.png",
@@ -32265,11 +32241,11 @@
         "Lavanderia e limpeza"
       ],
       "storeCategory": "125",
-      "price": 17.9,
+      "price": 16.9,
       "previousPrice": 18.9,
       "icon": "🪰",
       "tone": "#edf4e9",
-      "note": "Mais por menos · mín. 3 un. · Preço online oficial; pode variar na loja física",
+      "note": "Oferta · Preço online oficial; pode variar na loja física",
       "validFrom": "2026-12-21",
       "validTo": "2026-12-27",
       "source": "Ofertas online oficiais · retirada na loja",
@@ -46739,11 +46715,11 @@
         "Lavanderia e limpeza"
       ],
       "storeCategory": "125",
-      "price": 17.9,
+      "price": 16.9,
       "previousPrice": 18.9,
       "icon": "🪰",
       "tone": "#edf4e9",
-      "note": "Mais por menos · mín. 3 un. · Preço online oficial; pode variar na loja física",
+      "note": "Oferta · Preço online oficial; pode variar na loja física",
       "validFrom": "2026-12-21",
       "validTo": "2026-12-27",
       "source": "Ofertas online oficiais · retirada na loja",
@@ -52600,30 +52576,6 @@
       "icon": "🍺",
       "tone": "#edf4e9",
       "note": "Mais por menos · mín. 6 un. · Preço online oficial; pode variar na loja física",
-      "validFrom": "2026-12-21",
-      "validTo": "2026-12-27",
-      "source": "Ofertas online oficiais · retirada na loja",
-      "sourceUrl": "https://www.spanionline.com.br/ofertas"
-    },
-    {
-      "id": "spani-13758-2026-12-21",
-      "store": "Spani Atacadista",
-      "storeLogo": "logos/spani.png",
-      "branch": "São João da Boa Vista · Jardim das Flores",
-      "name": "Máscara De Tratamento Tresemmé 400g Brilho Lamelar",
-      "detail": "UN",
-      "category": "Mercearia",
-      "department": "Mercearia",
-      "productType": "Mercearia",
-      "productTypes": [
-        "Mercearia"
-      ],
-      "storeCategory": "191",
-      "price": 19.49,
-      "previousPrice": 21.49,
-      "icon": "🧴",
-      "tone": "#edf4e9",
-      "note": "Mais por menos · mín. 3 un. · Preço online oficial; pode variar na loja física",
       "validFrom": "2026-12-21",
       "validTo": "2026-12-27",
       "source": "Ofertas online oficiais · retirada na loja",
@@ -61752,30 +61704,6 @@
       "sourceUrl": "https://www.spanionline.com.br/ofertas"
     },
     {
-      "id": "spani-15373-2026-12-21",
-      "store": "Spani Atacadista",
-      "storeLogo": "logos/spani.png",
-      "branch": "São João da Boa Vista · Jardim das Flores",
-      "name": "Capsula De Café Lor C/10 52g Vanilla",
-      "detail": "UN",
-      "category": "Mercearia",
-      "department": "Mercearia",
-      "productType": "Café",
-      "productTypes": [
-        "Café"
-      ],
-      "storeCategory": "140",
-      "price": 17.49,
-      "previousPrice": 20.9,
-      "icon": "☕",
-      "tone": "#edf4e9",
-      "note": "Mais por menos · mín. 3 un. · Preço online oficial; pode variar na loja física",
-      "validFrom": "2026-12-21",
-      "validTo": "2026-12-27",
-      "source": "Ofertas online oficiais · retirada na loja",
-      "sourceUrl": "https://www.spanionline.com.br/ofertas"
-    },
-    {
       "id": "spani-15375-2026-12-21",
       "store": "Spani Atacadista",
       "storeLogo": "logos/spani.png",
@@ -64789,11 +64717,11 @@
         "Lavanderia e limpeza"
       ],
       "storeCategory": "125",
-      "price": 18.9,
+      "price": 16.9,
       "previousPrice": 19.9,
       "icon": "🪰",
       "tone": "#edf4e9",
-      "note": "Mais por menos · mín. 3 un. · Preço online oficial; pode variar na loja física",
+      "note": "Oferta · Preço online oficial; pode variar na loja física",
       "validFrom": "2026-12-21",
       "validTo": "2026-12-27",
       "source": "Ofertas online oficiais · retirada na loja",

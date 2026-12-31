@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T16:55:31.717Z",
+  "updatedAt": "2026-12-31T22:25:01.558Z",
   "stores": [
     {
       "name": "Sempre Vale",
@@ -4388,7 +4388,7 @@
         "Higiene pessoal"
       ],
       "storeCategory": "Perfumaria/Corpo/Loção Hidratante",
-      "price": 59.9,
+      "price": 58.9,
       "previousPrice": null,
       "icon": "🧴",
       "tone": "#edf4e9",

@@ -1,34 +1,396 @@
 {
-  "flyerHash": "2301ca2d1f6caeec",
-  "updatedAt": "2026-12-22T19:07:35.307Z",
+  "flyerHash": "5e39ad60236bf001",
+  "updatedAt": "2026-12-31T16:53:11.459Z",
   "extractionMethod": "gemini",
   "campaigns": [
     {
-      "from": "2026-12-22",
-      "to": "2026-12-23",
+      "from": "2026-12-29",
+      "to": "2026-12-30",
       "offers": [
         {
-          "name": "Pêssego Nacional",
+          "name": "ALHO ROXO GRANEL",
           "brand": "",
-          "detail": "100g",
+          "detail": "CADA 100G",
           "cat": "Hortifruti",
-          "price": 1.29,
+          "price": 2.69,
           "oldPrice": null
         },
         {
-          "name": "Laranja Pera",
+          "name": "LICHIA",
+          "brand": "",
+          "detail": "CADA 100G",
+          "cat": "Hortifruti",
+          "price": 2.99,
+          "oldPrice": null
+        },
+        {
+          "name": "LIMÃO TAITI",
           "brand": "",
           "detail": "Kg",
           "cat": "Hortifruti",
-          "price": 2.98,
+          "price": 3.98,
           "oldPrice": null
         },
+        {
+          "name": "BETERRABA OU PEPINO RESERVA",
+          "brand": "",
+          "detail": "Kg",
+          "cat": "Hortifruti",
+          "price": 4.98,
+          "oldPrice": null
+        },
+        {
+          "name": "TOMATE GRAPE LUPPI",
+          "brand": "Luppi",
+          "detail": "BANDEJA 180G",
+          "cat": "Hortifruti",
+          "price": 4.98,
+          "oldPrice": null
+        },
+        {
+          "name": "CENOURA OU CEBOLA MÉDIA",
+          "brand": "",
+          "detail": "Kg",
+          "cat": "Hortifruti",
+          "price": 5.98,
+          "oldPrice": null
+        },
+        {
+          "name": "MELÃO AMARELO",
+          "brand": "",
+          "detail": "Kg",
+          "cat": "Hortifruti",
+          "price": 5.98,
+          "oldPrice": null
+        },
+        {
+          "name": "CEREJA GRAÚDA",
+          "brand": "",
+          "detail": "CADA 100G",
+          "cat": "Hortifruti",
+          "price": 6.99,
+          "oldPrice": 7.99
+        },
+        {
+          "name": "ABACAXI PÉROLA MÉDIO",
+          "brand": "",
+          "detail": "UNIDADE",
+          "cat": "Hortifruti",
+          "price": 9.98,
+          "oldPrice": null
+        },
+        {
+          "name": "MAÇÃ GALA",
+          "brand": "",
+          "detail": "Kg",
+          "cat": "Hortifruti",
+          "price": 11.98,
+          "oldPrice": null
+        },
+        {
+          "name": "UVA RED GLOBE",
+          "brand": "",
+          "detail": "BANDEJA 500G",
+          "cat": "Hortifruti",
+          "price": 12.98,
+          "oldPrice": null
+        },
+        {
+          "name": "OVOS BRANCOS GRANDES",
+          "brand": "Sabor OVO",
+          "detail": "COM 20 UNIDADES",
+          "cat": "Hortifruti",
+          "price": 12.98,
+          "oldPrice": null
+        },
+        {
+          "name": "AMEIXA NACIONAL",
+          "brand": "",
+          "detail": "Kg",
+          "cat": "Hortifruti",
+          "price": 17.98,
+          "oldPrice": null
+        },
+        {
+          "name": "PERA PORTUGUESA",
+          "brand": "",
+          "detail": "Kg",
+          "cat": "Hortifruti",
+          "price": 17.98,
+          "oldPrice": null
+        },
+        {
+          "name": "TÂMARA JUMBO",
+          "brand": "Garden Fruit",
+          "detail": "BANDEJA 500G",
+          "cat": "Hortifruti",
+          "price": 29.9,
+          "oldPrice": null
+        }
+      ]
+    },
+    {
+      "from": "2026-12-30",
+      "to": "2026-12-31",
+      "offers": [
+        {
+          "name": "COXA COM SOBRECOXA DE FRANGO",
+          "brand": "",
+          "detail": "Kg",
+          "cat": "Carnes",
+          "price": 8.99,
+          "oldPrice": null
+        },
+        {
+          "name": "PEITO DE FRANGO COM OSSO E PELE",
+          "brand": "",
+          "detail": "Kg",
+          "cat": "Carnes",
+          "price": 13.9,
+          "oldPrice": null
+        },
+        {
+          "name": "LINGUIÇA TOSCANA",
+          "brand": "Frimesa",
+          "detail": "PACOTE 600G",
+          "cat": "Carnes",
+          "price": 15.98,
+          "oldPrice": 19.9
+        },
+        {
+          "name": "ASA DE FRANGO",
+          "brand": "",
+          "detail": "Kg",
+          "cat": "Carnes",
+          "price": 16.9,
+          "oldPrice": null
+        },
+        {
+          "name": "MEIO DAS ASAS DE FRANGO",
+          "brand": "",
+          "detail": "Kg",
+          "cat": "Carnes",
+          "price": 26.9,
+          "oldPrice": null
+        },
+        {
+          "name": "ACÉM BOVINO",
+          "brand": "",
+          "detail": "Kg",
+          "cat": "Carnes",
+          "price": 42.9,
+          "oldPrice": null
+        },
+        {
+          "name": "COXÃO MOLE BOVINO",
+          "brand": "",
+          "detail": "Kg",
+          "cat": "Carnes",
+          "price": 46.9,
+          "oldPrice": null
+        },
+        {
+          "name": "PONTA DE ALCATRA BOVINA",
+          "brand": "",
+          "detail": "Kg",
+          "cat": "Carnes",
+          "price": 46.9,
+          "oldPrice": null
+        },
+        {
+          "name": "FRALDINHA BOVINA",
+          "brand": "",
+          "detail": "Kg",
+          "cat": "Carnes",
+          "price": 49.9,
+          "oldPrice": null
+        },
+        {
+          "name": "FILÉ MIGNON BOVINO SEM CORDÃO",
+          "brand": "",
+          "detail": "PEÇA A VÁCUO Kg",
+          "cat": "Carnes",
+          "price": 98.9,
+          "oldPrice": null
+        }
+      ]
+    },
+    {
+      "from": "2026-12-29",
+      "to": "2027-01-02",
+      "offers": [
+        {
+          "name": "Pack Cerveja Budweiser",
+          "brand": "Budweiser",
+          "detail": "12 Unidades",
+          "cat": "Bebidas",
+          "price": 38.28,
+          "oldPrice": null
+        },
+        {
+          "name": "Cerveja Amstel",
+          "brand": "Amstel",
+          "detail": "350ml",
+          "cat": "Bebidas",
+          "price": 3.69,
+          "oldPrice": null
+        },
+        {
+          "name": "Cerveja Heineken",
+          "brand": "Heineken",
+          "detail": "350ml",
+          "cat": "Bebidas",
+          "price": 5.99,
+          "oldPrice": null
+        },
+        {
+          "name": "Cerveja Paulaner Munchner Hell",
+          "brand": "Paulaner",
+          "detail": "330ml",
+          "cat": "Bebidas",
+          "price": 16.49,
+          "oldPrice": null
+        },
+        {
+          "name": "Refrigerante Pepsi",
+          "brand": "Pepsi",
+          "detail": "2L",
+          "cat": "Bebidas",
+          "price": 6.99,
+          "oldPrice": null
+        },
+        {
+          "name": "Bebida Mista Smirnoff Ice",
+          "brand": "Smirnoff",
+          "detail": "275ml",
+          "cat": "Bebidas",
+          "price": 7.79,
+          "oldPrice": null
+        },
+        {
+          "name": "Espumante Argentino Suter",
+          "brand": "Suter",
+          "detail": "750ml",
+          "cat": "Bebidas",
+          "price": 29.9,
+          "oldPrice": null
+        },
+        {
+          "name": "Espumante Salton",
+          "brand": "Salton",
+          "detail": "750ml",
+          "cat": "Bebidas",
+          "price": 46.9,
+          "oldPrice": null
+        },
+        {
+          "name": "Queijo de Coalho Quatá",
+          "brand": "Quatá",
+          "detail": "300g",
+          "cat": "Laticínios",
+          "price": 26.9,
+          "oldPrice": null
+        },
+        {
+          "name": "Linguiça Toscana Sadia",
+          "brand": "Sadia",
+          "detail": "Kg",
+          "cat": "Carnes",
+          "price": 19.9,
+          "oldPrice": null
+        },
+        {
+          "name": "Contrafilé",
+          "brand": "",
+          "detail": "Kg",
+          "cat": "Carnes",
+          "price": 57.9,
+          "oldPrice": null
+        },
+        {
+          "name": "Picanha Barra Mansa",
+          "brand": "Barra Mansa",
+          "detail": "Kg",
+          "cat": "Carnes",
+          "price": 94.9,
+          "oldPrice": null
+        },
+        {
+          "name": "Pão de Alho Casa de Mãe",
+          "brand": "Casa de Mãe",
+          "detail": "300g",
+          "cat": "Mercearia",
+          "price": 12.9,
+          "oldPrice": null
+        },
+        {
+          "name": "Arroz Broto Legal",
+          "brand": "Broto Legal",
+          "detail": "5Kg",
+          "cat": "Mercearia",
+          "price": 29.99,
+          "oldPrice": null
+        },
+        {
+          "name": "Macarrão Casa de Mãe",
+          "brand": "Casa de Mãe",
+          "detail": "500g",
+          "cat": "Mercearia",
+          "price": 3.98,
+          "oldPrice": null
+        },
+        {
+          "name": "Farofa de Mandioca Yoki",
+          "brand": "Yoki",
+          "detail": "400g",
+          "cat": "Mercearia",
+          "price": 7.99,
+          "oldPrice": null
+        },
+        {
+          "name": "Maionese Hellmann's",
+          "brand": "Hellmann's",
+          "detail": "500g",
+          "cat": "Mercearia",
+          "price": 8.99,
+          "oldPrice": null
+        },
+        {
+          "name": "Leite Condensado Itambé ou Piracanjuba",
+          "brand": "Itambé",
+          "detail": "395g",
+          "cat": "Mercearia",
+          "price": 6.49,
+          "oldPrice": null
+        },
+        {
+          "name": "Bombom Nestlé",
+          "brand": "Nestlé",
+          "detail": "220g",
+          "cat": "Mercearia",
+          "price": 14.99,
+          "oldPrice": null
+        },
+        {
+          "name": "Açaí Origem Toda Hora",
+          "brand": "Origem",
+          "detail": "720g",
+          "cat": "Congelados",
+          "price": 18.99,
+          "oldPrice": null
+        }
+      ]
+    },
+    {
+      "from": "2026-12-29",
+      "to": "2026-12-30",
+      "offers": [
         {
           "name": "Alho Roxo Granel",
           "brand": "",
           "detail": "100g",
           "cat": "Hortifruti",
-          "price": 2.98,
+          "price": 2.69,
           "oldPrice": null
         },
         {
@@ -48,9 +410,17 @@
           "oldPrice": null
         },
         {
+          "name": "Beterraba ou Pepino Conserva",
+          "brand": "",
+          "detail": "Kg",
+          "cat": "Hortifruti",
+          "price": 4.98,
+          "oldPrice": null
+        },
+        {
           "name": "Tomate Grape Luppi",
           "brand": "Luppi",
-          "detail": "Bandeja 180g",
+          "detail": "180g",
           "cat": "Hortifruti",
           "price": 4.98,
           "oldPrice": null
@@ -76,15 +446,15 @@
           "brand": "",
           "detail": "100g",
           "cat": "Hortifruti",
-          "price": 5.99,
-          "oldPrice": 6.99
+          "price": 7.99,
+          "oldPrice": null
         },
         {
           "name": "Abacaxi Pérola Médio",
           "brand": "",
           "detail": "Unidade",
           "cat": "Hortifruti",
-          "price": 8.98,
+          "price": 9.98,
           "oldPrice": null
         },
         {
@@ -96,17 +466,17 @@
           "oldPrice": null
         },
         {
-          "name": "Ovos Sabor Ovo Grandes Brancos",
-          "brand": "Sabor Ovo",
-          "detail": "Com 20 unidades",
+          "name": "Uva Red Globe",
+          "brand": "",
+          "detail": "500g",
           "cat": "Hortifruti",
-          "price": 11.98,
+          "price": 12.98,
           "oldPrice": null
         },
         {
-          "name": "Uva Red Globe",
-          "brand": "",
-          "detail": "Bandeja 500g",
+          "name": "Ovos Sabor Ovo Grandes Brancos",
+          "brand": "Sabor Ovo",
+          "detail": "20 Unidades",
           "cat": "Hortifruti",
           "price": 12.98,
           "oldPrice": null
@@ -116,13 +486,21 @@
           "brand": "",
           "detail": "Kg",
           "cat": "Hortifruti",
-          "price": 16.98,
+          "price": 17.98,
+          "oldPrice": null
+        },
+        {
+          "name": "Pera Portuguesa",
+          "brand": "",
+          "detail": "Kg",
+          "cat": "Hortifruti",
+          "price": 17.98,
           "oldPrice": null
         },
         {
           "name": "Tâmara",
-          "brand": "Garden Fruit",
-          "detail": "Jumbo Bandeja 500g",
+          "brand": "",
+          "detail": "500g",
           "cat": "Hortifruti",
           "price": 29.9,
           "oldPrice": null
@@ -130,8 +508,8 @@
       ]
     },
     {
-      "from": "2026-12-23",
-      "to": "2026-12-24",
+      "from": "2026-12-30",
+      "to": "2026-12-31",
       "offers": [
         {
           "name": "Coxa com Sobrecoxa de Frango",
@@ -150,27 +528,19 @@
           "oldPrice": null
         },
         {
-          "name": "Coxinha da Asa de Frango",
+          "name": "Linguiça Toscana Frimesa",
+          "brand": "Frimesa",
+          "detail": "600g",
+          "cat": "Carnes",
+          "price": 19.9,
+          "oldPrice": null
+        },
+        {
+          "name": "Asa de Frango",
           "brand": "",
           "detail": "Kg",
           "cat": "Carnes",
-          "price": 15.9,
-          "oldPrice": null
-        },
-        {
-          "name": "Linguiça Toscana Aurora",
-          "brand": "Aurora",
-          "detail": "Pacote 700g",
-          "cat": "Carnes",
-          "price": 19.98,
-          "oldPrice": null
-        },
-        {
-          "name": "Sobrecoxas Assa Fácil Perdigão",
-          "brand": "Perdigão",
-          "detail": "Pacote 1,2Kg",
-          "cat": "Carnes",
-          "price": 19.9,
+          "price": 16.9,
           "oldPrice": null
         },
         {
@@ -190,6 +560,22 @@
           "oldPrice": null
         },
         {
+          "name": "Coxão Mole Bovino",
+          "brand": "",
+          "detail": "Kg",
+          "cat": "Carnes",
+          "price": 46.9,
+          "oldPrice": null
+        },
+        {
+          "name": "Ponta de Alcatra Bovina",
+          "brand": "",
+          "detail": "Kg",
+          "cat": "Carnes",
+          "price": 46.9,
+          "oldPrice": null
+        },
+        {
           "name": "Fraldinha Bovina",
           "brand": "",
           "detail": "Kg",
@@ -198,149 +584,165 @@
           "oldPrice": null
         },
         {
-          "name": "Patinho Bovino",
+          "name": "Filé Mignon Bovino sem Cordão",
           "brand": "",
           "detail": "Kg",
           "cat": "Carnes",
-          "price": 49.9,
+          "price": 98.9,
           "oldPrice": null
         },
         {
-          "name": "Filé Mignon Bovino Sem Cordão",
+          "name": "Chimichurri",
           "brand": "",
-          "detail": "Peça a Vácuo Kg",
-          "cat": "Carnes",
-          "price": 98.9,
+          "detail": "100g",
+          "cat": "Mercearia",
+          "price": 8.99,
+          "oldPrice": null
+        },
+        {
+          "name": "Azeitonas Pretas Azapa",
+          "brand": "",
+          "detail": "100g",
+          "cat": "Mercearia",
+          "price": 9.99,
+          "oldPrice": null
+        },
+        {
+          "name": "Amendoim Sabores",
+          "brand": "Sabores",
+          "detail": "200g",
+          "cat": "Mercearia",
+          "price": 7.99,
+          "oldPrice": null
+        },
+        {
+          "name": "Castanha de Caju Sabores do Mercadão",
+          "brand": "Sabores do Mercadão",
+          "detail": "500g",
+          "cat": "Mercearia",
+          "price": 59.9,
           "oldPrice": null
         }
       ]
     },
     {
-      "from": "2026-12-22",
-      "to": "2026-12-26",
+      "from": "2026-12-29",
+      "to": "2027-01-02",
       "offers": [
         {
-          "name": "Cerveja",
-          "brand": "Amstel",
-          "detail": "Lata 350ml",
-          "cat": "Bebidas",
-          "price": 3.29,
-          "oldPrice": 3.59
+          "name": "Feijão Carioca Grão de Campo",
+          "brand": "Grão de Campo",
+          "detail": "1Kg",
+          "cat": "Mercearia",
+          "price": 7.99,
+          "oldPrice": 8.98
         },
         {
-          "name": "Cerveja",
-          "brand": "Heineken",
-          "detail": "Lata 350ml",
-          "cat": "Bebidas",
-          "price": 4.59,
+          "name": "Azeitonas Verdes Diza",
+          "brand": "Diza",
+          "detail": "Fatiadas Sachê 100g",
+          "cat": "Mercearia",
+          "price": 5.99,
+          "oldPrice": 7.99
+        },
+        {
+          "name": "Palmito de Açaí Casa de Mãe",
+          "brand": "Casa de Mãe",
+          "detail": "Tolete 180g",
+          "cat": "Mercearia",
+          "price": 19.9,
+          "oldPrice": 22.49
+        },
+        {
+          "name": "Leite Shefa Zero Lactose Semidesnatado",
+          "brand": "Shefa",
+          "detail": "Pet 1 Litro",
+          "cat": "Laticínios",
+          "price": 5.99,
+          "oldPrice": 7.99
+        },
+        {
+          "name": "Molho de Tomate Fugini Tradicional",
+          "brand": "Fugini",
+          "detail": "Sachê 300g",
+          "cat": "Mercearia",
+          "price": 1.99,
+          "oldPrice": null
+        },
+        {
+          "name": "Kit Sal Seleção Parrilla Br Spices",
+          "brand": "Br Spices",
+          "detail": "980g Leve 3 Pague 2",
+          "cat": "Mercearia",
+          "price": 32.9,
+          "oldPrice": 35.98
+        },
+        {
+          "name": "Farinha de Trigo Dona Benta",
+          "brand": "Dona Benta",
+          "detail": "Pacote Papel 1Kg",
+          "cat": "Mercearia",
+          "price": 4.29,
           "oldPrice": 5.99
         },
         {
-          "name": "Cerveja",
-          "brand": "Michelob Ultra",
-          "detail": "Lata 350ml",
-          "cat": "Bebidas",
-          "price": 4.99,
-          "oldPrice": 5.39
+          "name": "Leite Itambé Desnatado ou Semidesnatado",
+          "brand": "Itambé",
+          "detail": "TP 1 Litro",
+          "cat": "Laticínios",
+          "price": 4.39,
+          "oldPrice": 5.29
         },
         {
-          "name": "Refrigerante Guaraná",
-          "brand": "Antarctica",
-          "detail": "Pet 2 Litros",
-          "cat": "Bebidas",
-          "price": 7.99,
+          "name": "Tomate Pelado Noel",
+          "brand": "Noel",
+          "detail": "400g",
+          "cat": "Mercearia",
+          "price": 19.96,
           "oldPrice": null
         },
         {
-          "name": "Linguiça Toscana",
-          "brand": "Sadia",
-          "detail": "Granel Kg",
-          "cat": "Carnes",
-          "price": 19.9,
-          "oldPrice": null
-        },
-        {
-          "name": "Batata Palito",
-          "brand": "McCain",
-          "detail": "1,05Kg",
-          "cat": "Congelados",
-          "price": 22.9,
+          "name": "Azeite Português Andorinha",
+          "brand": "Andorinha",
+          "detail": "Extra Virgem Vidro 500ml",
+          "cat": "Mercearia",
+          "price": 27.9,
           "oldPrice": 29.9
         },
         {
-          "name": "Contrafilé",
+          "name": "Suspiro",
           "brand": "",
-          "detail": "Porcionado Kg",
-          "cat": "Carnes",
-          "price": 55.9,
+          "detail": "Pacote 100g",
+          "cat": "Mercearia",
+          "price": 5.99,
+          "oldPrice": 6.99
+        },
+        {
+          "name": "Pudim de Leite Condensado",
+          "brand": "",
+          "detail": "600g",
+          "cat": "Laticínios",
+          "price": 29.9,
+          "oldPrice": 32.9
+        },
+        {
+          "name": "Leite em Pó Aurora Integral ou Instantâneo",
+          "brand": "Aurora",
+          "detail": "400g",
+          "cat": "Laticínios",
+          "price": 15.9,
+          "oldPrice": 17.9
+        },
+        {
+          "name": "Ervilha ou Dueto Fugini",
+          "brand": "Fugini",
+          "detail": "Sachê 170g",
+          "cat": "Mercearia",
+          "price": 3.79,
           "oldPrice": null
         },
         {
-          "name": "Picanha Barra Mansa",
-          "brand": "Barra Mansa",
-          "detail": "Peça a Vácuo Kg",
-          "cat": "Carnes",
-          "price": 94.9,
-          "oldPrice": null
-        },
-        {
-          "name": "Pão de Alho",
-          "brand": "Casa de Mãe",
-          "detail": "Sabores 300g",
-          "cat": "Geral",
-          "price": 9.9,
-          "oldPrice": 12.9
-        },
-        {
-          "name": "Lasanha",
-          "brand": "Perdigão",
-          "detail": "Sabores 600g",
-          "cat": "Congelados",
-          "price": 12.9,
-          "oldPrice": 16.9
-        },
-        {
-          "name": "Arroz",
-          "brand": "Prato Fino",
-          "detail": "5Kg - Tipo 1",
-          "cat": "Mercearia",
-          "price": 26.9,
-          "oldPrice": 31.99
-        },
-        {
-          "name": "Molho de Tomate",
-          "brand": "Tarantella",
-          "detail": "Tradicional Sachê 300g",
-          "cat": "Mercearia",
-          "price": 2.69,
-          "oldPrice": null
-        },
-        {
-          "name": "Massa para Lasanha",
-          "brand": "Petybon",
-          "detail": "200g",
-          "cat": "Mercearia",
-          "price": 3.49,
-          "oldPrice": 4.49
-        },
-        {
-          "name": "Café",
-          "brand": "3 Corações",
-          "detail": "500g",
-          "cat": "Mercearia",
-          "price": 23.9,
-          "oldPrice": 29.9
-        },
-        {
-          "name": "Maionese",
-          "brand": "Hellmann's",
-          "detail": "Tradicional 500g",
-          "cat": "Mercearia",
-          "price": 8.99,
-          "oldPrice": 9.99
-        },
-        {
-          "name": "Milho Verde",
+          "name": "Milho Verde Fugini",
           "brand": "Fugini",
           "detail": "Sachê 170g",
           "cat": "Mercearia",
@@ -348,585 +750,199 @@
           "oldPrice": null
         },
         {
-          "name": "Leite Condensado",
-          "brand": "Itambé",
-          "detail": "Tp 395g",
-          "cat": "Laticínios",
-          "price": 5.99,
-          "oldPrice": 6.99
-        },
-        {
-          "name": "Ferrero Rocher",
-          "brand": "Ferrero",
-          "detail": "Com 8 Unidades 100g",
-          "cat": "Geral",
-          "price": 29.9,
-          "oldPrice": 37.99
-        },
-        {
-          "name": "Bombom",
-          "brand": "Garoto ou Nestlé",
-          "detail": "Sortidos/Especiais 220g",
-          "cat": "Geral",
-          "price": 11.9,
-          "oldPrice": 14.99
-        },
-        {
-          "name": "Pêssego em Calda",
-          "brand": "Schramm",
-          "detail": "Lata 450g",
-          "cat": "Geral",
-          "price": 14.9,
-          "oldPrice": 16.98
-        },
-        {
-          "name": "Azeitonas Verdes",
-          "brand": "",
-          "detail": "Sem Caroço Cada 100g",
-          "cat": "Geral",
-          "price": 5.49,
-          "oldPrice": 6.99
-        },
-        {
-          "name": "Lemon Pepper",
-          "brand": "",
-          "detail": "Cada 100g",
-          "cat": "Geral",
-          "price": 7.99,
-          "oldPrice": 8.99
-        },
-        {
-          "name": "Mix de Frutas Secas",
-          "brand": "",
-          "detail": "Cada 100g",
-          "cat": "Geral",
-          "price": 9.99,
-          "oldPrice": 11.9
-        },
-        {
-          "name": "Milho",
-          "brand": "Sabores",
-          "detail": "Pacote 150g",
-          "cat": "Geral",
-          "price": 11.9,
-          "oldPrice": 14.9
-        }
-      ]
-    },
-    {
-      "from": "2026-12-22",
-      "to": "2026-12-23",
-      "offers": [
-        {
-          "name": "Pêssego Nacional",
-          "brand": "",
-          "detail": "Cada 100g",
-          "cat": "Hortifruti",
-          "price": 1.29,
-          "oldPrice": null
-        },
-        {
-          "name": "Laranja Pera",
-          "brand": "",
-          "detail": "Kg",
-          "cat": "Hortifruti",
-          "price": 2.98,
-          "oldPrice": null
-        },
-        {
-          "name": "Alho Roxo Granel",
-          "brand": "",
-          "detail": "Cada 100g",
-          "cat": "Hortifruti",
-          "price": 2.98,
-          "oldPrice": null
-        },
-        {
-          "name": "Lichia",
-          "brand": "",
-          "detail": "Cada 100g",
-          "cat": "Hortifruti",
-          "price": 2.99,
-          "oldPrice": null
-        },
-        {
-          "name": "Limão Taiti",
-          "brand": "",
-          "detail": "Kg",
-          "cat": "Hortifruti",
-          "price": 3.98,
-          "oldPrice": null
-        },
-        {
-          "name": "Tomate Grape",
-          "brand": "Luppi",
-          "detail": "Bandeja 180g",
-          "cat": "Hortifruti",
-          "price": 4.98,
-          "oldPrice": null
-        },
-        {
-          "name": "Cenoura ou Cebola Média",
-          "brand": "",
-          "detail": "Kg",
-          "cat": "Hortifruti",
-          "price": 5.98,
-          "oldPrice": null
-        },
-        {
-          "name": "Melão Amarelo",
-          "brand": "",
-          "detail": "Kg",
-          "cat": "Hortifruti",
-          "price": 5.98,
-          "oldPrice": null
-        },
-        {
-          "name": "Cereja Graúda",
-          "brand": "",
-          "detail": "Cada 100g",
-          "cat": "Hortifruti",
-          "price": 5.99,
-          "oldPrice": 6.99
-        },
-        {
-          "name": "Abacaxi Pérola Médio",
-          "brand": "",
-          "detail": "Unidade",
-          "cat": "Hortifruti",
-          "price": 8.98,
-          "oldPrice": null
-        },
-        {
-          "name": "Maçã Gala",
-          "brand": "",
-          "detail": "Kg",
-          "cat": "Hortifruti",
-          "price": 11.98,
-          "oldPrice": null
-        },
-        {
-          "name": "Ovos Sabor Ovo",
-          "brand": "",
-          "detail": "Grandes Brancos Com 20 Unidades",
-          "cat": "Hortifruti",
-          "price": 11.98,
-          "oldPrice": null
-        },
-        {
-          "name": "Uva Red Globe",
-          "brand": "",
-          "detail": "Bandeja 500g",
-          "cat": "Hortifruti",
-          "price": 12.98,
-          "oldPrice": null
-        },
-        {
-          "name": "Ameixa Nacional",
-          "brand": "",
-          "detail": "Kg",
-          "cat": "Hortifruti",
-          "price": 16.98,
-          "oldPrice": null
-        },
-        {
-          "name": "Tâmara",
-          "brand": "",
-          "detail": "Jumbo Bandeja 500g",
-          "cat": "Hortifruti",
-          "price": 29.9,
-          "oldPrice": null
-        }
-      ]
-    },
-    {
-      "from": "2026-12-23",
-      "to": "2026-12-24",
-      "offers": [
-        {
-          "name": "Coxa com Sobrecoxa de Frango",
-          "brand": "",
-          "detail": "Kg",
-          "cat": "Carnes",
-          "price": 8.99,
-          "oldPrice": null
-        },
-        {
-          "name": "Peito de Frango",
-          "brand": "",
-          "detail": "Com Osso e Pele Kg",
-          "cat": "Carnes",
-          "price": 13.9,
-          "oldPrice": null
-        },
-        {
-          "name": "Coxinha da Asa de Frango",
-          "brand": "",
-          "detail": "Kg",
-          "cat": "Carnes",
-          "price": 15.9,
-          "oldPrice": null
-        },
-        {
-          "name": "Linguiça Toscana",
-          "brand": "Aurora",
-          "detail": "Pacote 700g",
-          "cat": "Carnes",
-          "price": 16.9,
-          "oldPrice": 19.98
-        },
-        {
-          "name": "Sobrecoxas Assa Fácil",
-          "brand": "Perdigão",
-          "detail": "Pacote 1,2Kg",
-          "cat": "Carnes",
-          "price": 16.9,
-          "oldPrice": 19.9
-        },
-        {
-          "name": "Meio das Asas de Frango",
-          "brand": "",
-          "detail": "Kg",
-          "cat": "Carnes",
-          "price": 26.9,
-          "oldPrice": null
-        },
-        {
-          "name": "Acém Bovino",
-          "brand": "",
-          "detail": "Kg",
-          "cat": "Carnes",
-          "price": 42.9,
-          "oldPrice": null
-        },
-        {
-          "name": "Fraldinha Bovina",
-          "brand": "",
-          "detail": "Kg",
-          "cat": "Carnes",
-          "price": 49.9,
-          "oldPrice": null
-        },
-        {
-          "name": "Patinho Bovino",
-          "brand": "",
-          "detail": "Kg",
-          "cat": "Carnes",
-          "price": 49.9,
-          "oldPrice": null
-        },
-        {
-          "name": "Filé Mignon Bovino",
-          "brand": "",
-          "detail": "Sem Cordão Peça a Vácuo Kg",
-          "cat": "Carnes",
-          "price": 98.9,
-          "oldPrice": null
-        }
-      ]
-    },
-    {
-      "from": "2023-12-20",
-      "to": "2023-12-26",
-      "offers": [
-        {
-          "name": "Farofa de Mandioca Temperada",
-          "brand": "Yoki",
+          "name": "Amendoim Santa Helena Crokíssimo, Mendoratu ou Grelhaditos Sabores",
+          "brand": "Santa Helena",
           "detail": "400g",
           "cat": "Mercearia",
-          "price": 10,
-          "oldPrice": 7.99
-        },
-        {
-          "name": "Feijão Carioca",
-          "brand": "Broto Legal",
-          "detail": "1Kg",
-          "cat": "Mercearia",
-          "price": 9.49,
+          "price": 16.9,
           "oldPrice": null
         },
         {
-          "name": "Azeitonas Verdes com Caroço",
-          "brand": "Tozzi",
-          "detail": "Vidro 500g",
-          "cat": "Mercearia",
-          "price": 15.9,
-          "oldPrice": 19.9
-        },
-        {
-          "name": "Macarrão",
-          "brand": "Renata",
-          "detail": "Com Ovos 500g Exceto Ninho e Gravata",
-          "cat": "Mercearia",
-          "price": 4.49,
-          "oldPrice": 5.49
-        },
-        {
-          "name": "Leite Zero Lactose Semidesnatado",
-          "brand": "Itambé",
-          "detail": "TP 1 Litro",
-          "cat": "Laticínios",
-          "price": 5.99,
-          "oldPrice": 7.99
-        },
-        {
-          "name": "Palmito Pupunha Picado",
-          "brand": "Kamokã",
-          "detail": "Vidro 300g",
-          "cat": "Mercearia",
-          "price": 29.8,
-          "oldPrice": 14.9
-        },
-        {
-          "name": "Tomate Pelado Inteiros Pelados",
-          "brand": "Noel",
-          "detail": "Lata 400g",
-          "cat": "Mercearia",
-          "price": 19.96,
-          "oldPrice": 9.98
-        },
-        {
-          "name": "Farinha de Trigo",
-          "brand": "Venturelli",
-          "detail": "1Kg",
-          "cat": "Mercearia",
-          "price": 4.49,
-          "oldPrice": 5.49
-        },
-        {
-          "name": "Açúcar Refinado",
-          "brand": "Alto Alegre",
-          "detail": "1Kg",
-          "cat": "Mercearia",
-          "price": 3.49,
-          "oldPrice": 3.99
-        },
-        {
-          "name": "Azeite Português Extra Virgem",
-          "brand": "Andorinha",
-          "detail": "Vidro 500ml",
-          "cat": "Mercearia",
-          "price": 27.9,
-          "oldPrice": 29.9
-        },
-        {
-          "name": "Pudim de Leite Condensado",
-          "brand": "",
-          "detail": "600g",
-          "cat": "Frios",
-          "price": 26.9,
-          "oldPrice": 32.9
-        },
-        {
-          "name": "Tortoffe ou Torta Holandesa",
-          "brand": "",
-          "detail": "500g",
-          "cat": "Congelados",
-          "price": 45.9,
-          "oldPrice": 48.9
-        },
-        {
-          "name": "Biscoito Champagne",
-          "brand": "Porto Alegre",
-          "detail": "300g",
-          "cat": "Mercearia",
-          "price": 16.9,
-          "oldPrice": 18.79
-        },
-        {
-          "name": "Biscoito",
+          "name": "Biscoito Marilan Coco, Leite, Manteiga, Maria, Maizena ou Maizena Integral",
           "brand": "Marilan",
-          "detail": "Coco, Leite, Manteiga, Maria, Maizena ou Maizena Integral 300g",
+          "detail": "300g",
           "cat": "Mercearia",
           "price": 5.99,
           "oldPrice": 6.79
         },
         {
-          "name": "Batata Palha",
-          "brand": "Casa de Mãe",
-          "detail": "Almofada 100g",
-          "cat": "Mercearia",
-          "price": 10,
-          "oldPrice": 7.9
-        },
-        {
-          "name": "Leite em Pó Integral ou Instantâneo",
-          "brand": "Ninho",
-          "detail": "Sachê 350g",
-          "cat": "Mercearia",
-          "price": 18.9,
-          "oldPrice": 20.9
-        },
-        {
-          "name": "Leite de Coco",
-          "brand": "Kamokã ou Casa de Mãe",
-          "detail": "200ml",
-          "cat": "Mercearia",
-          "price": 3.49,
-          "oldPrice": null
-        },
-        {
-          "name": "Gelatina",
-          "brand": "Sol",
-          "detail": "Sabores 20g",
-          "cat": "Mercearia",
-          "price": 10,
-          "oldPrice": 1.99
-        },
-        {
-          "name": "Chocolate",
-          "brand": "Ferrero Rocher",
-          "detail": "Com 12 Unidades 150g",
-          "cat": "Mercearia",
-          "price": 39.9,
-          "oldPrice": 51.99
-        },
-        {
-          "name": "Chocolate",
-          "brand": "Lacta",
-          "detail": "Sabores 80g/90g/96g/104g",
+          "name": "Chocolate Nestlé Sabores",
+          "brand": "Nestlé",
+          "detail": "80g",
           "cat": "Mercearia",
           "price": 8.9,
-          "oldPrice": null
+          "oldPrice": 9.9
         },
         {
-          "name": "Margarina",
-          "brand": "Qualy",
-          "detail": "500g",
-          "cat": "Laticínios",
-          "price": 6.99,
-          "oldPrice": 9.98
-        },
-        {
-          "name": "Requeijão",
-          "brand": "Catupiry",
-          "detail": "Pouch ou Disco 250g",
-          "cat": "Laticínios",
-          "price": 18.99,
-          "oldPrice": 21.79
-        },
-        {
-          "name": "Nata",
-          "brand": "Bandeira",
-          "detail": "200g",
-          "cat": "Laticínios",
-          "price": 10.99,
-          "oldPrice": 12.99
-        },
-        {
-          "name": "Sobremesa Doce de Leite",
-          "brand": "Chandelle",
-          "detail": "350g",
-          "cat": "Laticínios",
-          "price": 16.9,
-          "oldPrice": 20.39
-        },
-        {
-          "name": "Iogurte Pense Zero",
-          "brand": "Batavo",
-          "detail": "Sabores 1.150g",
-          "cat": "Laticínios",
-          "price": 17.9,
-          "oldPrice": 21.99
-        },
-        {
-          "name": "Massa para Lasanha",
-          "brand": "Mezzani",
-          "detail": "500g",
-          "cat": "Massas",
-          "price": 8.99,
-          "oldPrice": 13.49
-        },
-        {
-          "name": "Pão de Queijo Tradicional ou Aperitivo",
-          "brand": "Biaccino",
-          "detail": "360g",
-          "cat": "Congelados",
-          "price": 17.98,
-          "oldPrice": 8.99
-        },
-        {
-          "name": "Presunto Serrano",
-          "brand": "Casa Basca",
-          "detail": "100g",
-          "cat": "Frios",
-          "price": 29.9,
-          "oldPrice": 32.9
-        },
-        {
-          "name": "Kit Salame Defumado",
-          "brand": "Ceratti",
-          "detail": "100g Leve 3 Pague 2",
-          "cat": "Frios",
-          "price": 37.96,
-          "oldPrice": 18.98
-        },
-        {
-          "name": "Suco de Uva",
-          "brand": "Xandô",
-          "detail": "Pet 1,5 Litro",
-          "cat": "Bebidas",
-          "price": 29.9,
-          "oldPrice": 35.9
-        },
-        {
-          "name": "Creme de Leite Lacfree",
-          "brand": "Verde Campo",
-          "detail": "Fresco 500g",
-          "cat": "Laticínios",
-          "price": 32.9,
-          "oldPrice": 36.9
-        },
-        {
-          "name": "Queijo Brie",
-          "brand": "Cruzília",
-          "detail": "Cada 100g",
-          "cat": "Frios",
-          "price": 9.99,
-          "oldPrice": 11.99
-        },
-        {
-          "name": "Queijo Parmesão",
-          "brand": "Scala",
-          "detail": "Cada 100g",
-          "cat": "Frios",
-          "price": 9.99,
-          "oldPrice": 11.99
-        },
-        {
-          "name": "Queijo Cremont Capa Azul",
-          "brand": "",
-          "detail": "400g",
-          "cat": "Frios",
-          "price": 22.9,
+          "name": "Bala Dori Yogurte 100 Morango",
+          "brand": "Dori",
+          "detail": "600g",
+          "cat": "Mercearia",
+          "price": 9.9,
           "oldPrice": 11.9
         },
         {
-          "name": "Kit Queijo Mussarela",
-          "brand": "Valeza",
-          "detail": "Fatiado 150g Leve 3 Pague 2",
-          "cat": "Frios",
-          "price": 23.79,
+          "name": "Bala Toffano Sabores",
+          "brand": "Toffano",
+          "detail": "250g",
+          "cat": "Mercearia",
+          "price": 6.99,
           "oldPrice": null
         },
         {
-          "name": "Cerveja Munchner Hell",
-          "brand": "Paulaner",
-          "detail": "Garrafa 330ml",
+          "name": "Requeijão Cremoso Vigor Tradicional ou Light",
+          "brand": "Vigor",
+          "detail": "200g",
+          "cat": "Laticínios",
+          "price": 6.99,
+          "oldPrice": 9.99
+        },
+        {
+          "name": "Iogurte Itambé Sabores",
+          "brand": "Itambé",
+          "detail": "1,15Kg",
+          "cat": "Laticínios",
+          "price": 14.99,
+          "oldPrice": 17.9
+        },
+        {
+          "name": "Massa para Lasanha Mezzani",
+          "brand": "Mezzani",
+          "detail": "500g",
+          "cat": "Mercearia",
+          "price": 9.9,
+          "oldPrice": 13.49
+        },
+        {
+          "name": "Nhoque de Batata Mezzani",
+          "brand": "Mezzani",
+          "detail": "500g",
+          "cat": "Mercearia",
+          "price": 12.9,
+          "oldPrice": 15.9
+        },
+        {
+          "name": "Suco de Laranja Natural One",
+          "brand": "Natural One",
+          "detail": "1,3 Litro Refrigerado",
+          "cat": "Bebidas",
+          "price": 15.99,
+          "oldPrice": 19.99
+        },
+        {
+          "name": "Presunto Sadia",
+          "brand": "Sadia",
+          "detail": "Cada 100g",
+          "cat": "Frios",
+          "price": 3.19,
+          "oldPrice": null
+        },
+        {
+          "name": "Mussarela Promocional",
+          "brand": "",
+          "detail": "Peça ou Pedaço Cada 100g",
+          "cat": "Frios",
+          "price": 3.99,
+          "oldPrice": null
+        },
+        {
+          "name": "Queijo Parmesão Quatá",
+          "brand": "Quatá",
+          "detail": "Cada 100g",
+          "cat": "Frios",
+          "price": 10.99,
+          "oldPrice": 15.99
+        },
+        {
+          "name": "Kit Peito de Frango Defumado Ceratti",
+          "brand": "Ceratti",
+          "detail": "Fatiado 100g Leve 3 Pague 2",
+          "cat": "Frios",
+          "price": 26.9,
+          "oldPrice": null
+        },
+        {
+          "name": "Kit Salame Italiano Ceratti",
+          "brand": "Ceratti",
+          "detail": "Fatiado 100g Leve 3 Pague 2",
+          "cat": "Frios",
+          "price": 37.96,
+          "oldPrice": null
+        },
+        {
+          "name": "Salamitos Sadia Sabores",
+          "brand": "Sadia",
+          "detail": "36g Leve 3 Pague 2",
+          "cat": "Frios",
+          "price": 9.98,
+          "oldPrice": null
+        },
+        {
+          "name": "Kit Tábua de Frios Especial",
+          "brand": "",
+          "detail": "500g",
+          "cat": "Frios",
+          "price": 59.9,
+          "oldPrice": null
+        },
+        {
+          "name": "Margarina Doriana ou Delícia",
+          "brand": "Doriana",
+          "detail": "500g",
+          "cat": "Laticínios",
+          "price": 6.99,
+          "oldPrice": 8.99
+        },
+        {
+          "name": "Manteiga Batavo Extra",
+          "brand": "Batavo",
+          "detail": "Tablete 200g",
+          "cat": "Laticínios",
+          "price": 10.99,
+          "oldPrice": 14.99
+        },
+        {
+          "name": "Doce de Leite Frimesa Tradicional",
+          "brand": "Frimesa",
+          "detail": "400g",
+          "cat": "Laticínios",
+          "price": 11.99,
+          "oldPrice": 13.99
+        },
+        {
+          "name": "Aguardente Pirassununga 51",
+          "brand": "Pirassununga 51",
+          "detail": "965ml",
           "cat": "Bebidas",
           "price": 12.9,
-          "oldPrice": 16.49
+          "oldPrice": 15.99
         },
         {
-          "name": "Cerveja",
-          "brand": "Heineken",
-          "detail": "Barril 5 Litros",
+          "name": "Espumante Casa Perini",
+          "brand": "Casa Perini",
+          "detail": "750ml",
           "cat": "Bebidas",
-          "price": 95.9,
-          "oldPrice": 115.9
+          "price": 49.9,
+          "oldPrice": 69.9
         },
         {
-          "name": "Vinho Tinto Suave",
+          "name": "Champagne Moët & Chandon Brut ou Rosé",
+          "brand": "Moët & Chandon",
+          "detail": "750ml",
+          "cat": "Bebidas",
+          "price": 349.9,
+          "oldPrice": null
+        },
+        {
+          "name": "Champagne Veuve Clicquot Brut ou Rosé",
+          "brand": "Veuve Clicquot",
+          "detail": "750ml",
+          "cat": "Bebidas",
+          "price": 399.9,
+          "oldPrice": null
+        },
+        {
+          "name": "Vinho Casa Geraldo Bordo Tinto Suave",
           "brand": "Casa Geraldo",
           "detail": "750ml",
           "cat": "Bebidas",
@@ -934,148 +950,172 @@
           "oldPrice": 34.9
         },
         {
-          "name": "Vinho Português",
-          "brand": "Quatro Ventos",
+          "name": "Vinho Italiano Duchetti Vermentino",
+          "brand": "Duchetti",
           "detail": "750ml",
           "cat": "Bebidas",
           "price": 49.9,
+          "oldPrice": null
+        },
+        {
+          "name": "Aperitivo Campari Bitter",
+          "brand": "Campari",
+          "detail": "748ml",
+          "cat": "Bebidas",
+          "price": 42.9,
           "oldPrice": 59.9
         },
         {
-          "name": "Vinho Português Mateus Rosé",
-          "brand": "",
-          "detail": "750ml",
+          "name": "Vodka Absolut Imported",
+          "brand": "Absolut",
+          "detail": "1 Litro",
           "cat": "Bebidas",
-          "price": 49.9,
-          "oldPrice": 59.9
+          "price": 89.9,
+          "oldPrice": 109.9
         },
         {
-          "name": "Espumante Suter",
-          "brand": "Argentino",
-          "detail": "750ml",
-          "cat": "Bebidas",
-          "price": 25.9,
-          "oldPrice": 29.9
-        },
-        {
-          "name": "Vodka",
-          "brand": "Smirnoff",
-          "detail": "998ml",
-          "cat": "Bebidas",
-          "price": 33.9,
-          "oldPrice": 39.9
-        },
-        {
-          "name": "Whisky Red Label",
+          "name": "Whisky Johnnie Walker Red Label",
           "brand": "Johnnie Walker",
           "detail": "750ml",
           "cat": "Bebidas",
           "price": 69.9,
-          "oldPrice": 84.9
+          "oldPrice": 89.9
         },
         {
-          "name": "Whisky Wild Turkey 101 Bourbon",
-          "brand": "",
-          "detail": "700ml",
-          "cat": "Bebidas",
-          "price": 129.9,
-          "oldPrice": 169.9
-        },
-        {
-          "name": "Licor 43 Original",
-          "brand": "",
-          "detail": "700ml",
+          "name": "Whisky Johnnie Walker Black Label",
+          "brand": "Johnnie Walker",
+          "detail": "12 Anos 1 Litro",
           "cat": "Bebidas",
           "price": 149.9,
           "oldPrice": 199.9
         },
         {
-          "name": "Assadeira",
+          "name": "Assadeira Casa de Mãe",
           "brand": "Casa de Mãe",
           "detail": "4 Litros",
           "cat": "Geral",
-          "price": 7.49,
+          "price": 6.98,
           "oldPrice": null
         },
         {
-          "name": "Kit Papel Alumínio Facilita&Pronto",
-          "brand": "",
-          "detail": "30cmx7,5m Leve 3 Pague 2",
+          "name": "Copo Casa de Mãe",
+          "brand": "Casa de Mãe",
+          "detail": "Jogo com 2 Unidades 460ml",
           "cat": "Geral",
-          "price": 17.97,
-          "oldPrice": 8.99
+          "price": 12.9,
+          "oldPrice": 16.98
         },
         {
-          "name": "Carvão",
+          "name": "Carvão Jacaré",
           "brand": "Jacaré",
           "detail": "2,5Kg",
           "cat": "Geral",
-          "price": 19.98,
+          "price": 19.9,
           "oldPrice": 22.98
         },
         {
-          "name": "Sacos para Lixo Facilita&Pronto",
-          "brand": "",
-          "detail": "Preto 15, 30, 50 ou 100 Litros",
+          "name": "Chinelo Havaianas Top Cores",
+          "brand": "Havaianas",
+          "detail": "Par",
+          "cat": "Geral",
+          "price": 29.9,
+          "oldPrice": 38.99
+        },
+        {
+          "name": "Sacos para Lixo Facilita & Pronto",
+          "brand": "Facilita",
+          "detail": "Preto 15, 30, 50 ou 100 Litros Leve 3 Pague 2",
           "cat": "Limpeza",
           "price": 35.96,
-          "oldPrice": 17.98
+          "oldPrice": null
         },
         {
-          "name": "Pilha Alcalina Pequena AA",
-          "brand": "Duracell",
-          "detail": "Com 8 Unidades",
-          "cat": "Geral",
-          "price": 39.98,
-          "oldPrice": 55.9
-        },
-        {
-          "name": "Desodorante Aerosol",
-          "brand": "Rexona",
-          "detail": "Fragrâncias 150ml Exceto Clinical",
+          "name": "Sabonete Dove Original",
+          "brand": "Dove",
+          "detail": "90g",
           "cat": "Limpeza",
-          "price": 13.9,
-          "oldPrice": 18.9
+          "price": 4.49,
+          "oldPrice": 5.49
         },
         {
-          "name": "Papel Higiênico Folha Dupla",
-          "brand": "Fofinho",
-          "detail": "30 Metros Com 12 Rolos",
+          "name": "Creme Dental Sorriso Tripla Limpeza Completa",
+          "brand": "Sorriso",
+          "detail": "70g",
           "cat": "Limpeza",
-          "price": 19.99,
+          "price": 10,
+          "oldPrice": null
+        },
+        {
+          "name": "Antisséptico Bucal Colgate Plax Sabores",
+          "brand": "Colgate",
+          "detail": "Leve 500ml Pague 350ml",
+          "cat": "Limpeza",
+          "price": 20.99,
           "oldPrice": 23.99
         },
         {
-          "name": "Toalha de Papel",
-          "brand": "Yuri Fit",
+          "name": "Papel Higiênico Casa de Mãe",
+          "brand": "Casa de Mãe",
+          "detail": "Folha Dupla 20 Metros Com 12 Rolos",
+          "cat": "Limpeza",
+          "price": 14.98,
+          "oldPrice": 17.99
+        },
+        {
+          "name": "Lava-Roupas em Pó Minuano Máxima Limpeza",
+          "brand": "Minuano",
+          "detail": "Caixa 1,6Kg",
+          "cat": "Limpeza",
+          "price": 13.99,
+          "oldPrice": 16.98
+        },
+        {
+          "name": "Amaciante Ypê Fragrâncias",
+          "brand": "Ypê",
+          "detail": "2 Litros",
+          "cat": "Limpeza",
+          "price": 9.98,
+          "oldPrice": 11.99
+        },
+        {
+          "name": "Limpador Multiuso Uau Fragrâncias",
+          "brand": "Uau",
+          "detail": "500ml",
+          "cat": "Limpeza",
+          "price": 10,
+          "oldPrice": null
+        },
+        {
+          "name": "Toalha de Papel Yuri Fit",
+          "brand": "Yuri",
           "detail": "Com 2 Rolos",
           "cat": "Limpeza",
           "price": 10,
-          "oldPrice": 3.99
+          "oldPrice": null
         },
         {
-          "name": "Lava-Roupas em Pó",
-          "brand": "Tixan Ypê",
-          "detail": "Primavera Caixa 2,2Kg",
-          "cat": "Limpeza",
-          "price": 19.99,
-          "oldPrice": 23.99
-        },
-        {
-          "name": "Amaciante",
+          "name": "Desinfetante Triex Fragrâncias",
           "brand": "Triex",
-          "detail": "Fragrâncias 5 Litros",
+          "detail": "2 Litros",
           "cat": "Limpeza",
-          "price": 14.98,
-          "oldPrice": 16.99
+          "price": 10,
+          "oldPrice": null
         },
         {
-          "name": "Bico de Papagaio Vermelho (Poinsettia Vermelha)",
+          "name": "Água Sanitária Triex Branca",
+          "brand": "Triex",
+          "detail": "5 Litros",
+          "cat": "Limpeza",
+          "price": 12.99,
+          "oldPrice": 14.49
+        },
+        {
+          "name": "Poinsettia Branca Variada",
           "brand": "",
           "detail": "Pote 11",
           "cat": "Geral",
-          "price": 12.99,
-          "oldPrice": 16.99
+          "price": 9.99,
+          "oldPrice": 12.99
         },
         {
           "name": "Spathiphyllum Mini",
@@ -1086,20 +1126,20 @@
           "oldPrice": 16.99
         },
         {
-          "name": "Orquídea Phalaenopsis",
+          "name": "Orquídea Phalaenopsis Mix",
           "brand": "",
-          "detail": "Mix ou 2 Hastes Pote 12",
+          "detail": "Ou 2 Hastes Pote 12",
           "cat": "Geral",
           "price": 34.9,
           "oldPrice": 39.9
         },
         {
-          "name": "Orquídea Vaso de Vidro",
+          "name": "Anthurium Michigan ou Variado",
           "brand": "",
-          "detail": "Pote",
+          "detail": "Pote 17",
           "cat": "Geral",
-          "price": 99.9,
-          "oldPrice": 129.9
+          "price": 39.9,
+          "oldPrice": 49.9
         }
       ]
     }

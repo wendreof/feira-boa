@@ -1,509 +1,205 @@
 {
-  "flyerUrl": "https://semprevale.com.br/uploads/2026/12/18/01MA59VSH10WFKBW1SQCR188Q3.pdf",
+  "flyerUrl": "https://semprevale.com.br/uploads/2026/12/31/01MB61KCTBKASXSFG179BMB17E.pdf",
   "campaigns": [
     {
-      "from": "2026-12-21",
-      "to": "2026-12-23",
+      "from": "2027-12-14",
+      "to": "2027-12-16",
       "label": "Jornal de Ofertas",
       "offers": [
         {
-          "name": "TULIPA FRANGO AD'ORO 1KG SOLTINHOS",
-          "detail": "Unidade",
+          "name": "COSTELA BOVINA MINGA FRIBOI GRANEL",
+          "detail": "kg",
           "cat": "Geral",
           "price": 25.9
         },
         {
-          "name": "LOMBO SUINO C/OSSO CONG",
-          "detail": "kg",
-          "cat": "Geral",
-          "price": 17.98,
-          "oldPrice": 23.9
-        },
-        {
-          "name": "PERNIL SUÍNO C/ OSSO CONG. PURURUCA",
-          "detail": "kg",
-          "cat": "Geral",
-          "price": 11.9,
-          "note": "Limite de 10 kg por cliente"
-        },
-        {
-          "name": "CONTRAFILE BOVINO ESTRELA / MULT BEEF PEÇA A VACUO",
-          "detail": "kg",
-          "cat": "Geral",
-          "price": 54.9,
-          "oldPrice": 64.9
-        },
-        {
-          "name": "CONTRAFILE BOVINO C/ OSSO (BISTECÃO)",
-          "detail": "kg",
-          "cat": "Geral",
-          "price": 39.9,
-          "note": "Limite de 10 por cliente"
-        },
-        {
-          "name": "KG LAGARTO BOVINO ESTRELA KG VACUO",
-          "detail": "Unidade",
-          "cat": "Geral",
-          "price": 39.9,
-          "oldPrice": 42.9
-        },
-        {
-          "name": "PANCETA SUÍNA CONGELADA KG GRANEL",
-          "detail": "Unidade",
-          "cat": "Geral",
-          "price": 19.98
-        },
-        {
-          "name": "AVE NATALINA TEMPERADA MILLENIUM",
-          "detail": "kg",
-          "cat": "Geral",
-          "price": 9.99
-        },
-        {
-          "name": "AVE FIESTA SEARA TEMP.",
-          "detail": "kg",
-          "cat": "Geral",
-          "price": 19.9
-        },
-        {
-          "name": " TENDER BOLINHA ESTRELA",
-          "detail": "kg",
-          "cat": "Geral",
-          "price": 39.9
-        },
-        {
-          "name": "CERVEJA LAGER AMSTEL 350ML",
-          "detail": "Unidade",
-          "cat": "Geral",
-          "price": 2.99,
-          "note": "Limite de 36 un por cliente"
-        },
-        {
-          "name": "CERVEJA PURO MALTE 3.0 350ML",
-          "detail": "Unidade",
-          "cat": "Geral",
-          "price": 1.99,
-          "oldPrice": 10.49
-        },
-        {
-          "name": "REFRIGERANTE COCA COLA 2L",
-          "detail": "Unidade",
-          "cat": "Geral",
-          "price": 8.99,
-          "note": "Limite de 6 un por cliente"
-        },
-        {
-          "name": "ENERGÉTICO MONSTER ENERGY 473ML",
-          "detail": "Unidade",
-          "cat": "Geral",
-          "price": 7.99,
-          "oldPrice": 9.99
-        },
-        {
-          "name": "BEBIDA ALCOÓLICA MISTA 51 ICE 275ML",
-          "detail": "Unidade",
-          "cat": "Geral",
-          "price": 4.99,
-          "oldPrice": 5.99
-        },
-        {
-          "name": "VINHO NACIONAL CAMPINO 750ML",
-          "detail": "Unidade",
-          "cat": "Geral",
-          "price": 17.9,
-          "oldPrice": 21.9,
-          "note": "Limite de 2 un por cliente"
-        },
-        {
-          "name": "WHISKY ESCOCÊS JOHNNIE WALKER RED LABEL 1L",
-          "detail": "Unidade",
-          "cat": "Geral",
-          "price": 99.9,
-          "oldPrice": 132.9
-        },
-        {
-          "name": "VODKA SUE ABSOLUT 1L ORIG",
-          "detail": "Unidade",
-          "cat": "Geral",
-          "price": 89.9,
-          "oldPrice": 129.9
-        },
-        {
-          "name": "LING. TOSC. PERDIGÃO NABRASA KG GRANEL",
-          "detail": "Unidade",
-          "cat": "Geral",
-          "price": 18.9,
-          "oldPrice": 27.9
-        },
-        {
-          "name": "LINGUIÇA CALABRESA DEFUMADA SEARA",
-          "detail": "kg",
-          "cat": "Geral",
-          "price": 24.9,
-          "oldPrice": 28.9
-        },
-        {
-          "name": "BACON SEARA DEFUMADO KG GRANEL",
-          "detail": "Unidade",
-          "cat": "Geral",
-          "price": 29.9,
-          "oldPrice": 37.9
-        },
-        {
-          "name": "NECTARINA",
-          "detail": "kg",
-          "cat": "Geral",
-          "price": 12.98,
-          "oldPrice": 16.98
-        },
-        {
-          "name": "BATATA MONALISA",
-          "detail": "kg",
-          "cat": "Geral",
-          "price": 6.99,
-          "oldPrice": 8.99
-        },
-        {
-          "name": "AMEIXA SECA S/CAROÇO CADA 100G",
-          "detail": "Unidade",
-          "cat": "Geral",
-          "price": 4.99,
-          "oldPrice": 5.99
-        },
-        {
-          "name": "TÂMARA C/CAROÇO BDJA 200",
-          "detail": "g",
-          "cat": "Geral",
-          "price": 7.99,
-          "oldPrice": 9.98
-        },
-        {
-          "name": "UVA PASSA PRETA S/S CADA 100",
-          "detail": "g",
-          "cat": "Geral",
-          "price": 3.39,
-          "oldPrice": 3.99
-        },
-        {
-          "name": "MAÇÃ FUJI GRAUDA",
-          "detail": "kg",
-          "cat": "Geral",
-          "price": 10.98,
-          "oldPrice": 14.98
-        },
-        {
-          "name": "UVA VERDE S/SEMENTE 500G",
-          "detail": "Unidade",
-          "cat": "Geral",
-          "price": 12.98
-        },
-        {
-          "name": "ABACAXI PÉROLA GRAÚDO",
-          "detail": "Unidade",
-          "cat": "Geral",
-          "price": 10.98,
-          "oldPrice": 12.98
-        },
-        {
-          "name": "MELÃO AMARELO",
-          "detail": "kg",
-          "cat": "Geral",
-          "price": 6.99,
-          "oldPrice": 7.99
-        },
-        {
-          "name": "ALHO CADA 100 G GRANEL",
-          "detail": "Unidade",
-          "cat": "Geral",
-          "price": 2.99,
-          "oldPrice": 3.69
-        },
-        {
-          "name": "MANGA PALMER",
-          "detail": "kg",
-          "cat": "Geral",
-          "price": 5.99,
-          "oldPrice": 7.99
-        },
-        {
-          "name": "CEREJA CHILENA BDJA 150G",
-          "detail": "Unidade",
-          "cat": "Geral",
-          "price": 7.99,
-          "oldPrice": 9.98
-        },
-        {
-          "name": "LARANJA PÊRA GRAÚDA",
-          "detail": "kg",
-          "cat": "Geral",
-          "price": 3.99,
-          "oldPrice": 5.99
-        },
-        {
-          "name": "MELANCIA",
-          "detail": "kg",
-          "cat": "Geral",
-          "price": 3.99,
-          "oldPrice": 4.49
-        },
-        {
-          "name": "TOMATE GRAPE BDJ 180G",
-          "detail": "Unidade",
-          "cat": "Geral",
-          "price": 5.99,
-          "oldPrice": 8.99
-        },
-        {
-          "name": "LIMÃO TAHITI",
-          "detail": "kg",
-          "cat": "Geral",
-          "price": 2.99,
-          "oldPrice": 7.99,
-          "note": "Limite de 5 kg por cliente"
-        },
-        {
-          "name": "AMEIXA VERMELHA",
-          "detail": "kg",
-          "cat": "Geral",
-          "price": 15.98,
-          "oldPrice": 19.98
-        },
-        {
-          "name": "CENOURA",
-          "detail": "kg",
-          "cat": "Geral",
-          "price": 4.99,
-          "oldPrice": 6.99
-        },
-        {
-          "name": "VINHO CHILENO CONCHA Y TORO RESERVADO 750ML",
-          "detail": "Unidade",
-          "cat": "Geral",
-          "price": 29.9,
-          "oldPrice": 37.9
-        },
-        {
-          "name": "MAIONESE HELLMANN’S 500G TRADICIONAL",
-          "detail": "Unidade",
-          "cat": "Geral",
-          "price": 8.99
-        },
-        {
-          "name": "KETCHUP HEMMER PREMIUM 320G TRAD",
-          "detail": "Unidade",
-          "cat": "Geral",
-          "price": 8.98,
-          "oldPrice": 13.98
-        },
-        {
-          "name": "BATATA PALHA YOKI 100G/ 105G extra fina/trad",
-          "detail": "Unidade",
-          "cat": "Geral",
-          "price": 7.98,
-          "oldPrice": 10.98
-        },
-        {
-          "name": "MILHO VERDE FUGINI 170G",
-          "detail": "Unidade",
-          "cat": "Geral",
-          "price": 3.49,
-          "oldPrice": 3.98
-        },
-        {
-          "name": "MOLHO TOM SALSARETTI SAC 300G TRAD, MOLHO TOM QUERO SAC 240G TRAD",
-          "detail": "Unidade",
-          "cat": "Geral",
-          "price": 1.79,
-          "oldPrice": 2.49
-        },
-        {
-          "name": "PALMITO ACAI EQUADOR 300G INTEIRO, PALMITO ACAI PIRIQUITO 300G INTEIRO",
-          "detail": "Unidade",
-          "cat": "Geral",
-          "price": 22.99,
-          "oldPrice": 28.9
-        },
-        {
-          "name": "SARDINHA GOMES DA COSTA 125G",
-          "detail": "Unidade",
-          "cat": "Geral",
-          "price": 6.99,
-          "oldPrice": 8.99
-        },
-        {
-          "name": "CREME DE LEITE PIRACANJUBA 200G",
-          "detail": "Unidade",
-          "cat": "Geral",
-          "price": 4.49,
-          "oldPrice": 4.99
-        },
-        {
-          "name": "LEITE COND. PIRACANJUBA / ITALAC 395G SEMIDESNATADO",
-          "detail": "Unidade",
-          "cat": "Geral",
-          "price": 6.49,
-          "oldPrice": 17.98
-        },
-        {
-          "name": "PÊSSEGO EM CALDA SCHRAMM 450G",
+          "name": "PERNIL SUÍNO C/ OSSO CONG. PURURUCA KG COSTELINHA",
           "detail": "Unidade",
           "cat": "Geral",
           "price": 11.9
         },
         {
-          "name": "BISCOITO WAFER BAUDUCCO 140g",
+          "name": "SUÍNA CONG. KG GRANEL",
           "detail": "Unidade",
           "cat": "Geral",
-          "price": 3.99,
-          "oldPrice": 4.59
+          "price": 25.9
         },
         {
-          "name": "CHOCOLATE WAFER LACTA BIS 100,8G",
+          "name": "TULIPA FRANGO AD'ORO 1KG SOLTINHOS",
           "detail": "Unidade",
           "cat": "Geral",
-          "price": 6.89,
-          "oldPrice": 7.98
+          "price": 23.9
         },
         {
-          "name": "BOMBOM LACTA FAVORITOS 250,6G/ GAROTO SORT. 220G/ NESTLÉ ESPECIALIDADES 220G",
+          "name": "MARGARINA QUALY 500G C/SAL",
           "detail": "Unidade",
           "cat": "Geral",
-          "price": 12.9,
-          "oldPrice": 15.98
+          "price": 10.98
         },
         {
-          "name": "CHOC. LACTA 80G",
+          "name": "REQUEIJÃO VIGOR 200G",
+          "detail": "Unidade",
+          "cat": "Geral",
+          "price": 9.98
+        },
+        {
+          "name": "PÃO ALHO SANTA MASSA 400G",
           "detail": "Unidade",
           "cat": "Geral",
           "price": 8.99,
-          "oldPrice": 9.98
+          "oldPrice": 18.98
         },
         {
-          "name": "CREME DE AVELÃ NUTELLA 350G",
+          "name": "AÇAÍ PIMPINELLA",
           "detail": "Unidade",
           "cat": "Geral",
-          "price": 26.99,
-          "oldPrice": 38.99
-        },
-        {
-          "name": "BATATA CONGELADA BEM BRASIL 1,5KG TRAD.",
-          "detail": "Unidade",
-          "cat": "Geral",
-          "price": 23.9,
-          "oldPrice": 29.9
-        },
-        {
-          "name": "QUEIJO COALHO QUATÁ 300G",
-          "detail": "Unidade",
-          "cat": "Geral",
-          "price": 23.9,
-          "oldPrice": 26.9
-        },
-        {
-          "name": "SORVETE NESTLÉ TRADICIONAL 1,5L",
-          "detail": "Unidade",
-          "cat": "Geral",
-          "price": 21.9
-        },
-        {
-          "name": "SUCO LIFE 1,5L LARANJA",
-          "detail": "Unidade",
-          "cat": "Geral",
-          "price": 16.9
-        },
-        {
-          "name": "CAFÉ CABOCLO 500G",
-          "detail": "Unidade",
-          "cat": "Geral",
-          "price": 19.9,
+          "price": 24.9,
           "oldPrice": 32.9
         },
         {
-          "name": "AZEITE EXTRA VIRGEM ANDORINHA 500ML",
+          "name": "QUEIJO MUSSARELA AURORA 150G FAT.",
           "detail": "Unidade",
           "cat": "Geral",
-          "price": 25.9
+          "price": 9.99,
+          "oldPrice": 12.98
         },
         {
-          "name": "ARROZ TIPO 1 EMPÓRIO SÃO JOÃO 5KG",
-          "detail": "Unidade",
+          "name": "MORTADELA PERDIGÃO DEFUMADA OURO FATIADA CADA 100G LINGUIÇA CALABRESA DEFUMADA SEARA",
+          "detail": "kg",
           "cat": "Geral",
-          "price": 25.9
+          "price": 2.39,
+          "oldPrice": 28.9
         },
         {
-          "name": "HOT WHEELS CARROS BASIC NOVO SORTID.",
+          "name": "MOLHO DE TOMATE FUGINI SACHÊ 300G",
           "detail": "Unidade",
           "cat": "Geral",
-          "price": 19.99,
-          "oldPrice": 23.9
+          "price": 2.29
         },
         {
-          "name": "FILTRO DE PAPEL MELITTA 103 30UN.",
+          "name": "MAIONESE HELLMANN’S 500G TRADICIONAL",
           "detail": "Unidade",
           "cat": "Geral",
-          "price": 4.99,
-          "oldPrice": 6.99
+          "price": 1.79,
+          "oldPrice": 11.98
         },
         {
-          "name": "ASSAD ALUM FACILITA&PRONTO 4000ML OVAL",
+          "name": "LEITE COND. MOÇA LATA 395G INTEGRAL",
           "detail": "Unidade",
           "cat": "Geral",
-          "price": 7.99,
+          "price": 9.69,
           "oldPrice": 9.99
         },
         {
-          "name": "FOLHA DE ALUMÍNIO WYDA 30CMX7,5M",
+          "name": "CREME DE LEITE PIRACANJUBA 200G",
           "detail": "Unidade",
           "cat": "Geral",
-          "price": 7.99
+          "price": 4.99
         },
         {
-          "name": "CARVÃO JACARÉ 2,5KG",
+          "name": "4 5",
           "detail": "Unidade",
           "cat": "Geral",
-          "price": 23.99,
-          "oldPrice": 26.9
+          "price": 1.9,
+          "oldPrice": 3.99
         },
         {
-          "name": "DESODORANTE AEROSOL DOVE 150ML",
+          "name": "BISCOITO RECHEADO NIKITO 120G",
           "detail": "Unidade",
           "cat": "Geral",
-          "price": 17.9,
-          "oldPrice": 21.9
+          "price": 2.37
         },
         {
-          "name": "KIT SKALA SHAMPOO + CONDICIONADOR 325ML",
+          "name": "ALIMENTO PEDIGREE/ WHISKAS SABORES",
           "detail": "Unidade",
           "cat": "Geral",
-          "price": 17.9,
-          "oldPrice": 19.98
+          "price": 3.99
         },
         {
-          "name": "LAVA ROUPA EM PÓ TIXAN 2,2KG",
+          "name": "ESPONJA SCOTCH-BRITE NÃO RISCA C/3 LARANJA/AZUL",
           "detail": "Unidade",
           "cat": "Geral",
-          "price": 18.9,
-          "oldPrice": 25.9
+          "price": 2.99,
+          "oldPrice": 18.99
         },
         {
-          "name": "TOALHA PAPEL YURI FIT 50FLS 2 ROLOS",
+          "name": "FEIRINHA FORT LAR ASSADEIRA",
           "detail": "Unidade",
           "cat": "Geral",
-          "price": 4.9,
-          "oldPrice": 6.99
+          "price": 9.99,
+          "oldPrice": 34.99
         },
         {
-          "name": "PAPEL HIGIÊNICO F. DUPLA PERSONAL 20M L12 P11",
+          "name": "REFRESCO EM PÓ TANG 18G",
           "detail": "Unidade",
           "cat": "Geral",
-          "price": 15.9,
-          "oldPrice": 17.99
+          "price": 1.69
+        },
+        {
+          "name": "REFRIGERANTE",
+          "detail": "Unidade",
+          "cat": "Geral",
+          "price": 1.29
+        },
+        {
+          "name": "COCA COLA LT 350ML",
+          "detail": "Unidade",
+          "cat": "Geral",
+          "price": 4.39
+        },
+        {
+          "name": "ENERGÉTICO RED BULL 250ML",
+          "detail": "Unidade",
+          "cat": "Geral",
+          "price": 3.99,
+          "oldPrice": 10.99
+        },
+        {
+          "name": "CERVEJA LAGER AMSTEL 350ML",
+          "detail": "Unidade",
+          "cat": "Geral",
+          "price": 3.29,
+          "oldPrice": 8.99
+        },
+        {
+          "name": "CERVEJA BRAHMA DUPLO MALTE LT 350ML",
+          "detail": "Unidade",
+          "cat": "Geral",
+          "price": 4.19
+        },
+        {
+          "name": "VODKA SMIRNOFF ICE 275ML RED",
+          "detail": "Unidade",
+          "cat": "Geral",
+          "price": 3.79,
+          "oldPrice": 8.99
+        },
+        {
+          "name": "VINHO CHILENO CONCHA Y TORO RESERVADO 750ML",
+          "detail": "Unidade",
+          "cat": "Geral",
+          "price": 6.99,
+          "oldPrice": 37.9
+        },
+        {
+          "name": "WHISKY ESC JOHNNY WALKER BLACK LAB 750ML",
+          "detail": "Unidade",
+          "cat": "Geral",
+          "price": 22.9,
+          "oldPrice": 199.9
+        },
+        {
+          "name": "CARNE MOIDA SUINA FRESCA",
+          "detail": "kg",
+          "cat": "Geral",
+          "price": 17.98,
+          "oldPrice": 129.9
         }
       ]
     }
   ],
   "flyerPageUrl": "https://semprevale.com.br/ofertas",
-  "updatedAt": "2026-12-22T20:33:05.355Z",
+  "updatedAt": "2027-01-02T04:30:43.850Z",
   "extractionMethod": "pdf",
   "parserRevision": 5
 }
